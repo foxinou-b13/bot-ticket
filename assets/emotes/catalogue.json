@@ -1,5 +1,5 @@
 {
- "version": "v2026-11-09-emotes-one-assist",
+ "version": "v2026-11-09-emotes-one-assist-v2",
  "categories": [
   "royal",
   "staff",
@@ -2721,7 +2721,7 @@
    "fichier": "ea_arrow_left.gif",
    "animation": "boucle",
    "forme": "arrow_left",
-   "octets": 59742
+   "octets": 65019
   },
   {
    "cle": "ea_arrow_right",
@@ -2731,7 +2731,7 @@
    "fichier": "ea_arrow_right.gif",
    "animation": "boucle",
    "forme": "arrow_right",
-   "octets": 60242
+   "octets": 58928
   },
   {
    "cle": "ea_ban",
@@ -2741,7 +2741,7 @@
    "fichier": "ea_ban.gif",
    "animation": "boucle",
    "forme": "ban",
-   "octets": 98226
+   "octets": 105826
   },
   {
    "cle": "ea_bank",
@@ -2751,7 +2751,7 @@
    "fichier": "ea_bank.gif",
    "animation": "boucle",
    "forme": "bank",
-   "octets": 87001
+   "octets": 106555
   },
   {
    "cle": "ea_bell",
@@ -2761,7 +2761,7 @@
    "fichier": "ea_bell.gif",
    "animation": "boucle",
    "forme": "bell",
-   "octets": 72797
+   "octets": 63020
   },
   {
    "cle": "ea_bolt",
@@ -2771,7 +2771,7 @@
    "fichier": "ea_bolt.gif",
    "animation": "boucle",
    "forme": "bolt",
-   "octets": 75850
+   "octets": 79046
   },
   {
    "cle": "ea_book",
@@ -2781,7 +2781,7 @@
    "fichier": "ea_book.gif",
    "animation": "boucle",
    "forme": "book",
-   "octets": 83528
+   "octets": 81222
   },
   {
    "cle": "ea_briefcase",
@@ -2791,7 +2791,7 @@
    "fichier": "ea_briefcase.gif",
    "animation": "boucle",
    "forme": "briefcase",
-   "octets": 91991
+   "octets": 92599
   },
   {
    "cle": "ea_bug",
@@ -2801,7 +2801,7 @@
    "fichier": "ea_bug.gif",
    "animation": "boucle",
    "forme": "bug",
-   "octets": 114101
+   "octets": 130110
   },
   {
    "cle": "ea_calendar",
@@ -2811,7 +2811,7 @@
    "fichier": "ea_calendar.gif",
    "animation": "boucle",
    "forme": "calendar",
-   "octets": 106553
+   "octets": 120576
   },
   {
    "cle": "ea_cart",
@@ -2821,7 +2821,7 @@
    "fichier": "ea_cart.gif",
    "animation": "boucle",
    "forme": "cart",
-   "octets": 65014
+   "octets": 75531
   },
   {
    "cle": "ea_chart",
@@ -2831,7 +2831,7 @@
    "fichier": "ea_chart.gif",
    "animation": "boucle",
    "forme": "chart",
-   "octets": 77421
+   "octets": 72121
   },
   {
    "cle": "ea_chat",
@@ -2841,7 +2841,7 @@
    "fichier": "ea_chat.gif",
    "animation": "boucle",
    "forme": "chat",
-   "octets": 80556
+   "octets": 81614
   },
   {
    "cle": "ea_check",
@@ -2851,7 +2851,7 @@
    "fichier": "ea_check.gif",
    "animation": "boucle",
    "forme": "check",
-   "octets": 83949
+   "octets": 97839
   },
   {
    "cle": "ea_clipboard",
@@ -2861,7 +2861,7 @@
    "fichier": "ea_clipboard.gif",
    "animation": "boucle",
    "forme": "clipboard",
-   "octets": 117393
+   "octets": 112084
   },
   {
    "cle": "ea_clock",
@@ -2871,7 +2871,7 @@
    "fichier": "ea_clock.gif",
    "animation": "boucle",
    "forme": "clock",
-   "octets": 104683
+   "octets": 114331
   },
   {
    "cle": "ea_coin",
@@ -2881,7 +2881,7 @@
    "fichier": "ea_coin.gif",
    "animation": "boucle",
    "forme": "coin",
-   "octets": 90822
+   "octets": 115140
   },
   {
    "cle": "ea_cross",
@@ -2891,7 +2891,7 @@
    "fichier": "ea_cross.gif",
    "animation": "boucle",
    "forme": "cross",
-   "octets": 76887
+   "octets": 79024
   },
   {
    "cle": "ea_crown",
@@ -2901,7 +2901,7 @@
    "fichier": "ea_crown.gif",
    "animation": "boucle",
    "forme": "crown",
-   "octets": 96772
+   "octets": 109641
   },
   {
    "cle": "ea_doc",
@@ -2911,7 +2911,7 @@
    "fichier": "ea_doc.gif",
    "animation": "boucle",
    "forme": "doc",
-   "octets": 100431
+   "octets": 82657
   },
   {
    "cle": "ea_door_in",
@@ -2921,7 +2921,7 @@
    "fichier": "ea_door_in.gif",
    "animation": "boucle",
    "forme": "door_in",
-   "octets": 37695
+   "octets": 43534
   },
   {
    "cle": "ea_door_out",
@@ -2931,7 +2931,7 @@
    "fichier": "ea_door_out.gif",
    "animation": "boucle",
    "forme": "door_out",
-   "octets": 37494
+   "octets": 37190
   },
   {
    "cle": "ea_dot_blue",
@@ -2941,7 +2941,7 @@
    "fichier": "ea_dot_blue.gif",
    "animation": "boucle",
    "forme": "dot_blue",
-   "octets": 99773
+   "octets": 108694
   },
   {
    "cle": "ea_dot_gray",
@@ -2951,7 +2951,7 @@
    "fichier": "ea_dot_gray.gif",
    "animation": "boucle",
    "forme": "dot_gray",
-   "octets": 106756
+   "octets": 102836
   },
   {
    "cle": "ea_dot_green",
@@ -2961,7 +2961,7 @@
    "fichier": "ea_dot_green.gif",
    "animation": "boucle",
    "forme": "dot_green",
-   "octets": 101271
+   "octets": 110853
   },
   {
    "cle": "ea_dot_red",
@@ -2971,7 +2971,7 @@
    "fichier": "ea_dot_red.gif",
    "animation": "boucle",
    "forme": "dot_red",
-   "octets": 101965
+   "octets": 106793
   },
   {
    "cle": "ea_dot_yellow",
@@ -2981,7 +2981,7 @@
    "fichier": "ea_dot_yellow.gif",
    "animation": "boucle",
    "forme": "dot_yellow",
-   "octets": 100449
+   "octets": 109135
   },
   {
    "cle": "ea_download",
@@ -2991,7 +2991,7 @@
    "fichier": "ea_download.gif",
    "animation": "boucle",
    "forme": "download",
-   "octets": 57266
+   "octets": 59477
   },
   {
    "cle": "ea_first",
@@ -3001,7 +3001,7 @@
    "fichier": "ea_first.gif",
    "animation": "boucle",
    "forme": "first",
-   "octets": 68122
+   "octets": 69338
   },
   {
    "cle": "ea_flag",
@@ -3011,7 +3011,7 @@
    "fichier": "ea_flag.gif",
    "animation": "boucle",
    "forme": "flag",
-   "octets": 64676
+   "octets": 57820
   },
   {
    "cle": "ea_flame",
@@ -3021,7 +3021,7 @@
    "fichier": "ea_flame.gif",
    "animation": "boucle",
    "forme": "flame",
-   "octets": 94862
+   "octets": 84559
   },
   {
    "cle": "ea_folder",
@@ -3031,7 +3031,7 @@
    "fichier": "ea_folder.gif",
    "animation": "boucle",
    "forme": "folder",
-   "octets": 58920
+   "octets": 64895
   },
   {
    "cle": "ea_gear",
@@ -3041,7 +3041,7 @@
    "fichier": "ea_gear.gif",
    "animation": "boucle",
    "forme": "gear",
-   "octets": 131756
+   "octets": 147596
   },
   {
    "cle": "ea_gift",
@@ -3051,7 +3051,7 @@
    "fichier": "ea_gift.gif",
    "animation": "boucle",
    "forme": "gift",
-   "octets": 71990
+   "octets": 80706
   },
   {
    "cle": "ea_globe",
@@ -3061,7 +3061,7 @@
    "fichier": "ea_globe.gif",
    "animation": "boucle",
    "forme": "globe",
-   "octets": 108991
+   "octets": 130007
   },
   {
    "cle": "ea_hammer",
@@ -3071,17 +3071,17 @@
    "fichier": "ea_hammer.gif",
    "animation": "boucle",
    "forme": "hammer",
-   "octets": 56869
+   "octets": 83730
   },
   {
    "cle": "ea_hashtag",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🔢",
    "fichier": "ea_hashtag.gif",
    "animation": "boucle",
    "forme": "hashtag",
-   "octets": 76758
+   "octets": 90559
   },
   {
    "cle": "ea_headset",
@@ -3091,7 +3091,7 @@
    "fichier": "ea_headset.gif",
    "animation": "boucle",
    "forme": "headset",
-   "octets": 85013
+   "octets": 86239
   },
   {
    "cle": "ea_heart",
@@ -3101,7 +3101,7 @@
    "fichier": "ea_heart.gif",
    "animation": "boucle",
    "forme": "heart",
-   "octets": 56050
+   "octets": 55839
   },
   {
    "cle": "ea_home",
@@ -3111,7 +3111,7 @@
    "fichier": "ea_home.gif",
    "animation": "boucle",
    "forme": "home",
-   "octets": 96477
+   "octets": 113958
   },
   {
    "cle": "ea_hourglass",
@@ -3121,7 +3121,7 @@
    "fichier": "ea_hourglass.gif",
    "animation": "boucle",
    "forme": "hourglass",
-   "octets": 59215
+   "octets": 70408
   },
   {
    "cle": "ea_id_card",
@@ -3131,7 +3131,7 @@
    "fichier": "ea_id_card.gif",
    "animation": "boucle",
    "forme": "id_card",
-   "octets": 94212
+   "octets": 82726
   },
   {
    "cle": "ea_info",
@@ -3141,7 +3141,7 @@
    "fichier": "ea_info.gif",
    "animation": "boucle",
    "forme": "info",
-   "octets": 107848
+   "octets": 126791
   },
   {
    "cle": "ea_last",
@@ -3151,7 +3151,7 @@
    "fichier": "ea_last.gif",
    "animation": "boucle",
    "forme": "last",
-   "octets": 68501
+   "octets": 74411
   },
   {
    "cle": "ea_levelup",
@@ -3161,7 +3161,7 @@
    "fichier": "ea_levelup.gif",
    "animation": "boucle",
    "forme": "levelup",
-   "octets": 78396
+   "octets": 91811
   },
   {
    "cle": "ea_lightbulb",
@@ -3171,7 +3171,7 @@
    "fichier": "ea_lightbulb.gif",
    "animation": "boucle",
    "forme": "lightbulb",
-   "octets": 88379
+   "octets": 100145
   },
   {
    "cle": "ea_link",
@@ -3181,7 +3181,7 @@
    "fichier": "ea_link.gif",
    "animation": "boucle",
    "forme": "link",
-   "octets": 57248
+   "octets": 65056
   },
   {
    "cle": "ea_lock",
@@ -3191,7 +3191,7 @@
    "fichier": "ea_lock.gif",
    "animation": "boucle",
    "forme": "lock",
-   "octets": 57512
+   "octets": 56752
   },
   {
    "cle": "ea_loop",
@@ -3201,7 +3201,7 @@
    "fichier": "ea_loop.gif",
    "animation": "boucle",
    "forme": "loop",
-   "octets": 57926
+   "octets": 62528
   },
   {
    "cle": "ea_mail",
@@ -3211,7 +3211,7 @@
    "fichier": "ea_mail.gif",
    "animation": "boucle",
    "forme": "mail",
-   "octets": 88820
+   "octets": 98716
   },
   {
    "cle": "ea_medal",
@@ -3221,7 +3221,7 @@
    "fichier": "ea_medal.gif",
    "animation": "boucle",
    "forme": "medal",
-   "octets": 95711
+   "octets": 112549
   },
   {
    "cle": "ea_megaphone",
@@ -3231,7 +3231,7 @@
    "fichier": "ea_megaphone.gif",
    "animation": "boucle",
    "forme": "megaphone",
-   "octets": 111326
+   "octets": 105773
   },
   {
    "cle": "ea_mic",
@@ -3241,7 +3241,7 @@
    "fichier": "ea_mic.gif",
    "animation": "boucle",
    "forme": "mic",
-   "octets": 108175
+   "octets": 116201
   },
   {
    "cle": "ea_minus",
@@ -3251,7 +3251,7 @@
    "fichier": "ea_minus.gif",
    "animation": "boucle",
    "forme": "minus",
-   "octets": 23374
+   "octets": 2151
   },
   {
    "cle": "ea_music",
@@ -3261,7 +3261,7 @@
    "fichier": "ea_music.gif",
    "animation": "boucle",
    "forme": "music",
-   "octets": 86417
+   "octets": 79222
   },
   {
    "cle": "ea_mute",
@@ -3271,7 +3271,7 @@
    "fichier": "ea_mute.gif",
    "animation": "boucle",
    "forme": "mute",
-   "octets": 73415
+   "octets": 68685
   },
   {
    "cle": "ea_pause",
@@ -3281,7 +3281,7 @@
    "fichier": "ea_pause.gif",
    "animation": "boucle",
    "forme": "pause",
-   "octets": 67274
+   "octets": 53699
   },
   {
    "cle": "ea_pencil",
@@ -3291,7 +3291,7 @@
    "fichier": "ea_pencil.gif",
    "animation": "boucle",
    "forme": "pencil",
-   "octets": 62070
+   "octets": 55188
   },
   {
    "cle": "ea_play",
@@ -3301,7 +3301,7 @@
    "fichier": "ea_play.gif",
    "animation": "boucle",
    "forme": "play",
-   "octets": 72458
+   "octets": 72051
   },
   {
    "cle": "ea_plus",
@@ -3311,7 +3311,7 @@
    "fichier": "ea_plus.gif",
    "animation": "boucle",
    "forme": "plus",
-   "octets": 61798
+   "octets": 77295
   },
   {
    "cle": "ea_podium",
@@ -3321,7 +3321,7 @@
    "fichier": "ea_podium.gif",
    "animation": "boucle",
    "forme": "podium",
-   "octets": 50726
+   "octets": 51503
   },
   {
    "cle": "ea_question",
@@ -3331,7 +3331,7 @@
    "fichier": "ea_question.gif",
    "animation": "boucle",
    "forme": "question",
-   "octets": 117337
+   "octets": 133221
   },
   {
    "cle": "ea_rank",
@@ -3341,7 +3341,7 @@
    "fichier": "ea_rank.gif",
    "animation": "boucle",
    "forme": "rank",
-   "octets": 66728
+   "octets": 79113
   },
   {
    "cle": "ea_refresh",
@@ -3351,7 +3351,7 @@
    "fichier": "ea_refresh.gif",
    "animation": "boucle",
    "forme": "refresh",
-   "octets": 60077
+   "octets": 65839
   },
   {
    "cle": "ea_robot",
@@ -3361,7 +3361,7 @@
    "fichier": "ea_robot.gif",
    "animation": "boucle",
    "forme": "robot",
-   "octets": 74229
+   "octets": 76568
   },
   {
    "cle": "ea_rocket",
@@ -3371,7 +3371,7 @@
    "fichier": "ea_rocket.gif",
    "animation": "boucle",
    "forme": "rocket",
-   "octets": 97514
+   "octets": 101113
   },
   {
    "cle": "ea_save",
@@ -3381,7 +3381,7 @@
    "fichier": "ea_save.gif",
    "animation": "boucle",
    "forme": "save",
-   "octets": 106625
+   "octets": 115082
   },
   {
    "cle": "ea_search",
@@ -3391,7 +3391,7 @@
    "fichier": "ea_search.gif",
    "animation": "boucle",
    "forme": "search",
-   "octets": 75671
+   "octets": 108428
   },
   {
    "cle": "ea_shield",
@@ -3401,7 +3401,7 @@
    "fichier": "ea_shield.gif",
    "animation": "boucle",
    "forme": "shield",
-   "octets": 100679
+   "octets": 97621
   },
   {
    "cle": "ea_shield_ok",
@@ -3411,7 +3411,7 @@
    "fichier": "ea_shield_ok.gif",
    "animation": "boucle",
    "forme": "shield_ok",
-   "octets": 65338
+   "octets": 62189
   },
   {
    "cle": "ea_signal",
@@ -3421,7 +3421,7 @@
    "fichier": "ea_signal.gif",
    "animation": "boucle",
    "forme": "signal",
-   "octets": 70698
+   "octets": 43939
   },
   {
    "cle": "ea_skip",
@@ -3431,7 +3431,7 @@
    "fichier": "ea_skip.gif",
    "animation": "boucle",
    "forme": "skip",
-   "octets": 72280
+   "octets": 81321
   },
   {
    "cle": "ea_spinner",
@@ -3441,7 +3441,7 @@
    "fichier": "ea_spinner.gif",
    "animation": "boucle",
    "forme": "spinner",
-   "octets": 66575
+   "octets": 57384
   },
   {
    "cle": "ea_star",
@@ -3451,7 +3451,7 @@
    "fichier": "ea_star.gif",
    "animation": "boucle",
    "forme": "star",
-   "octets": 98631
+   "octets": 120638
   },
   {
    "cle": "ea_stop",
@@ -3461,7 +3461,7 @@
    "fichier": "ea_stop.gif",
    "animation": "boucle",
    "forme": "stop",
-   "octets": 60298
+   "octets": 54178
   },
   {
    "cle": "ea_stopwatch",
@@ -3471,7 +3471,7 @@
    "fichier": "ea_stopwatch.gif",
    "animation": "boucle",
    "forme": "stopwatch",
-   "octets": 101877
+   "octets": 99953
   },
   {
    "cle": "ea_tag",
@@ -3481,7 +3481,7 @@
    "fichier": "ea_tag.gif",
    "animation": "boucle",
    "forme": "tag",
-   "octets": 97039
+   "octets": 120349
   },
   {
    "cle": "ea_thumbsup",
@@ -3491,7 +3491,7 @@
    "fichier": "ea_thumbsup.gif",
    "animation": "boucle",
    "forme": "thumbsup",
-   "octets": 69215
+   "octets": 78512
   },
   {
    "cle": "ea_ticket",
@@ -3501,7 +3501,7 @@
    "fichier": "ea_ticket.gif",
    "animation": "boucle",
    "forme": "ticket",
-   "octets": 73968
+   "octets": 67489
   },
   {
    "cle": "ea_toggle_off",
@@ -3511,17 +3511,17 @@
    "fichier": "ea_toggle_off.gif",
    "animation": "boucle",
    "forme": "toggle_off",
-   "octets": 56998
+   "octets": 20972
   },
   {
    "cle": "ea_toggle_on",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🧩",
    "fichier": "ea_toggle_on.gif",
    "animation": "boucle",
    "forme": "toggle_on",
-   "octets": 56770
+   "octets": 19488
   },
   {
    "cle": "ea_trash",
@@ -3531,7 +3531,7 @@
    "fichier": "ea_trash.gif",
    "animation": "boucle",
    "forme": "trash",
-   "octets": 80646
+   "octets": 83803
   },
   {
    "cle": "ea_trophy",
@@ -3541,7 +3541,7 @@
    "fichier": "ea_trophy.gif",
    "animation": "boucle",
    "forme": "trophy",
-   "octets": 99672
+   "octets": 124217
   },
   {
    "cle": "ea_unlock",
@@ -3551,7 +3551,7 @@
    "fichier": "ea_unlock.gif",
    "animation": "boucle",
    "forme": "unlock",
-   "octets": 73399
+   "octets": 70593
   },
   {
    "cle": "ea_upload",
@@ -3561,7 +3561,7 @@
    "fichier": "ea_upload.gif",
    "animation": "boucle",
    "forme": "upload",
-   "octets": 56787
+   "octets": 56668
   },
   {
    "cle": "ea_user",
@@ -3571,7 +3571,7 @@
    "fichier": "ea_user.gif",
    "animation": "boucle",
    "forme": "user",
-   "octets": 69532
+   "octets": 76047
   },
   {
    "cle": "ea_user_add",
@@ -3581,7 +3581,7 @@
    "fichier": "ea_user_add.gif",
    "animation": "boucle",
    "forme": "user_add",
-   "octets": 52970
+   "octets": 56057
   },
   {
    "cle": "ea_user_remove",
@@ -3591,17 +3591,17 @@
    "fichier": "ea_user_remove.gif",
    "animation": "boucle",
    "forme": "user_remove",
-   "octets": 47016
+   "octets": 50756
   },
   {
    "cle": "ea_users",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "👥",
    "fichier": "ea_users.gif",
    "animation": "boucle",
    "forme": "users",
-   "octets": 81604
+   "octets": 89220
   },
   {
    "cle": "ea_verified",
@@ -3611,7 +3611,7 @@
    "fichier": "ea_verified.gif",
    "animation": "boucle",
    "forme": "verified",
-   "octets": 131332
+   "octets": 155239
   },
   {
    "cle": "ea_volume",
@@ -3621,7 +3621,7 @@
    "fichier": "ea_volume.gif",
    "animation": "boucle",
    "forme": "volume",
-   "octets": 74707
+   "octets": 75439
   },
   {
    "cle": "ea_wallet",
@@ -3631,7 +3631,7 @@
    "fichier": "ea_wallet.gif",
    "animation": "boucle",
    "forme": "wallet",
-   "octets": 70037
+   "octets": 80649
   },
   {
    "cle": "ea_warning",
@@ -3641,7 +3641,7 @@
    "fichier": "ea_warning.gif",
    "animation": "boucle",
    "forme": "warning",
-   "octets": 90781
+   "octets": 103532
   }
  ]
 }

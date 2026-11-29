@@ -20,7 +20,7 @@ const { permissionsManquantes } = require('./utils/securite');
 require('./utils/emotes-patch').appliquer();
 
 // ─── Version du bot (vérifiable sur /health) ───
-const VERSION = 'v2026-11-09-emotes-one-assist';
+const VERSION = 'v2026-11-09-emotes-recadres';
 const { repondre, filetDeSecurite: poserFilet } = require('./utils/panneaux');
 
 // ─── Journal de diagnostic ───
@@ -420,6 +420,21 @@ http
     if (url === '/diagnostic') {
       res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
       return res.end(`--- Diagnostic ${VERSION} ---\n${JOURNAL.join('\n') || '(vide)'}`);
+    }
+    // Recharge la table des emojis d'application (utile après une refonte des
+    // fichiers d'emotes, sans redémarrer le bot). Lecture seule vers Discord.
+    if (url === '/emotes/recharger') {
+      emojis
+        .chargerApplication(client)
+        .then(map => {
+          res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' });
+          res.end(`Emojis d'application rechargés : ${map.size}`);
+        })
+        .catch(erreur => {
+          res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
+          res.end('erreur : ' + erreur.message);
+        });
+      return;
     }
     if (url === '/banniere.png') {
       res.writeHead(200, { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=3600' });

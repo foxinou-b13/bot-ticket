@@ -117,6 +117,8 @@ const REMPLACEMENTS = {
   '⏰': 'ea_clock', '🕒': 'ea_clock', '⏱️': 'ea_stopwatch', 'ℹ️': 'ea_info',
   '🩺': 'ea_info', '🔔': 'ea_bell', '✨': 'ea_star', '🤖': 'ea_robot', '👤': 'ea_user',
   '👮': 'ea_user', '🏠': 'ea_home', '👑': 'ea_crown', '💰': 'ea_wallet', '💬': 'ea_chat',
+  '👥': 'ea_users', '🧹': 'ea_trash', '🧩': 'ea_toggle_on', '🔘': 'ea_toggle_on',
+  '🔹': 'ea_dot_blue', '📦': 'ea_ticket', '🔢': 'ea_hashtag', '🎨': 'ea_pencil',
 };
 // Pile de paires [symbole, clé] : variantes avec/without U+FE0F, les plus
 // longues d'abord pour ne jamais laisser un ORNEMENT de variante orphelin.
