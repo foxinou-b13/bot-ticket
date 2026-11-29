@@ -1,5 +1,5 @@
 {
- "version": "v2026-11-03-emotes-v7-270",
+ "version": "v2026-11-09-emotes-one-assist",
  "categories": [
   "royal",
   "staff",
@@ -9,7 +9,8 @@
   "communaute",
   "securite",
   "systeme",
-  "premium"
+  "premium",
+  "oneassist"
  ],
  "emotes": [
   {
@@ -2711,6 +2712,936 @@
    "animation": "rotation_douce",
    "forme": "update",
    "octets": 70616
+  },
+  {
+   "cle": "ea_arrow_left",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "⬅️",
+   "fichier": "ea_arrow_left.gif",
+   "animation": "boucle",
+   "forme": "arrow_left",
+   "octets": 59742
+  },
+  {
+   "cle": "ea_arrow_right",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "➡️",
+   "fichier": "ea_arrow_right.gif",
+   "animation": "boucle",
+   "forme": "arrow_right",
+   "octets": 60242
+  },
+  {
+   "cle": "ea_ban",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🚫",
+   "fichier": "ea_ban.gif",
+   "animation": "boucle",
+   "forme": "ban",
+   "octets": 98226
+  },
+  {
+   "cle": "ea_bank",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_bank.gif",
+   "animation": "boucle",
+   "forme": "bank",
+   "octets": 87001
+  },
+  {
+   "cle": "ea_bell",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🔔",
+   "fichier": "ea_bell.gif",
+   "animation": "boucle",
+   "forme": "bell",
+   "octets": 72797
+  },
+  {
+   "cle": "ea_bolt",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_bolt.gif",
+   "animation": "boucle",
+   "forme": "bolt",
+   "octets": 75850
+  },
+  {
+   "cle": "ea_book",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_book.gif",
+   "animation": "boucle",
+   "forme": "book",
+   "octets": 83528
+  },
+  {
+   "cle": "ea_briefcase",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_briefcase.gif",
+   "animation": "boucle",
+   "forme": "briefcase",
+   "octets": 91991
+  },
+  {
+   "cle": "ea_bug",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_bug.gif",
+   "animation": "boucle",
+   "forme": "bug",
+   "octets": 114101
+  },
+  {
+   "cle": "ea_calendar",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_calendar.gif",
+   "animation": "boucle",
+   "forme": "calendar",
+   "octets": 106553
+  },
+  {
+   "cle": "ea_cart",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_cart.gif",
+   "animation": "boucle",
+   "forme": "cart",
+   "octets": 65014
+  },
+  {
+   "cle": "ea_chart",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_chart.gif",
+   "animation": "boucle",
+   "forme": "chart",
+   "octets": 77421
+  },
+  {
+   "cle": "ea_chat",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "💬",
+   "fichier": "ea_chat.gif",
+   "animation": "boucle",
+   "forme": "chat",
+   "octets": 80556
+  },
+  {
+   "cle": "ea_check",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "✅",
+   "fichier": "ea_check.gif",
+   "animation": "boucle",
+   "forme": "check",
+   "octets": 83949
+  },
+  {
+   "cle": "ea_clipboard",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "📋",
+   "fichier": "ea_clipboard.gif",
+   "animation": "boucle",
+   "forme": "clipboard",
+   "octets": 117393
+  },
+  {
+   "cle": "ea_clock",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "⏰",
+   "fichier": "ea_clock.gif",
+   "animation": "boucle",
+   "forme": "clock",
+   "octets": 104683
+  },
+  {
+   "cle": "ea_coin",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_coin.gif",
+   "animation": "boucle",
+   "forme": "coin",
+   "octets": 90822
+  },
+  {
+   "cle": "ea_cross",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "❌",
+   "fichier": "ea_cross.gif",
+   "animation": "boucle",
+   "forme": "cross",
+   "octets": 76887
+  },
+  {
+   "cle": "ea_crown",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "👑",
+   "fichier": "ea_crown.gif",
+   "animation": "boucle",
+   "forme": "crown",
+   "octets": 96772
+  },
+  {
+   "cle": "ea_doc",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "📝",
+   "fichier": "ea_doc.gif",
+   "animation": "boucle",
+   "forme": "doc",
+   "octets": 100431
+  },
+  {
+   "cle": "ea_door_in",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_door_in.gif",
+   "animation": "boucle",
+   "forme": "door_in",
+   "octets": 37695
+  },
+  {
+   "cle": "ea_door_out",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_door_out.gif",
+   "animation": "boucle",
+   "forme": "door_out",
+   "octets": 37494
+  },
+  {
+   "cle": "ea_dot_blue",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🔵",
+   "fichier": "ea_dot_blue.gif",
+   "animation": "boucle",
+   "forme": "dot_blue",
+   "octets": 99773
+  },
+  {
+   "cle": "ea_dot_gray",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "⚪",
+   "fichier": "ea_dot_gray.gif",
+   "animation": "boucle",
+   "forme": "dot_gray",
+   "octets": 106756
+  },
+  {
+   "cle": "ea_dot_green",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🟢",
+   "fichier": "ea_dot_green.gif",
+   "animation": "boucle",
+   "forme": "dot_green",
+   "octets": 101271
+  },
+  {
+   "cle": "ea_dot_red",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🔴",
+   "fichier": "ea_dot_red.gif",
+   "animation": "boucle",
+   "forme": "dot_red",
+   "octets": 101965
+  },
+  {
+   "cle": "ea_dot_yellow",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_dot_yellow.gif",
+   "animation": "boucle",
+   "forme": "dot_yellow",
+   "octets": 100449
+  },
+  {
+   "cle": "ea_download",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_download.gif",
+   "animation": "boucle",
+   "forme": "download",
+   "octets": 57266
+  },
+  {
+   "cle": "ea_first",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "◀️",
+   "fichier": "ea_first.gif",
+   "animation": "boucle",
+   "forme": "first",
+   "octets": 68122
+  },
+  {
+   "cle": "ea_flag",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_flag.gif",
+   "animation": "boucle",
+   "forme": "flag",
+   "octets": 64676
+  },
+  {
+   "cle": "ea_flame",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_flame.gif",
+   "animation": "boucle",
+   "forme": "flame",
+   "octets": 94862
+  },
+  {
+   "cle": "ea_folder",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "📁",
+   "fichier": "ea_folder.gif",
+   "animation": "boucle",
+   "forme": "folder",
+   "octets": 58920
+  },
+  {
+   "cle": "ea_gear",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "⚙️",
+   "fichier": "ea_gear.gif",
+   "animation": "boucle",
+   "forme": "gear",
+   "octets": 131756
+  },
+  {
+   "cle": "ea_gift",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_gift.gif",
+   "animation": "boucle",
+   "forme": "gift",
+   "octets": 71990
+  },
+  {
+   "cle": "ea_globe",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🌍",
+   "fichier": "ea_globe.gif",
+   "animation": "boucle",
+   "forme": "globe",
+   "octets": 108991
+  },
+  {
+   "cle": "ea_hammer",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🛠️",
+   "fichier": "ea_hammer.gif",
+   "animation": "boucle",
+   "forme": "hammer",
+   "octets": 56869
+  },
+  {
+   "cle": "ea_hashtag",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_hashtag.gif",
+   "animation": "boucle",
+   "forme": "hashtag",
+   "octets": 76758
+  },
+  {
+   "cle": "ea_headset",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_headset.gif",
+   "animation": "boucle",
+   "forme": "headset",
+   "octets": 85013
+  },
+  {
+   "cle": "ea_heart",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_heart.gif",
+   "animation": "boucle",
+   "forme": "heart",
+   "octets": 56050
+  },
+  {
+   "cle": "ea_home",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🏠",
+   "fichier": "ea_home.gif",
+   "animation": "boucle",
+   "forme": "home",
+   "octets": 96477
+  },
+  {
+   "cle": "ea_hourglass",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "⏳",
+   "fichier": "ea_hourglass.gif",
+   "animation": "boucle",
+   "forme": "hourglass",
+   "octets": 59215
+  },
+  {
+   "cle": "ea_id_card",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_id_card.gif",
+   "animation": "boucle",
+   "forme": "id_card",
+   "octets": 94212
+  },
+  {
+   "cle": "ea_info",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "ℹ️",
+   "fichier": "ea_info.gif",
+   "animation": "boucle",
+   "forme": "info",
+   "octets": 107848
+  },
+  {
+   "cle": "ea_last",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_last.gif",
+   "animation": "boucle",
+   "forme": "last",
+   "octets": 68501
+  },
+  {
+   "cle": "ea_levelup",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_levelup.gif",
+   "animation": "boucle",
+   "forme": "levelup",
+   "octets": 78396
+  },
+  {
+   "cle": "ea_lightbulb",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "💡",
+   "fichier": "ea_lightbulb.gif",
+   "animation": "boucle",
+   "forme": "lightbulb",
+   "octets": 88379
+  },
+  {
+   "cle": "ea_link",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_link.gif",
+   "animation": "boucle",
+   "forme": "link",
+   "octets": 57248
+  },
+  {
+   "cle": "ea_lock",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🔒",
+   "fichier": "ea_lock.gif",
+   "animation": "boucle",
+   "forme": "lock",
+   "octets": 57512
+  },
+  {
+   "cle": "ea_loop",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🔁",
+   "fichier": "ea_loop.gif",
+   "animation": "boucle",
+   "forme": "loop",
+   "octets": 57926
+  },
+  {
+   "cle": "ea_mail",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "📬",
+   "fichier": "ea_mail.gif",
+   "animation": "boucle",
+   "forme": "mail",
+   "octets": 88820
+  },
+  {
+   "cle": "ea_medal",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_medal.gif",
+   "animation": "boucle",
+   "forme": "medal",
+   "octets": 95711
+  },
+  {
+   "cle": "ea_megaphone",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_megaphone.gif",
+   "animation": "boucle",
+   "forme": "megaphone",
+   "octets": 111326
+  },
+  {
+   "cle": "ea_mic",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_mic.gif",
+   "animation": "boucle",
+   "forme": "mic",
+   "octets": 108175
+  },
+  {
+   "cle": "ea_minus",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "➖",
+   "fichier": "ea_minus.gif",
+   "animation": "boucle",
+   "forme": "minus",
+   "octets": 23374
+  },
+  {
+   "cle": "ea_music",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_music.gif",
+   "animation": "boucle",
+   "forme": "music",
+   "octets": 86417
+  },
+  {
+   "cle": "ea_mute",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_mute.gif",
+   "animation": "boucle",
+   "forme": "mute",
+   "octets": 73415
+  },
+  {
+   "cle": "ea_pause",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_pause.gif",
+   "animation": "boucle",
+   "forme": "pause",
+   "octets": 67274
+  },
+  {
+   "cle": "ea_pencil",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "✏️",
+   "fichier": "ea_pencil.gif",
+   "animation": "boucle",
+   "forme": "pencil",
+   "octets": 62070
+  },
+  {
+   "cle": "ea_play",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "▶️",
+   "fichier": "ea_play.gif",
+   "animation": "boucle",
+   "forme": "play",
+   "octets": 72458
+  },
+  {
+   "cle": "ea_plus",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "➕",
+   "fichier": "ea_plus.gif",
+   "animation": "boucle",
+   "forme": "plus",
+   "octets": 61798
+  },
+  {
+   "cle": "ea_podium",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_podium.gif",
+   "animation": "boucle",
+   "forme": "podium",
+   "octets": 50726
+  },
+  {
+   "cle": "ea_question",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_question.gif",
+   "animation": "boucle",
+   "forme": "question",
+   "octets": 117337
+  },
+  {
+   "cle": "ea_rank",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_rank.gif",
+   "animation": "boucle",
+   "forme": "rank",
+   "octets": 66728
+  },
+  {
+   "cle": "ea_refresh",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🔄",
+   "fichier": "ea_refresh.gif",
+   "animation": "boucle",
+   "forme": "refresh",
+   "octets": 60077
+  },
+  {
+   "cle": "ea_robot",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🤖",
+   "fichier": "ea_robot.gif",
+   "animation": "boucle",
+   "forme": "robot",
+   "octets": 74229
+  },
+  {
+   "cle": "ea_rocket",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_rocket.gif",
+   "animation": "boucle",
+   "forme": "rocket",
+   "octets": 97514
+  },
+  {
+   "cle": "ea_save",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_save.gif",
+   "animation": "boucle",
+   "forme": "save",
+   "octets": 106625
+  },
+  {
+   "cle": "ea_search",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🔎",
+   "fichier": "ea_search.gif",
+   "animation": "boucle",
+   "forme": "search",
+   "octets": 75671
+  },
+  {
+   "cle": "ea_shield",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🛡️",
+   "fichier": "ea_shield.gif",
+   "animation": "boucle",
+   "forme": "shield",
+   "octets": 100679
+  },
+  {
+   "cle": "ea_shield_ok",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_shield_ok.gif",
+   "animation": "boucle",
+   "forme": "shield_ok",
+   "octets": 65338
+  },
+  {
+   "cle": "ea_signal",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_signal.gif",
+   "animation": "boucle",
+   "forme": "signal",
+   "octets": 70698
+  },
+  {
+   "cle": "ea_skip",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_skip.gif",
+   "animation": "boucle",
+   "forme": "skip",
+   "octets": 72280
+  },
+  {
+   "cle": "ea_spinner",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_spinner.gif",
+   "animation": "boucle",
+   "forme": "spinner",
+   "octets": 66575
+  },
+  {
+   "cle": "ea_star",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "✨",
+   "fichier": "ea_star.gif",
+   "animation": "boucle",
+   "forme": "star",
+   "octets": 98631
+  },
+  {
+   "cle": "ea_stop",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_stop.gif",
+   "animation": "boucle",
+   "forme": "stop",
+   "octets": 60298
+  },
+  {
+   "cle": "ea_stopwatch",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "⏱️",
+   "fichier": "ea_stopwatch.gif",
+   "animation": "boucle",
+   "forme": "stopwatch",
+   "octets": 101877
+  },
+  {
+   "cle": "ea_tag",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_tag.gif",
+   "animation": "boucle",
+   "forme": "tag",
+   "octets": 97039
+  },
+  {
+   "cle": "ea_thumbsup",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_thumbsup.gif",
+   "animation": "boucle",
+   "forme": "thumbsup",
+   "octets": 69215
+  },
+  {
+   "cle": "ea_ticket",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_ticket.gif",
+   "animation": "boucle",
+   "forme": "ticket",
+   "octets": 73968
+  },
+  {
+   "cle": "ea_toggle_off",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_toggle_off.gif",
+   "animation": "boucle",
+   "forme": "toggle_off",
+   "octets": 56998
+  },
+  {
+   "cle": "ea_toggle_on",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_toggle_on.gif",
+   "animation": "boucle",
+   "forme": "toggle_on",
+   "octets": 56770
+  },
+  {
+   "cle": "ea_trash",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🗑️",
+   "fichier": "ea_trash.gif",
+   "animation": "boucle",
+   "forme": "trash",
+   "octets": 80646
+  },
+  {
+   "cle": "ea_trophy",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_trophy.gif",
+   "animation": "boucle",
+   "forme": "trophy",
+   "octets": 99672
+  },
+  {
+   "cle": "ea_unlock",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🔓",
+   "fichier": "ea_unlock.gif",
+   "animation": "boucle",
+   "forme": "unlock",
+   "octets": 73399
+  },
+  {
+   "cle": "ea_upload",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_upload.gif",
+   "animation": "boucle",
+   "forme": "upload",
+   "octets": 56787
+  },
+  {
+   "cle": "ea_user",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "👤",
+   "fichier": "ea_user.gif",
+   "animation": "boucle",
+   "forme": "user",
+   "octets": 69532
+  },
+  {
+   "cle": "ea_user_add",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_user_add.gif",
+   "animation": "boucle",
+   "forme": "user_add",
+   "octets": 52970
+  },
+  {
+   "cle": "ea_user_remove",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_user_remove.gif",
+   "animation": "boucle",
+   "forme": "user_remove",
+   "octets": 47016
+  },
+  {
+   "cle": "ea_users",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_users.gif",
+   "animation": "boucle",
+   "forme": "users",
+   "octets": 81604
+  },
+  {
+   "cle": "ea_verified",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_verified.gif",
+   "animation": "boucle",
+   "forme": "verified",
+   "octets": 131332
+  },
+  {
+   "cle": "ea_volume",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "🎫",
+   "fichier": "ea_volume.gif",
+   "animation": "boucle",
+   "forme": "volume",
+   "octets": 74707
+  },
+  {
+   "cle": "ea_wallet",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "💰",
+   "fichier": "ea_wallet.gif",
+   "animation": "boucle",
+   "forme": "wallet",
+   "octets": 70037
+  },
+  {
+   "cle": "ea_warning",
+   "categorie": "oneassist",
+   "genre": "gif",
+   "secours": "⚠️",
+   "fichier": "ea_warning.gif",
+   "animation": "boucle",
+   "forme": "warning",
+   "octets": 90781
   }
  ]
 }

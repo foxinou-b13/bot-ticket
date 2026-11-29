@@ -96,6 +96,53 @@ function cleDe(nom) {
   return null;
 }
 
+// ─── REMPLACEMENT AUTO : émoji standard → gif « ea_ » de la bibliothèque ───
+// One Assist écrivait ses ❌ ✅ ⚠️ 🎫 en émojis Unicode classiques. Dès qu'un
+// équivalent « ea_ » existe et qu'il est créé comme emoji d'application, ces
+// symboles sont remplacés à la volée dans TOUT le texte rendu (cartes v2,
+// embeds, boutons, options de menus) — sans toucher aux 500 lignes de code.
+// Si l'emoji d'app n'existe pas encore (premier démarrage, sync en cours),
+// le texte d'origine passe tel quel : jamais de trou ni de texte cassé.
+const REMPLACEMENTS = {
+  '❌': 'ea_cross', '✅': 'ea_check', '🎫': 'ea_ticket', '⚠️': 'ea_warning',
+  '🔒': 'ea_lock', '🔓': 'ea_unlock', '🔐': 'ea_lock',
+  '📁': 'ea_folder', '📂': 'ea_folder', '➕': 'ea_plus', '➖': 'ea_minus',
+  '⏳': 'ea_hourglass', '⌛': 'ea_hourglass', '✏️': 'ea_pencil', '📝': 'ea_doc',
+  '📜': 'ea_doc', '📋': 'ea_clipboard', '🗑️': 'ea_trash', '🛠️': 'ea_hammer',
+  '📬': 'ea_mail', '🛡️': 'ea_shield', '⬅️': 'ea_arrow_left', '↩️': 'ea_arrow_left',
+  '➡️': 'ea_arrow_right', '◀️': 'ea_first', '▶️': 'ea_play', '🔎': 'ea_search',
+  '🔵': 'ea_dot_blue', '🟢': 'ea_dot_green', '⚪': 'ea_dot_gray', '🔴': 'ea_dot_red',
+  '💡': 'ea_lightbulb', '🔄': 'ea_refresh', '🔁': 'ea_loop', '⚙️': 'ea_gear',
+  '🎛️': 'ea_gear', '🚫': 'ea_ban', '⛔': 'ea_ban', '🌍': 'ea_globe', '🌐': 'ea_globe',
+  '⏰': 'ea_clock', '🕒': 'ea_clock', '⏱️': 'ea_stopwatch', 'ℹ️': 'ea_info',
+  '🩺': 'ea_info', '🔔': 'ea_bell', '✨': 'ea_star', '🤖': 'ea_robot', '👤': 'ea_user',
+  '👮': 'ea_user', '🏠': 'ea_home', '👑': 'ea_crown', '💰': 'ea_wallet', '💬': 'ea_chat',
+};
+// Pile de paires [symbole, clé] : variantes avec/without U+FE0F, les plus
+// longues d'abord pour ne jamais laisser un ORNEMENT de variante orphelin.
+const PILE_REMPLACEMENTS = (() => {
+  const piles = [];
+  for (const [symbole, cle] of Object.entries(REMPLACEMENTS)) {
+    piles.push([symbole, cle]);
+    if (symbole.endsWith('\uFE0F')) piles.push([symbole.slice(0, -1), cle]);
+  }
+  return piles.sort((a, b) => b[0].length - a[0].length);
+})();
+
+/** Remplace les émojis standard connus par leur gif « ea_ » équivalent. */
+function habiller(texte) {
+  if (!texte || typeof texte !== 'string' || appEmojis.size === 0) return texte;
+  if (!PILE_REMPLACEMENTS.some(([s]) => texte.includes(s))) return texte;
+  let out = texte;
+  for (const [symbole, cle] of PILE_REMPLACEMENTS) {
+    if (!out.includes(symbole)) continue;
+    const a = appEmojis.get(cle);
+    if (!a) continue;
+    out = out.split(symbole).join(texteEmoji(cle, a.id, a.anime));
+  }
+  return out;
+}
+
 // ─── Emojis d'application : « nom → <:nom:id> » ───
 const appEmojis = new Map();
 let syncFaite = false;
@@ -324,6 +371,8 @@ module.exports = {
   emotesDe, rechercher, existe, estAnimee, cleDe, detailEmoji, estEmojiPerso, validerEmoji,
   // rendu
   ej, ejSecours, emojiPour, texte, etat,
+  // remplacement automatique standard → gif « ea_ »
+  habiller, REMPLACEMENTS,
   // application emojis
   chargerApplication, synchroniserApplication, appEmojis,
   // compatibilité

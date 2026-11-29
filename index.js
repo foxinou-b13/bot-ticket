@@ -15,8 +15,12 @@ const ticket = require('./handlers/ticketHandler');
 const emojis = require('./utils/emojis');
 const { permissionsManquantes } = require('./utils/securite');
 
+// ─── Gifs « ea_ » aux places des émojis standard (cartes, boutons, menus,
+// embeds) : un seul hook sur les builders discord.js, voir utils/emotes-patch.
+require('./utils/emotes-patch').appliquer();
+
 // ─── Version du bot (vérifiable sur /health) ───
-const VERSION = 'v2026-11-09-en-ligne-filet-actif';
+const VERSION = 'v2026-11-09-emotes-one-assist';
 const { repondre, filetDeSecurite: poserFilet } = require('./utils/panneaux');
 
 // ─── Journal de diagnostic ───

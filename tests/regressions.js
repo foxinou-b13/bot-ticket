@@ -513,7 +513,8 @@ function monde(opts = {}) {
 
   await test('emojis : repli automatique sur l\'emoji classique si non installé', () => {
     const e = require('../utils/emojis');
-    if (e.NOMS.length !== 270) throw new Error('catalogue incomplet : ' + e.NOMS.length);
+    // 270 emotes « oa_ » d'origine + 93 emotes « ea_ » de One Assist (lot du 09/11)
+    if (e.NOMS.length !== 363) throw new Error('catalogue incomplet : ' + e.NOMS.length);
     for (const nom of e.NOMS) {
       const valeur = e.ej('serveur-inconnu', nom);
       if (!valeur) throw new Error('aucun secours pour ' + nom);
