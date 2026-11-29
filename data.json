@@ -171,25 +171,7 @@
       "panelSent": true,
       "panelMessageId": "1569295614481539185",
       "counter": 12,
-      "open": {
-        "1576694642697834598": {
-          "numero": 12,
-          "userId": "1497375017980137534",
-          "sujet": "Test",
-          "typeId": "bouton:bmw10fbjrsdf",
-          "typeNom": "Création de bot",
-          "typeEmoji": "🤖",
-          "staffRoleIds": [
-            "1546923961739120741",
-            "1546924153330860114",
-            "1546923314369536090"
-          ],
-          "claimedBy": null,
-          "createdAt": 1795983696565,
-          "guildId": "1539668540787925052",
-          "messageId": "1576694644195074240"
-        }
-      },
+      "open": {},
       "panelMode": "menu",
       "panel": {
         "titre": "Recruitment Support",
