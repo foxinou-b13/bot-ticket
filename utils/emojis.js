@@ -94,11 +94,27 @@ const ANCIENNES = {
   oa_drapeau: 'ea_flag',
 };
 
+// Les variantes agrandies ont de nouveaux IDs, sans supprimer les anciennes :
+// ainsi les messages déjà publiés (notamment les DM) restent lisibles.
+const SUFFIXE_GRAND = '_g128';
+const CLES_GRANDES = NOMS.filter(n => n.startsWith('ea_'));
+function nomGrand(cle) { return `${cle}${SUFFIXE_GRAND}`; }
 function cleDe(nom) {
   if (!nom) return null;
   if (PAR_CLE.has(nom)) return nom;
+  if (nom.endsWith(SUFFIXE_GRAND)) {
+    const base = nom.slice(0, -SUFFIXE_GRAND.length);
+    if (base.startsWith('ea_') && PAR_CLE.has(base)) return base;
+  }
   if (ANCIENNES[nom] && PAR_CLE.has(ANCIENNES[nom])) return ANCIENNES[nom];
   return null;
+}
+
+// Pendant la création progressive, garde l'ancienne version en repli.
+function applicationPour(cle) {
+  const nom = cle && cle.startsWith('ea_') && appEmojis.has(nomGrand(cle)) ? nomGrand(cle) : cle;
+  const emoji = appEmojis.get(nom);
+  return emoji ? { nom, ...emoji } : null;
 }
 
 // ─── REMPLACEMENT AUTO : émoji standard → gif « ea_ » de la bibliothèque ───
@@ -156,8 +172,8 @@ function reparerOrphelins(texte) {
     // le nom peut être une ancienne clé (oa_membre) : on passe par la table
     // d'alias pour retrouver l'emote réellement vivante.
     const cle = cleDe(nom);
-    const a = appEmojis.get(cle) || appEmojis.get(nom);
-    return a ? texteEmoji(cle || nom, a.id, a.anime) : brut;
+    const a = applicationPour(cle || nom);
+    return a ? texteEmoji(a.nom, a.id, a.anime) : brut;
   });
 }
 
@@ -173,12 +189,23 @@ function habiller(texte) {
   if (PILE_REMPLACEMENTS.some(([s]) => out.includes(s))) {
     for (const [symbole, cle] of PILE_REMPLACEMENTS) {
       if (!out.includes(symbole)) continue;
-      const a = appEmojis.get(cle);
+      const a = applicationPour(cle);
       if (!a) continue;
-      out = out.split(symbole).join(texteEmoji(cle, a.id, a.anime));
+      out = out.split(symbole).join(texteEmoji(a.nom, a.id, a.anime));
     }
   }
-  if (out.includes(':')) out = reparerOrphelins(out);
+  if (out.includes(':')) {
+    // Ne remplace que les anciens IDs réellement détenus par l'application,
+    // jamais un emoji de serveur homonyme choisi par un administrateur.
+    out = out.replace(/<a?:([a-z0-9_]+):(\d+)>/gi, (brut, nom, id) => {
+      const ancien = appEmojis.get(nom);
+      const cle = cleDe(nom);
+      const cible = cle && applicationPour(cle);
+      return ancien && ancien.id === id && cible && cible.id !== id
+        ? texteEmoji(cible.nom, cible.id, cible.anime) : brut;
+    });
+    out = reparerOrphelins(out);
+  }
   if (out.includes('\uFE0F')) out = sansVarianteOrpheline(out);
   return out;
 }
@@ -208,8 +235,8 @@ function emotePourSymbole(nom) {
   const racine = nom.replace(/\uFE0F$/, '');
   const cible = REMPLACEMENTS[nom] || REMPLACEMENTS[racine + '\uFE0F'] || REMPLACEMENTS[racine];
   if (!cible) return null;
-  const a = appEmojis.get(cible);
-  return a ? { name: cible, id: a.id, animated: !!a.anime } : null;
+  const a = applicationPour(cible);
+  return a ? { name: a.nom, id: a.id, animated: !!a.anime } : null;
 }
 
 /**
@@ -225,9 +252,18 @@ function emojiEnPlace(parent) {
     if (neuf) { try { parent.emoji = neuf; } catch { /* lecture seule */ } }
     return;
   }
-  if (v && typeof v === 'object' && !Array.isArray(v) && !v.id) {
-    const neuf = emotePourSymbole(v.name);
-    if (neuf) { try { parent.emoji = neuf; } catch { /* lecture seule */ } }
+  if (v && typeof v === 'object' && !Array.isArray(v)) {
+    if (!v.id) {
+      const neuf = emotePourSymbole(v.name);
+      if (neuf) { try { parent.emoji = neuf; } catch { /* lecture seule */ } }
+    } else {
+      const ancien = appEmojis.get(v.name);
+      const cle = cleDe(v.name);
+      const cible = cle && applicationPour(cle);
+      if (ancien && ancien.id === v.id && cible && cible.id !== v.id) {
+        try { parent.emoji = { name: cible.nom, id: cible.id, animated: !!cible.anime }; } catch { /* lecture seule */ }
+      }
+    }
   }
 }
 
@@ -236,9 +272,11 @@ const TAG_EMOTE = /<a?:([a-z0-9_]+):(\d+)>/gi;
 function detailsTagEmote(texte) {
   const m = /^\s*<a?:([a-z0-9_]+):(\d+)>/i.exec(String(texte || ''));
   if (!m) return null;
+  const original = appEmojis.get(m[1]);
   const cle = cleDe(m[1]) || m[1];
-  const a = appEmojis.get(cle);
-  return a && a.id === m[2] ? { name: cle, id: a.id, animated: !!a.anime } : null;
+  if (!original || original.id !== m[2]) return null;
+  const a = applicationPour(cle);
+  return a ? { name: a.nom, id: a.id, animated: !!a.anime } : null;
 }
 
 /** Retire les mentions d'emote des champs composant où Discord ne les rend pas. */
@@ -372,6 +410,7 @@ function maillerSorties(it) {
 const appEmojis = new Map();
 let syncFaite = false;
 let syncEnCours = null;
+let derniereLectureOk = false;
 
 function texteEmoji(nom, id, anime) {
   return `<${anime ? 'a' : ''}:${nom}:${id}>`;
@@ -384,14 +423,16 @@ async function chargerApplication(client) {
     const liste = await client.application.emojis.fetch();
     appEmojis.clear();
     for (const e of liste.values()) appEmojis.set(e.name, { id: e.id, anime: !!e.animated });
+    derniereLectureOk = true;
   } catch (erreur) {
+    derniereLectureOk = false;
     console.error('⚠️ Lecture des emojis d\'application impossible :', erreur.message);
   }
   return appEmojis;
 }
 
 function fichierDe(cle) {
-  const e = PAR_CLE.get(cle);
+  const e = PAR_CLE.get(cleDe(cle) || cle);
   if (!e) return null;
   const chemin = path.join(DOSSIER_EMOTES, e.fichier);
   return fs.existsSync(chemin) ? chemin : null;
@@ -407,9 +448,15 @@ async function synchroniserApplication(client, options = {}) {
   if (syncEnCours) return syncEnCours;
   syncEnCours = (async () => {
     await chargerApplication(client);
+    if (!derniereLectureOk) {
+      syncEnCours = null;
+      return { crees: 0, presents: etat().presents, erreur: 'lecture des emotes impossible ; aucune création tentée' };
+    }
     let crees = 0;
     let arret = null;
-    const aCreer = NOMS.filter(nom => !appEmojis.has(nom));
+    // Créer à côté des anciennes versions plutôt que les supprimer : les
+    // messages historiques continuent ainsi à afficher leurs IDs d'origine.
+    const aCreer = [...NOMS, ...CLES_GRANDES.map(nomGrand)].filter(nom => !appEmojis.has(nom));
 
     for (const nom of aCreer) {
       const chemin = fichierDe(nom);
@@ -439,10 +486,11 @@ async function synchroniserApplication(client, options = {}) {
     syncFaite = true;
     syncEnCours = null;
     if (!options.silencieux) {
-      console.log(`🎨 Bibliothèque d'emotes : ${appEmojis.size}/${NOMS.length} disponible(s)` +
+      const e = etat();
+      console.log(`🎨 Bibliothèque d'emotes : ${e.presents}/${e.total} disponible(s) · agrandies ${e.grandesPresentes}/${CLES_GRANDES.length}` +
         (crees ? ` · ${crees} créée(s)` : '') + (arret ? ` · ${arret}` : ''));
     }
-    return { crees, presents: appEmojis.size, erreur: arret };
+    return { crees, presents: etat().presents, erreur: arret };
   })();
   return syncEnCours;
 }
@@ -469,8 +517,8 @@ function rafraichir(guild) {
  */
 function ej(guildOrId, nom) {
   const cle = cleDe(nom) || nom;
-  const app = appEmojis.get(cle);
-  if (app) return texteEmoji(cle, app.id, app.anime);
+  const app = applicationPour(cle);
+  if (app) return texteEmoji(app.nom, app.id, app.anime);
   const id = guildOrId && typeof guildOrId === 'object' ? guildOrId.id : guildOrId;
   const table = enCache.get(id) || enCache.get('global');
   if (table && table.has(cle)) return table.get(cle);
@@ -481,8 +529,8 @@ function ej(guildOrId, nom) {
 /** Version sans serveur : emoji d'application si possible, sinon emoji classique. */
 function ejSecours(nom) {
   const cle = cleDe(nom) || nom;
-  const app = appEmojis.get(cle);
-  if (app) return texteEmoji(cle, app.id, app.anime);
+  const app = applicationPour(cle);
+  if (app) return texteEmoji(app.nom, app.id, app.anime);
   return SECOURS[cle] || SECOURS[nom] || '';
 }
 
@@ -527,7 +575,10 @@ function validerEmoji(valeur, guild) {
 /** État de la bibliothèque : {presents, total, manquants[]}. */
 function etat() {
   const manquants = NOMS.filter(nom => !appEmojis.has(nom));
-  return { presents: appEmojis.size, total: NOMS.length, manquants, prete: manquants.length === 0 };
+  const manquantsGrands = CLES_GRANDES.filter(cle => !appEmojis.has(nomGrand(cle)));
+  return { presents: NOMS.length - manquants.length, total: NOMS.length, manquants,
+    grandesPresentes: CLES_GRANDES.length - manquantsGrands.length,
+    grandesTotal: CLES_GRANDES.length, manquantsGrands, prete: manquants.length === 0 };
 }
 
 /** Emotes d'une catégorie (pour la bibliothèque de sélection). */

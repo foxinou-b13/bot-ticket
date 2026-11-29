@@ -20,7 +20,7 @@ const { permissionsManquantes } = require('./utils/securite');
 require('./utils/emotes-patch').appliquer();
 
 // ─── Version du bot (vérifiable sur /health) ───
-const VERSION = 'v2026-11-09-emotes-recadres';
+const VERSION = 'v2026-11-29-emotes-agrandies';
 const { repondre, filetDeSecurite: poserFilet } = require('./utils/panneaux');
 
 // ─── Journal de diagnostic ───
@@ -223,7 +223,8 @@ client.once(Events.ClientReady, readyClient => {
   // de les copier dans chaque serveur. On ne relance donc plus la boucle
   // d'installation par serveur (elle consommait les 50 emplacements du serveur).
   setInterval(() => {
-    if (readyClient.application && emojis.etat().manquants.length) {
+    const etatEmotes = emojis.etat();
+    if (readyClient.application && (etatEmotes.manquants.length || etatEmotes.manquantsGrands.length)) {
       emojis.synchroniserApplication(readyClient).catch(() => {});
     }
   }, 30 * 60 * 1000);
@@ -380,6 +381,8 @@ function repondreSante(res) {
     }
     const mo = process.memoryUsage();
     morceaux.push(`memoire=${Math.round(mo.rss / 1048576)} Mo (tas ${Math.round(mo.heapUsed / 1048576)} Mo) · journal=${JOURNAL.length} ligne(s)`);
+    const etatEmotes = emojis.etat();
+    morceaux.push(`emotes-agrandies=${etatEmotes.grandesPresentes}/${etatEmotes.grandesTotal}`);
     morceaux.push(`ip-sortie=${ipSortie}`);
     morceaux.push(`auto-appel=${DERNIER_AUTO_APPEL}`);
     morceaux.push(`uptimerobot=${VISITES.uptimerobot} visite(s) · dernier : ${VISITES.dernierUptimeRobot}`);

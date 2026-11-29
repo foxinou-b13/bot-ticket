@@ -3801,11 +3801,11 @@
    "fichier": "ea_arrow_left.gif",
    "animation": "boucle",
    "forme": "arrow_left",
-   "octets": 78785,
+   "octets": 86664,
    "cadre": "128x128",
-   "dessin": "120x92",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x98",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_arrow_right",
@@ -3815,11 +3815,11 @@
    "fichier": "ea_arrow_right.gif",
    "animation": "boucle",
    "forme": "arrow_right",
-   "octets": 78225,
+   "octets": 86118,
    "cadre": "128x128",
-   "dessin": "120x92",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x98",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_ban",
@@ -3829,25 +3829,25 @@
    "fichier": "ea_ban.gif",
    "animation": "boucle",
    "forme": "ban",
-   "octets": 137703,
+   "octets": 150871,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_bank",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🏦",
    "fichier": "ea_bank.gif",
    "animation": "boucle",
    "forme": "bank",
-   "octets": 120010,
+   "octets": 132148,
    "cadre": "128x128",
-   "dessin": "120x116",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x124",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_bell",
@@ -3857,109 +3857,109 @@
    "fichier": "ea_bell.gif",
    "animation": "boucle",
    "forme": "bell",
-   "octets": 89613,
+   "octets": 99177,
    "cadre": "128x128",
-   "dessin": "120x115",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x123",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_bolt",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "⚡",
    "fichier": "ea_bolt.gif",
    "animation": "boucle",
    "forme": "bolt",
-   "octets": 83540,
+   "octets": 93479,
    "cadre": "128x128",
-   "dessin": "87x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "93x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_book",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "📖",
    "fichier": "ea_book.gif",
    "animation": "boucle",
    "forme": "book",
-   "octets": 106491,
+   "octets": 116456,
    "cadre": "128x128",
-   "dessin": "120x108",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x116",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_briefcase",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "💼",
    "fichier": "ea_briefcase.gif",
    "animation": "boucle",
    "forme": "briefcase",
-   "octets": 120412,
+   "octets": 132532,
    "cadre": "128x128",
-   "dessin": "120x104",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x111",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_bug",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🐛",
    "fichier": "ea_bug.gif",
    "animation": "boucle",
    "forme": "bug",
-   "octets": 139427,
+   "octets": 152644,
    "cadre": "128x128",
-   "dessin": "110x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "117x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_calendar",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "📅",
    "fichier": "ea_calendar.gif",
    "animation": "boucle",
    "forme": "calendar",
-   "octets": 139538,
+   "octets": 152152,
    "cadre": "128x128",
-   "dessin": "120x113",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x121",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_cart",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🛒",
    "fichier": "ea_cart.gif",
    "animation": "boucle",
    "forme": "cart",
-   "octets": 87916,
+   "octets": 97835,
    "cadre": "128x128",
-   "dessin": "119x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "127x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_chart",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "📊",
    "fichier": "ea_chart.gif",
    "animation": "boucle",
    "forme": "chart",
-   "octets": 131976,
+   "octets": 143609,
    "cadre": "128x128",
-   "dessin": "119x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "127x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_chat",
@@ -3969,11 +3969,11 @@
    "fichier": "ea_chat.gif",
    "animation": "boucle",
    "forme": "chat",
-   "octets": 100813,
+   "octets": 108478,
    "cadre": "128x128",
-   "dessin": "120x105",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x112",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_check",
@@ -3983,11 +3983,11 @@
    "fichier": "ea_check.gif",
    "animation": "boucle",
    "forme": "check",
-   "octets": 102979,
+   "octets": 113288,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_clipboard",
@@ -3997,11 +3997,11 @@
    "fichier": "ea_clipboard.gif",
    "animation": "boucle",
    "forme": "clipboard",
-   "octets": 159772,
+   "octets": 174956,
    "cadre": "128x128",
-   "dessin": "96x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "102x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_clock",
@@ -4011,25 +4011,25 @@
    "fichier": "ea_clock.gif",
    "animation": "boucle",
    "forme": "clock",
-   "octets": 165744,
+   "octets": 181058,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_coin",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🪙",
    "fichier": "ea_coin.gif",
    "animation": "boucle",
    "forme": "coin",
-   "octets": 145209,
+   "octets": 159426,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_cross",
@@ -4039,11 +4039,11 @@
    "fichier": "ea_cross.gif",
    "animation": "boucle",
    "forme": "cross",
-   "octets": 94137,
+   "octets": 103497,
    "cadre": "128x128",
-   "dessin": "120x108",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x115",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_crown",
@@ -4053,11 +4053,11 @@
    "fichier": "ea_crown.gif",
    "animation": "boucle",
    "forme": "crown",
-   "octets": 125957,
+   "octets": 138039,
    "cadre": "128x128",
-   "dessin": "110x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "117x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_doc",
@@ -4067,39 +4067,39 @@
    "fichier": "ea_doc.gif",
    "animation": "boucle",
    "forme": "doc",
-   "octets": 131247,
+   "octets": 142787,
    "cadre": "128x128",
-   "dessin": "90x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "96x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_door_in",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🚪",
    "fichier": "ea_door_in.gif",
    "animation": "boucle",
    "forme": "door_in",
-   "octets": 52060,
+   "octets": 56447,
    "cadre": "128x128",
-   "dessin": "120x113",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x120",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_door_out",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🚪",
    "fichier": "ea_door_out.gif",
    "animation": "boucle",
    "forme": "door_out",
-   "octets": 50391,
+   "octets": 55636,
    "cadre": "128x128",
-   "dessin": "120x113",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x120",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_dot_blue",
@@ -4109,11 +4109,11 @@
    "fichier": "ea_dot_blue.gif",
    "animation": "boucle",
    "forme": "dot_blue",
-   "octets": 117359,
+   "octets": 127846,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_dot_gray",
@@ -4123,11 +4123,11 @@
    "fichier": "ea_dot_gray.gif",
    "animation": "boucle",
    "forme": "dot_gray",
-   "octets": 110908,
+   "octets": 120764,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_dot_green",
@@ -4137,11 +4137,11 @@
    "fichier": "ea_dot_green.gif",
    "animation": "boucle",
    "forme": "dot_green",
-   "octets": 119449,
+   "octets": 130484,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_dot_red",
@@ -4151,39 +4151,39 @@
    "fichier": "ea_dot_red.gif",
    "animation": "boucle",
    "forme": "dot_red",
-   "octets": 114611,
+   "octets": 125456,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_dot_yellow",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🟡",
    "fichier": "ea_dot_yellow.gif",
    "animation": "boucle",
    "forme": "dot_yellow",
-   "octets": 117638,
+   "octets": 128439,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_download",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "⬇️",
    "fichier": "ea_download.gif",
    "animation": "boucle",
    "forme": "download",
-   "octets": 77649,
+   "octets": 83991,
    "cadre": "128x128",
-   "dessin": "113x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "120x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_first",
@@ -4193,39 +4193,39 @@
    "fichier": "ea_first.gif",
    "animation": "boucle",
    "forme": "first",
-   "octets": 117690,
+   "octets": 128583,
    "cadre": "128x128",
-   "dessin": "120x109",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x116",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_flag",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🚩",
    "fichier": "ea_flag.gif",
    "animation": "boucle",
    "forme": "flag",
-   "octets": 84629,
+   "octets": 93430,
    "cadre": "128x128",
-   "dessin": "92x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "99x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_flame",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🔥",
    "fichier": "ea_flame.gif",
    "animation": "boucle",
    "forme": "flame",
-   "octets": 124819,
+   "octets": 136404,
    "cadre": "128x128",
-   "dessin": "85x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "90x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_folder",
@@ -4235,11 +4235,11 @@
    "fichier": "ea_folder.gif",
    "animation": "boucle",
    "forme": "folder",
-   "octets": 80369,
+   "octets": 85127,
    "cadre": "128x128",
-   "dessin": "120x112",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x119",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_gear",
@@ -4249,25 +4249,25 @@
    "fichier": "ea_gear.gif",
    "animation": "boucle",
    "forme": "gear",
-   "octets": 188400,
+   "octets": 207084,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_gift",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🎁",
    "fichier": "ea_gift.gif",
    "animation": "boucle",
    "forme": "gift",
-   "octets": 96925,
+   "octets": 105944,
    "cadre": "128x128",
-   "dessin": "108x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "115x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_globe",
@@ -4277,11 +4277,11 @@
    "fichier": "ea_globe.gif",
    "animation": "boucle",
    "forme": "globe",
-   "octets": 156137,
+   "octets": 171079,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_hammer",
@@ -4291,11 +4291,11 @@
    "fichier": "ea_hammer.gif",
    "animation": "boucle",
    "forme": "hammer",
-   "octets": 91662,
+   "octets": 100962,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_hashtag",
@@ -4305,39 +4305,39 @@
    "fichier": "ea_hashtag.gif",
    "animation": "boucle",
    "forme": "hashtag",
-   "octets": 103891,
+   "octets": 113300,
    "cadre": "128x128",
-   "dessin": "120x111",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x118",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_headset",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🎧",
    "fichier": "ea_headset.gif",
    "animation": "boucle",
    "forme": "headset",
-   "octets": 118636,
+   "octets": 129027,
    "cadre": "128x128",
-   "dessin": "120x119",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x127",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_heart",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "❤️",
    "fichier": "ea_heart.gif",
    "animation": "boucle",
    "forme": "heart",
-   "octets": 76742,
+   "octets": 85233,
    "cadre": "128x128",
-   "dessin": "112x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "120x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_home",
@@ -4347,11 +4347,11 @@
    "fichier": "ea_home.gif",
    "animation": "boucle",
    "forme": "home",
-   "octets": 133092,
+   "octets": 145584,
    "cadre": "128x128",
-   "dessin": "120x119",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x127",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_hourglass",
@@ -4361,25 +4361,25 @@
    "fichier": "ea_hourglass.gif",
    "animation": "boucle",
    "forme": "hourglass",
-   "octets": 72555,
+   "octets": 79796,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_id_card",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🪪",
    "fichier": "ea_id_card.gif",
    "animation": "boucle",
    "forme": "id_card",
-   "octets": 124714,
+   "octets": 136631,
    "cadre": "128x128",
-   "dessin": "120x90",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x96",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_info",
@@ -4389,39 +4389,39 @@
    "fichier": "ea_info.gif",
    "animation": "boucle",
    "forme": "info",
-   "octets": 155018,
+   "octets": 169620,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_last",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "⏭️",
    "fichier": "ea_last.gif",
    "animation": "boucle",
    "forme": "last",
-   "octets": 117355,
+   "octets": 128821,
    "cadre": "128x128",
-   "dessin": "120x109",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x116",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_levelup",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🆙",
    "fichier": "ea_levelup.gif",
    "animation": "boucle",
    "forme": "levelup",
-   "octets": 96918,
+   "octets": 107840,
    "cadre": "128x128",
-   "dessin": "93x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "99x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_lightbulb",
@@ -4431,25 +4431,25 @@
    "fichier": "ea_lightbulb.gif",
    "animation": "boucle",
    "forme": "lightbulb",
-   "octets": 99744,
+   "octets": 109697,
    "cadre": "128x128",
-   "dessin": "120x119",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x127",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_link",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🔗",
    "fichier": "ea_link.gif",
    "animation": "boucle",
    "forme": "link",
-   "octets": 98879,
+   "octets": 111579,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_lock",
@@ -4459,11 +4459,11 @@
    "fichier": "ea_lock.gif",
    "animation": "boucle",
    "forme": "lock",
-   "octets": 89839,
+   "octets": 98312,
    "cadre": "128x128",
-   "dessin": "96x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "102x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_loop",
@@ -4473,11 +4473,11 @@
    "fichier": "ea_loop.gif",
    "animation": "boucle",
    "forme": "loop",
-   "octets": 86616,
+   "octets": 94977,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_mail",
@@ -4487,53 +4487,53 @@
    "fichier": "ea_mail.gif",
    "animation": "boucle",
    "forme": "mail",
-   "octets": 116964,
+   "octets": 126462,
    "cadre": "128x128",
-   "dessin": "120x102",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x108",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_medal",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🏅",
    "fichier": "ea_medal.gif",
    "animation": "boucle",
    "forme": "medal",
-   "octets": 134311,
+   "octets": 148124,
    "cadre": "128x128",
-   "dessin": "114x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "122x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_megaphone",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "📣",
    "fichier": "ea_megaphone.gif",
    "animation": "boucle",
    "forme": "megaphone",
-   "octets": 137674,
+   "octets": 151757,
    "cadre": "128x128",
-   "dessin": "120x104",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x111",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_mic",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🎤",
    "fichier": "ea_mic.gif",
    "animation": "boucle",
    "forme": "mic",
-   "octets": 136491,
+   "octets": 151017,
    "cadre": "128x128",
-   "dessin": "111x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "118x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_minus",
@@ -4543,53 +4543,53 @@
    "fichier": "ea_minus.gif",
    "animation": "boucle",
    "forme": "minus",
-   "octets": 29805,
+   "octets": 32483,
    "cadre": "128x128",
-   "dessin": "120x50",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x53",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_music",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🎵",
    "fichier": "ea_music.gif",
    "animation": "boucle",
    "forme": "music",
-   "octets": 119319,
+   "octets": 130989,
    "cadre": "128x128",
-   "dessin": "108x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "115x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_mute",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🔇",
    "fichier": "ea_mute.gif",
    "animation": "boucle",
    "forme": "mute",
-   "octets": 88257,
+   "octets": 97049,
    "cadre": "128x128",
-   "dessin": "120x87",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x93",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_pause",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "⏸️",
    "fichier": "ea_pause.gif",
    "animation": "boucle",
    "forme": "pause",
-   "octets": 119449,
+   "octets": 129376,
    "cadre": "128x128",
-   "dessin": "97x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "103x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_pencil",
@@ -4599,11 +4599,11 @@
    "fichier": "ea_pencil.gif",
    "animation": "boucle",
    "forme": "pencil",
-   "octets": 71547,
+   "octets": 79217,
    "cadre": "128x128",
-   "dessin": "120x90",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x96",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_play",
@@ -4613,11 +4613,11 @@
    "fichier": "ea_play.gif",
    "animation": "boucle",
    "forme": "play",
-   "octets": 114667,
+   "octets": 124981,
    "cadre": "128x128",
-   "dessin": "105x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "112x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_plus",
@@ -4627,53 +4627,53 @@
    "fichier": "ea_plus.gif",
    "animation": "boucle",
    "forme": "plus",
-   "octets": 90409,
+   "octets": 99586,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_podium",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🥇",
    "fichier": "ea_podium.gif",
    "animation": "boucle",
    "forme": "podium",
-   "octets": 70509,
+   "octets": 76298,
    "cadre": "128x128",
-   "dessin": "120x113",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x120",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_question",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "❓",
    "fichier": "ea_question.gif",
    "animation": "boucle",
    "forme": "question",
-   "octets": 185475,
+   "octets": 202649,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_rank",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🏅",
    "fichier": "ea_rank.gif",
    "animation": "boucle",
    "forme": "rank",
-   "octets": 106718,
+   "octets": 117567,
    "cadre": "128x128",
-   "dessin": "112x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "120x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_refresh",
@@ -4683,11 +4683,11 @@
    "fichier": "ea_refresh.gif",
    "animation": "boucle",
    "forme": "refresh",
-   "octets": 84660,
+   "octets": 91881,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_robot",
@@ -4697,39 +4697,39 @@
    "fichier": "ea_robot.gif",
    "animation": "boucle",
    "forme": "robot",
-   "octets": 103739,
+   "octets": 111861,
    "cadre": "128x128",
-   "dessin": "120x108",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x115",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_rocket",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🚀",
    "fichier": "ea_rocket.gif",
    "animation": "boucle",
    "forme": "rocket",
-   "octets": 107448,
+   "octets": 119127,
    "cadre": "128x128",
-   "dessin": "91x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "97x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_save",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "💾",
    "fichier": "ea_save.gif",
    "animation": "boucle",
    "forme": "save",
-   "octets": 146654,
+   "octets": 156869,
    "cadre": "128x128",
-   "dessin": "108x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "115x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_search",
@@ -4739,11 +4739,11 @@
    "fichier": "ea_search.gif",
    "animation": "boucle",
    "forme": "search",
-   "octets": 107746,
+   "octets": 118316,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_shield",
@@ -4753,67 +4753,67 @@
    "fichier": "ea_shield.gif",
    "animation": "boucle",
    "forme": "shield",
-   "octets": 119959,
+   "octets": 133070,
    "cadre": "128x128",
-   "dessin": "94x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "101x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_shield_ok",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🛡️",
    "fichier": "ea_shield_ok.gif",
    "animation": "boucle",
    "forme": "shield_ok",
-   "octets": 82191,
+   "octets": 90119,
    "cadre": "128x128",
-   "dessin": "93x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "99x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_signal",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "📶",
    "fichier": "ea_signal.gif",
    "animation": "boucle",
    "forme": "signal",
-   "octets": 108026,
+   "octets": 117286,
    "cadre": "128x128",
-   "dessin": "120x102",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x109",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_skip",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "⏭️",
    "fichier": "ea_skip.gif",
    "animation": "boucle",
    "forme": "skip",
-   "octets": 134061,
+   "octets": 147325,
    "cadre": "128x128",
-   "dessin": "120x114",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x122",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_spinner",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🔄",
    "fichier": "ea_spinner.gif",
    "animation": "boucle",
    "forme": "spinner",
-   "octets": 95724,
+   "octets": 103729,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_star",
@@ -4823,25 +4823,25 @@
    "fichier": "ea_star.gif",
    "animation": "boucle",
    "forme": "star",
-   "octets": 121912,
+   "octets": 134619,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_stop",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "⏹️",
    "fichier": "ea_stop.gif",
    "animation": "boucle",
    "forme": "stop",
-   "octets": 102428,
+   "octets": 111682,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_stopwatch",
@@ -4851,39 +4851,39 @@
    "fichier": "ea_stopwatch.gif",
    "animation": "boucle",
    "forme": "stopwatch",
-   "octets": 139744,
+   "octets": 154275,
    "cadre": "128x128",
-   "dessin": "100x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "107x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_tag",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🏷️",
    "fichier": "ea_tag.gif",
    "animation": "boucle",
    "forme": "tag",
-   "octets": 127594,
+   "octets": 139487,
    "cadre": "128x128",
-   "dessin": "120x118",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x126",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_thumbsup",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "👍",
    "fichier": "ea_thumbsup.gif",
    "animation": "boucle",
    "forme": "thumbsup",
-   "octets": 87163,
+   "octets": 96088,
    "cadre": "128x128",
-   "dessin": "120x107",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x114",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_ticket",
@@ -4893,39 +4893,39 @@
    "fichier": "ea_ticket.gif",
    "animation": "boucle",
    "forme": "ticket",
-   "octets": 86265,
+   "octets": 95891,
    "cadre": "128x128",
-   "dessin": "120x85",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x91",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_toggle_off",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "⚪",
    "fichier": "ea_toggle_off.gif",
    "animation": "boucle",
    "forme": "toggle_off",
-   "octets": 61747,
+   "octets": 67081,
    "cadre": "128x128",
-   "dessin": "120x51",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x54",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_toggle_on",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🧩",
+   "secours": "🟢",
    "fichier": "ea_toggle_on.gif",
    "animation": "boucle",
    "forme": "toggle_on",
-   "octets": 63514,
+   "octets": 70365,
    "cadre": "128x128",
-   "dessin": "120x51",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x54",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_trash",
@@ -4935,25 +4935,25 @@
    "fichier": "ea_trash.gif",
    "animation": "boucle",
    "forme": "trash",
-   "octets": 96772,
+   "octets": 106070,
    "cadre": "128x128",
-   "dessin": "99x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "106x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_trophy",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🏆",
    "fichier": "ea_trophy.gif",
    "animation": "boucle",
    "forme": "trophy",
-   "octets": 121806,
+   "octets": 133609,
    "cadre": "128x128",
-   "dessin": "120x118",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x126",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_unlock",
@@ -4963,25 +4963,25 @@
    "fichier": "ea_unlock.gif",
    "animation": "boucle",
    "forme": "unlock",
-   "octets": 110756,
+   "octets": 121722,
    "cadre": "128x128",
-   "dessin": "94x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "100x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_upload",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "⬆️",
    "fichier": "ea_upload.gif",
    "animation": "boucle",
    "forme": "upload",
-   "octets": 70196,
+   "octets": 75216,
    "cadre": "128x128",
-   "dessin": "105x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "112x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_user",
@@ -4991,39 +4991,39 @@
    "fichier": "ea_user.gif",
    "animation": "boucle",
    "forme": "user",
-   "octets": 106034,
+   "octets": 116598,
    "cadre": "128x128",
-   "dessin": "103x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "110x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_user_add",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "➕",
    "fichier": "ea_user_add.gif",
    "animation": "boucle",
    "forme": "user_add",
-   "octets": 66762,
+   "octets": 73376,
    "cadre": "128x128",
-   "dessin": "120x102",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x108",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_user_remove",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "➖",
    "fichier": "ea_user_remove.gif",
    "animation": "boucle",
    "forme": "user_remove",
-   "octets": 60964,
+   "octets": 66337,
    "cadre": "128x128",
-   "dessin": "120x106",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x113",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_users",
@@ -5033,39 +5033,39 @@
    "fichier": "ea_users.gif",
    "animation": "boucle",
    "forme": "users",
-   "octets": 108582,
+   "octets": 118285,
    "cadre": "128x128",
-   "dessin": "120x109",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x116",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_verified",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "✅",
    "fichier": "ea_verified.gif",
    "animation": "boucle",
    "forme": "verified",
-   "octets": 170915,
+   "octets": 189002,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_volume",
    "categorie": "oneassist",
    "genre": "gif",
-   "secours": "🎫",
+   "secours": "🔊",
    "fichier": "ea_volume.gif",
    "animation": "boucle",
    "forme": "volume",
-   "octets": 115327,
+   "octets": 127377,
    "cadre": "128x128",
-   "dessin": "120x99",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x106",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_wallet",
@@ -5075,11 +5075,11 @@
    "fichier": "ea_wallet.gif",
    "animation": "boucle",
    "forme": "wallet",
-   "octets": 95006,
+   "octets": 102224,
    "cadre": "128x128",
-   "dessin": "120x120",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x128",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   },
   {
    "cle": "ea_warning",
@@ -5089,11 +5089,11 @@
    "fichier": "ea_warning.gif",
    "animation": "boucle",
    "forme": "warning",
-   "octets": 109717,
+   "octets": 124421,
    "cadre": "128x128",
-   "dessin": "120x104",
-   "remplissage": 0.938,
-   "recadre": "2026-11-09"
+   "dessin": "128x111",
+   "remplissage": 1,
+   "recadre": "2026-11-29"
   }
  ]
 }

@@ -1261,7 +1261,7 @@ function carteTicket(t, options = {}) {
   carte.addSeparatorComponents(new SeparatorBuilder().setDivider(true).setSpacing(SeparatorSpacingSize.Small));
   const infos = [
     `${emojis.ej(t.guildId, 'oa_membre')} **Ouvert par** : <@${t.userId}>`,
-    `${emojis.ej(t.guildId, 'oa_attente')} **Statut** : ${t.claimedBy ? `pris en charge par <@${t.claimedBy}>` : 'en attente du staff'}`,
+    `${emojis.ej(t.guildId, t.claimedBy ? 'oa_pris' : 'oa_attente')} **Statut** : ${t.claimedBy ? `pris en charge par <@${t.claimedBy}>` : 'en attente du staff'}`,
   ];
   if (t.typeNom) infos.push(`${emojis.ej(t.guildId, 'oa_epingle')} **Type** : ${t.typeEmoji ? t.typeEmoji + ' ' : ''}${t.typeNom}`);
   // Libellé « Raison : » (le « de l'ouverture » a été retiré sur demande) puis
@@ -2376,6 +2376,15 @@ const CATEGORIE_EMOTE = {
   royal: '👑 Royal', staff: '🛡️ Staff', tickets: '🎫 Tickets', economie: '💰 Économie',
   gaming: '🎮 Gaming', communaute: '💬 Communauté',
   securite: '🔒 Sécurité', systeme: '⚙️ Système', premium: '💎 Premium',
+  oneassist: '🎫 One Assist',
+};
+
+// Chaque icône décrit sa catégorie : ne pas prendre la première emote au
+// hasard (la catégorie One Assist commençait par une flèche de navigation).
+const ICONE_CATEGORIE_EMOTE = {
+  royal: 'ea_crown', staff: 'ea_shield', tickets: 'ea_ticket', economie: 'ea_wallet',
+  gaming: 'oa_game_manette', communaute: 'ea_chat', securite: 'ea_lock',
+  systeme: 'ea_gear', premium: 'oa_prem_diamant', oneassist: 'ea_ticket',
 };
 
 /** Libellé court et lisible d'une emote (« oa_eco_piece » → « pièce · Économie »). */
@@ -2408,12 +2417,14 @@ function composantsBibliotheque(guild, b, itemId, categorie = null, page = 0) {
     .setMinValues(1)
     .setMaxValues(1);
   for (const cat of emojis.CATEGORIES) {
-    const premier = emojis.emotesDe(cat)[0];
     const o = new StringSelectMenuOptionBuilder()
       .setLabel((CATEGORIE_EMOTE[cat] || cat).replace(/^\S+\s/, ''))
       .setValue(cat)
       .setDescription(`${emojis.emotesDe(cat).length} emotes · dont ${emojis.emotesDe(cat).filter(e => e.genre === 'gif').length} animées`);
-    try { o.setEmoji(premier ? emojis.ej(guild, premier.cle) : '📦'); } catch { /* sans emoji */ }
+    const icone = ICONE_CATEGORIE_EMOTE[cat];
+    if (icone) {
+      try { o.setEmoji(emojis.emojiPour(guild, icone)); } catch { /* sans emoji */ }
+    }
     menuCat.addOptions(o);
   }
   lignes.push(new ActionRowBuilder().addComponents(menuCat));
@@ -2447,13 +2458,13 @@ function composantsBibliotheque(guild, b, itemId, categorie = null, page = 0) {
       if (courante > 0) {
         nav.push(new ButtonBuilder()
           .setCustomId(`tktb:emote-page:${itemId}:${categorie}:${courante - 1}`)
-          .setLabel('Précédentes').setEmoji('◀️').setStyle(ButtonStyle.Secondary));
+          .setLabel('Précédentes').setEmoji('⬅️').setStyle(ButtonStyle.Secondary));
       }
       if (courante < pages - 1) {
         nav.push(new ButtonBuilder()
           .setCustomId(`tktb:emote-page:${itemId}:${categorie}:${courante + 1}`)
           .setLabel(`Suivantes (${courante * 25 + 26}-${Math.min(toutes.length, courante * 25 + 50)})`)
-          .setEmoji('▶️').setStyle(ButtonStyle.Primary));
+          .setEmoji('➡️').setStyle(ButtonStyle.Primary));
       }
       if (nav.length) lignes.push(new ActionRowBuilder().addComponents(nav));
     }
@@ -2488,7 +2499,7 @@ async function afficherBibliotheque(interaction, itemId, categorie = null, compl
     const nb = emojis.emotesDe(categorie).filter(e => e.genre === 'gif').length;
     const pages = Math.max(1, Math.ceil(liste.length / 25));
     entete.push(`**${CATEGORIE_EMOTE[categorie] || categorie}** — ${liste.length} emotes, dont **${nb} animées**`);
-    if (pages > 1) entete.push(`Page **${page + 1}/${pages}** — boutons ◀️ / ▶️ pour voir les autres.`);
+    if (pages > 1) entete.push(`Page **${page + 1}/${pages}** — boutons ⬅️ / ➡️ pour voir les autres.`);
     entete.push('Choisis-en une : elle s\'affichera directement sur ton bouton.');
   } else {
     entete.push('1️⃣ Choisis une **catégorie** dans le menu.');
