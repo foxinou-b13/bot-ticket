@@ -221,7 +221,7 @@ function emotePourSymbole(nom) {
 function emojiEnPlace(parent) {
   const v = parent.emoji;
   if (typeof v === 'string') {
-    const neuf = emotePourSymbole(v);
+    const neuf = detailsTagEmote(v) || emotePourSymbole(v);
     if (neuf) { try { parent.emoji = neuf; } catch { /* lecture seule */ } }
     return;
   }
@@ -231,22 +231,78 @@ function emojiEnPlace(parent) {
   }
 }
 
+const TAG_EMOTE = /<a?:([a-z0-9_]+):(\d+)>/gi;
+
+function detailsTagEmote(texte) {
+  const m = /^\s*<a?:([a-z0-9_]+):(\d+)>/i.exec(String(texte || ''));
+  if (!m) return null;
+  const cle = cleDe(m[1]) || m[1];
+  const a = appEmojis.get(cle);
+  return a && a.id === m[2] ? { name: cle, id: a.id, animated: !!a.anime } : null;
+}
+
+/** Retire les mentions d'emote des champs composant où Discord ne les rend pas. */
+function texteSansMarkupEmote(texte) {
+  return String(texte || '').replace(TAG_EMOTE, '').replace(/^[\t ]+/, '').replace(/[\t ]{2,}/g, ' ');
+}
+
+/** API de builder : icône de tête → champ emoji Discord; texte seul dans le label. */
+function labelComposant(texte, builder) {
+  const habille = habiller(texte);
+  const emoji = detailsTagEmote(habille);
+  if (emoji && builder && !builder.data?.emoji && typeof builder.setEmoji === 'function') {
+    try { builder.setEmoji(emoji); } catch { /* valeur déjà configurée ou builder atypique */ }
+  }
+  return texteSansMarkupEmote(habille);
+}
+
+/** Placeholder / description sans support emoji : texte sans markup brut. */
+function texteComposant(texte) {
+  return texteSansMarkupEmote(habiller(texte));
+}
+
 function maillerEnPlace(noeud, cle) {
   if (noeud === null || noeud === undefined) return;
   if (typeof noeud === 'string' || typeof noeud !== 'object') return;
   if (noeud instanceof Set || noeud instanceof Map) return;
   let cles;
   try { cles = Object.keys(noeud); } catch { return; }
+
+  // Discord ne parse PAS les mentions d'emotes dans les placeholders ni dans
+  // les labels/descriptions des composants. Boutons et options ont un vrai
+  // champ emoji à part : on migre l'icône de tête vers ce champ avant d'effacer
+  // le markup du label. (C'est le bug du menu « Ajouter un membre » :
+  // <a:ea_users:ID> était affiché littéralement dans le placeholder.)
+  const bouton = noeud.type === 2 && typeof noeud.custom_id === 'string';
+  const option = Object.prototype.hasOwnProperty.call(noeud, 'value')
+    && typeof noeud.label === 'string' && typeof noeud.custom_id !== 'string';
+  const texteComposant = typeof noeud.custom_id === 'string' || option
+    || (typeof noeud.label === 'string' && typeof noeud.style === 'number'
+      && (noeud.min_length !== undefined || noeud.required !== undefined));
+
+  if ((bouton || option) && typeof noeud.label === 'string') {
+    const habille = habiller(noeud.label);
+    if (!noeud.emoji) {
+      const emoji = detailsTagEmote(habille);
+      if (emoji) { try { noeud.emoji = emoji; } catch { /* lecture seule */ } }
+    }
+    const propre = texteSansMarkupEmote(habille);
+    if (propre !== noeud.label) { try { noeud.label = propre; } catch { /* lecture seule */ } }
+  }
+
   for (const k of cles) {
     if (CLES_TEXTE_INTERDITES.has(k)) continue;
     let v;
     try { v = noeud[k]; } catch { continue; }
+    if (k === 'emoji') { emojiEnPlace(noeud); continue; }
     if (typeof v === 'string') {
       if (!v) continue;
       const neuf = habiller(v);
-      if (neuf !== v) { try { noeud[k] = neuf; } catch { /* en lecture seule */ } }
-    } else if (k === 'emoji') {
-      emojiEnPlace(noeud);
+      const nonRenduParDiscord = (k === 'placeholder' && (texteComposant || [3, 4, 5, 6, 7, 8].includes(noeud.type)))
+        || (k === 'label' && texteComposant)
+        || (k === 'description' && option);
+      const resultat = nonRenduParDiscord ? texteSansMarkupEmote(neuf) : neuf;
+      if (resultat !== v) { try { noeud[k] = resultat; } catch { /* lecture seule */ } }
     } else if (v && typeof v === 'object') {
       maillerEnPlace(v, k);
     }
@@ -255,9 +311,11 @@ function maillerEnPlace(noeud, cle) {
 
 /** Habille un payload complet (reply, update, edit, followUp, send). */
 function habillerPayload(payload) {
-  if (!payload || appEmojis.size === 0) return payload;
+  if (!payload) return payload;
   if (typeof payload === 'string') return habiller(payload);
   if (typeof payload !== 'object') return payload;
+  // Le nettoyage des champs non rendus par Discord reste actif même si la
+  // bibliothèque ne s'est pas encore synchronisée (aucun besoin d'ID ici).
   maillerEnPlace(payload, '');
   return payload;
 }
@@ -535,6 +593,8 @@ async function installerSiBesoin(guild) {
 module.exports = {
   habillerPayload,
   maillerSorties,
+  labelComposant,
+  texteComposant,
   // catalogue
   CATEGORIES, NOMS, SECOURS, catalogue,
   emotesDe, rechercher, existe, estAnimee, cleDe, detailEmoji, estEmojiPerso, validerEmoji,

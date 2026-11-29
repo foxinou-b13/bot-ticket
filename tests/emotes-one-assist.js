@@ -42,10 +42,13 @@ test('emoji inconnu de la table conservé (🎉)', emojis.habiller('🎉 Fiesta'
 
 // ─── le patch des builders ───
 require('../utils/emotes-patch').appliquer();
-const { ButtonBuilder, EmbedBuilder, StringSelectMenuOptionBuilder } = require('discord.js');
+const { ButtonBuilder, EmbedBuilder, ActionRowBuilder, StringSelectMenuBuilder, StringSelectMenuOptionBuilder } = require('discord.js');
 const btn = new ButtonBuilder().setEmoji('❌').setLabel('🗑️ Supprimer').setStyle(4);
 const bj = JSON.parse(JSON.stringify(btn));
-test('bouton : label et emoji habillés', /<a:ea_trash:\d+> Supprimer/.test(bj.label) && /ea_cross/.test(JSON.stringify(bj.emoji)));
+test('bouton : libellé sans markup, icône séparée', bj.label === 'Supprimer' && bj.emoji?.name === 'ea_cross');
+const btnIcon = new ButtonBuilder().setCustomId('audit:icone').setLabel('🗑️ Supprimer').setStyle(4);
+const bi = JSON.parse(JSON.stringify(btnIcon));
+test('bouton : icône de tête migrée dans le champ emoji', bi.label === 'Supprimer' && bi.emoji?.name === 'ea_trash');
 const emb = new EmbedBuilder().setTitle('⚙️ Réglages').setDescription('✅ c\'est bon').addFields({ name: '🔒 Salon', value: '🔓 ouvert' });
 const ej = JSON.parse(JSON.stringify(emb));
 test('embed : titre, description, champs habillés',
@@ -53,8 +56,20 @@ test('embed : titre, description, champs habillés',
   && /<a:ea_lock:\d+>/.test(ej.fields[0].name) && /<a:ea_unlock:\d+>/.test(ej.fields[0].value));
 const opt = new StringSelectMenuOptionBuilder().setLabel('🎫 Ouvrir').setValue('o').setEmoji('➕');
 const oj = JSON.parse(JSON.stringify(opt));
-test('option de menu : label et emoji habillés', /<a:ea_ticket:\d+> Ouvrir/.test(oj.label) && /ea_plus/.test(JSON.stringify(oj.emoji)));
-const { TextDisplayBuilder, ActionRowBuilder } = require('discord.js');
+test('option de menu : libellé sans markup et emoji séparé', oj.label === 'Ouvrir' && oj.emoji?.name === 'ea_plus');
+const optIcon = new StringSelectMenuOptionBuilder().setLabel('🎫 Ouvrir').setValue('o2');
+const oi = JSON.parse(JSON.stringify(optIcon));
+test('option de menu : icône de tête migrée dans le champ emoji', oi.label === 'Ouvrir' && oi.emoji?.name === 'ea_ticket');
+const menuUI = new StringSelectMenuBuilder().setCustomId('audit:personnes').setPlaceholder('👥 Choisis les membres');
+menuUI.addOptions(new StringSelectMenuOptionBuilder().setLabel('👥 Membre à ajouter').setValue('member').setDescription('🛡️ Accès au ticket'));
+const menuData = JSON.parse(JSON.stringify(menuUI));
+test('placeholder : texte clair, aucun markup non rendu', menuData.placeholder === 'Choisis les membres' && !/<a?:/.test(menuData.placeholder));
+const users = emojis.appEmojis.get('ea_users');
+const placeholderBrut = { type: 5, custom_id: 'ticket:ajouter-membre', placeholder: `<a:ea_users:${users.id}> Choisis le(s) membre(s) à ajouter` };
+emojis.habillerPayload(placeholderBrut);
+test('régression capture : placeholder réel « Ajouter un membre » nettoyé', placeholderBrut.placeholder === 'Choisis le(s) membre(s) à ajouter' && !/<a?:/.test(placeholderBrut.placeholder));
+test('option : texte clair, icône dans emoji, description sans markup', menuData.options[0].label === 'Membre à ajouter' && menuData.options[0].emoji?.name === 'ea_users' && menuData.options[0].description === 'Accès au ticket');
+const { TextDisplayBuilder } = require('discord.js');
 const td = new TextDisplayBuilder().setContent('🩺 Diagnostic · ℹ️ info');
 test('carte v2 (TextDisplay) : contenu habillé', (td.data.content.match(/<a:ea_info:\d+>/g) || []).length === 2 && !td.data.content.includes('🩺'));
 
@@ -63,12 +78,12 @@ test('carte v2 (TextDisplay) : contenu habillé', (td.data.content.match(/<a:ea_
 const brut = { components: [{ type: 1, components: [{ type: 2, style: 1, custom_id: 'ticket:ouvrir:abc', label: '✅ Valider', emoji: { name: '🗑️' } }] }] };
 emojis.habillerPayload(brut);
 test('payload brut : emoji de composant converti au format Discord', brut.components[0].components[0].emoji.name === 'ea_trash' && /^\d+$/.test(brut.components[0].components[0].emoji.id));
-test('payload brut : custom_id et libellé habillé', brut.components[0].components[0].custom_id === 'ticket:ouvrir:abc' && /<a:ea_check:\d+> Valider/.test(brut.components[0].components[0].label));
+test('payload brut : custom_id intact, libellé sans markup', brut.components[0].components[0].custom_id === 'ticket:ouvrir:abc' && brut.components[0].components[0].label === 'Valider' && !/<a?:/.test(brut.components[0].components[0].label));
 const rang = new ActionRowBuilder().addComponents(new ButtonBuilder().setCustomId('ticket:valider').setLabel('✅ OK').setStyle(1));
 const payBuilder = { components: [rang], embeds: [emb] };
 emojis.habillerPayload(payBuilder);
 test('payload builders : ActionRowBuilder et EmbedBuilder gardent leur classe', payBuilder.components[0] instanceof ActionRowBuilder && payBuilder.embeds[0] instanceof EmbedBuilder);
-test('payload builders : sérialisation intacte et habillée', /<a:ea_check:\d+> OK/.test(payBuilder.components[0].toJSON().components[0].label) && payBuilder.components[0].toJSON().components[0].custom_id === 'ticket:valider');
+test('payload builders : libellé, emoji et custom_id sérialisés au bon endroit', payBuilder.components[0].toJSON().components[0].label === 'OK' && payBuilder.components[0].toJSON().components[0].emoji?.name === 'ea_check' && payBuilder.components[0].toJSON().components[0].custom_id === 'ticket:valider');
 // ─── gabarit : les emotes doivent remplir le cadre comme un émoji classique ───
 // Discord rend un emoji custom dans un carré (22 px en ligne, 16 px en bouton) en
 // prenant l IMAGE entière comme cadre : un dessin de 90 px sur 128 paraît à 15 px.

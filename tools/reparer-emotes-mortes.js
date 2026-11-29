@@ -144,6 +144,11 @@ const tableau = r => (Array.isArray(r) ? r : (r && r.items) || []);
           return n;
         };
         const corrige = marcher(objet);
+        // Discord ne rend pas le markup <:nom:id> dans les placeholders,
+        // libellés/descriptions d'options et boutons. Migre les icônes de tête
+        // vers leur vrai champ « emoji » et nettoie les placeholders, sans
+        // toucher aux custom_id / values. Corrige aussi les panneaux déjà publiés.
+        emojis.habillerPayload(corrige);
         if (JSON.stringify(corrige) === JSON.stringify(brut)) continue;
         morts += nbMorts; habilles += nbHabilles;
         details.push(`${g.name} · #${s.name} · ${m.id} : ${nbMorts} référence(s) morte(s), ${nbHabilles} émoji(s) habillé(s)`);

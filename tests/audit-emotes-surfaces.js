@@ -169,6 +169,9 @@ const SEMENCES = {
     { genre: 'button', id: 'tkt:m-newtype' },
     { genre: 'button', id: 'tkt:cat:pan-1' },
     { genre: 'button', id: 'ticket:ouvrir:type-aide' },
+    // reproduit la capture mobile : le placeholder du UserSelectMenu « Ajouter
+    // un membre » contenait <a:ea_users:ID> en texte brut.
+    { genre: 'button', id: 'ticket:ajouter-membre' },
     { genre: 'button', id: 'ticket:ouvrir:inexistant' },
     { genre: 'button', id: 'bouton:mort:zzzzzz' },
   ],
@@ -190,6 +193,7 @@ function auditer(source, payload) {
   const brut = norm(payload);
   if (!brut) return;
   stats.payloads++;
+  auditerChampsSansMarkup(source, brut);
   const lignes = chaines(brut);
   const visible = lignes.map(([, v]) => v).join('\n');
   // règle 1 · unicode CONNU resté brut
@@ -211,6 +215,32 @@ function auditer(source, payload) {
     if (!connu || connu.id !== id) { stats.idsFaux++; soucis.push(`${source} : id de « ${nom} » faux (${id})`); }
     if ((entree.remplissage || 0) < 0.9) { stats.horsGabarit++; soucis.push(`${source} : « ${nom} » ne remplit le cadre (${Math.round((entree.remplissage || 0) * 100)} %)`); }
   }
+}
+
+function auditerChampsSansMarkup(source, noeud, chemin = '') {
+  if (Array.isArray(noeud)) { noeud.forEach((v, i) => auditerChampsSansMarkup(source, v, `${chemin}[${i}]`)); return; }
+  if (!noeud || typeof noeud !== 'object') return;
+  const option = Object.prototype.hasOwnProperty.call(noeud, 'value') && typeof noeud.label === 'string';
+  const composant = typeof noeud.custom_id === 'string' || option;
+  for (const [k, v] of Object.entries(noeud)) {
+    const texteNonRendu = (k === 'placeholder' && composant)
+      || (k === 'label' && composant)
+      || (k === 'description' && option);
+    if (texteNonRendu && typeof v === 'string' && /<a?:[a-z0-9_]+:\d+>/i.test(v)) {
+      soucis.push(`${source} ${chemin}.${k} : markup d'emote dans un champ où Discord ne le rend pas → ${v.slice(0, 80)}`);
+      stats.idsFaux++;
+    } else if (v && typeof v === 'object') {
+      auditerChampsSansMarkup(source, v, `${chemin}.${k}`);
+    }
+  }
+}
+
+function chercherComposant(noeud, customId) {
+  if (Array.isArray(noeud)) { for (const v of noeud) { const trouve = chercherComposant(v, customId); if (trouve) return trouve; } return null; }
+  if (!noeud || typeof noeud !== 'object') return null;
+  if (noeud.custom_id === customId) return noeud;
+  for (const v of Object.values(noeud)) { const trouve = chercherComposant(v, customId); if (trouve) return trouve; }
+  return null;
 }
 
 function auditerModal(source, payload) {
@@ -248,6 +278,13 @@ async function arpenter(G) {
       // emotes custom, donc la règle est inversée — il ne doit surtout pas en
       // contenir, et l'émoji unicode y est la seule chose qui s'affiche.
       const rendus = [cap.premier, ...(cap.envois || []), ...(cap.dms || []), ...(cap.suivis || [])].filter(Boolean);
+      if (c.id === 'ticket:ajouter-membre') {
+        const select = chercherComposant(rendus.map(norm), 'ticket:membre-choix');
+        if (!select) soucis.push(`${G} · ${c.id} : le UserSelectMenu réel n'a pas été capturé`);
+        else if (select.placeholder !== 'Choisis le(s) membre(s) à ajouter' || /<a?:/.test(select.placeholder || '')) {
+          soucis.push(`${G} · ${c.id} : placeholder inattendu/non rendu → ${select.placeholder}`);
+        }
+      }
       for (const [i, p] of rendus.entries()) auditer(`${G} · ${c.genre} ${c.id} [${i}]`, p);
       if (cap.modal) auditerModal(`${G} · modal ${c.id}`, cap.modal);
       if (c.profondeur < 3) {
@@ -263,7 +300,10 @@ async function arpenter(G) {
 }
 
 (async () => {
-  for (const [G, conf] of Object.entries(SERVEURS)) store.setGuild(G, conf);
+  for (const [G, conf] of Object.entries(SERVEURS)) {
+    store.setGuild(G, conf);
+    store.addTicket(G, 'c-x', { userId: 'u1', staffRoleIds: ['role-staff'], membres: [], messageId: 'm-msg', numero: 8 });
+  }
   const nb = [];
   for (const G of Object.keys(SERVEURS)) nb.push(await arpenter(G));
   console.log(`serveurs simulés : ${Object.keys(SERVEURS).join(', ')} · points de clic atteints : ${nb.join(' + ')}`);

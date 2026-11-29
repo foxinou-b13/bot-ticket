@@ -177,6 +177,11 @@ async function capturerScenes() {
 }
 
 // ═══════════ RENDU PNG fidèle Discord ═══════════
+const fichierEmote = nom => {
+  const cle = emojis.cleDe(nom) || nom;
+  const entree = emojis.catalogue.emotes.find(e => e.cle === cle);
+  return entree ? path.join(__dirname, '..', 'assets', 'emotes', entree.fichier) : null;
+};
 const FONT = '-font DejaVu-Sans';
 const FONTS = '-font DejaVu-Sans-Bold';
 
@@ -212,8 +217,8 @@ function rendreLigne(ligne, idx, sceneIdx, couleur, tailleTxt, tailleGif) {
       const graisse = /\*\*/.test(seg.v) || bold(ligne) ? FONTS : FONT;
       execSync(`magick -background none -size 1000x140 -gravity West ${graisse} -fill "${couleur}" -pointsize ${tailleTxt} caption:"${esc(propre)}" -trim +repage "${f}"`);
     } else {
-      const src = path.join('/home/user/discord-bot/assets/emotes', seg.nom + '.gif');
-      if (fs.existsSync(src)) {
+      const src = fichierEmote(seg.nom);
+      if (src && fs.existsSync(src)) {
         execSync(`magick "${src}[0]" -coalesce -background none -gravity center -resize ${tailleGif}x${tailleGif} -extent ${tailleGif}x${tailleGif} "${f}"`);
       } else {
         execSync(`magick -size ${tailleGif}x${tailleGif} xc:none "${f}"`);
@@ -245,8 +250,8 @@ function rendreBouton(b, sceneIdx, idx) {
   let contenu = tf;
   const nom = nomEmoji(b.emoji);
   if (nom) {
-    const src = path.join('/home/user/discord-bot/assets/emotes', nom + '.gif');
-    if (fs.existsSync(src)) {
+    const src = fichierEmote(nom);
+    if (src && fs.existsSync(src)) {
       const ef = `${dossier}/btn${idx}_e.png`;
       execSync(`magick "${src}[0]" -background none -resize 16x16 -extent 16x16 "${ef}"`);
       const cf = `${dossier}/btn${idx}_c.png`;

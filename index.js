@@ -248,6 +248,10 @@ setInterval(() => {
 
 client.on(Events.InteractionCreate, async interaction => {
   try {
+    // Filet global : tous les chemins (tickets, assistants, commandes slash,
+    // erreurs/anti-flood) passent par la normalisation Discord des composants.
+    // Ainsi aucun placeholder ne peut afficher un littéral « <a:...:ID> ».
+    emojis.maillerSorties(interaction);
     // ─── Sécurité : on ignore ce qui vient d'un autre bot ───
     if (interaction.user && interaction.user.bot) return;
 
