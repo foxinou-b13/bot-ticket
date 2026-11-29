@@ -37,56 +37,61 @@ const SECOURS = Object.fromEntries(catalogue.emotes.map(e => [e.cle, e.secours])
 
 /** Anciennes clés (v1) → nouvelle clé : rien ne casse dans le code existant. */
 const ANCIENNES = {
-  oa_billet: 'oa_ticket_ouvert',
-  oa_ouvrir: 'oa_ticket_ouvert',
-  oa_fermer: 'oa_ticket_ferme',
-  oa_pris: 'oa_ticket_pris_en_charge',
-  oa_attente: 'oa_ticket_en_attente',
-  oa_heure: 'oa_ticket_chrono',
-  oa_chrono: 'oa_ticket_chrono',
-  oa_calendrier: 'oa_ticket_chrono',
-  oa_membre: 'oa_comu_membre',
-  oa_ajouter: 'oa_comu_pouce',
-  oa_retirer: 'oa_ticket_retour',
-  oa_plus: 'oa_comu_pouce',
-  oa_moins: 'oa_ticket_retour',
-  oa_valide: 'oa_ticket_valide',
-  oa_refuse: 'oa_ticket_ferme',
-  oa_renommer: 'oa_ticket_note',
-  oa_staff: 'oa_staff_bouclier',
-  oa_support: 'oa_comu_bulle',
-  oa_loupe: 'oa_ticket_recherche',
-  oa_achat: 'oa_eco_bon_achat',
-  oa_paiement: 'oa_eco_carte',
-  oa_euro: 'oa_eco_piece',
-  oa_lien: 'oa_sys_wifi',
-  oa_question: 'oa_sys_ampoule',
-  oa_alerte: 'oa_secu_alerte',
-  oa_info: 'oa_sys_ampoule',
-  oa_note: 'oa_ticket_note',
-  oa_pouls: 'oa_eco_hausse',
-  oa_engrenage: 'oa_sys_parametre',
-  oa_megaphone: 'oa_comu_annonce',
-  oa_coeur: 'oa_comu_coeur',
-  oa_etoile: 'oa_comu_etoile',
-  oa_archive: 'oa_ticket_archive',
-  oa_dossier: 'oa_ticket_dossier',
-  oa_document: 'oa_ticket_note',
-  oa_bouclier: 'oa_staff_bouclier',
-  oa_eclair: 'oa_game_eclair',
-  oa_fusee: 'oa_sys_deploiement',
-  oa_horloge24: 'oa_sys_horloge',
-  oa_badge: 'oa_staff_badge',
-  oa_trophee: 'oa_game_trophee',
-  oa_panier: 'oa_eco_boutique',
-  oa_discussion: 'oa_comu_bulle',
-  oa_envoi: 'oa_ticket_mail',
-  oa_micro: 'oa_comu_annonce',
-  oa_ampoule: 'oa_sys_ampoule',
-  oa_epingle: 'oa_ticket_priorite',
-  oa_entree: 'oa_ticket_retour',
-  oa_pouce: 'oa_comu_pouce',
-  oa_drapeau: 'oa_ticket_urgent',
+  // Les anciennes clés pointaient vers des PNG statiques (oa_ticket_*, oa_comu_*), dessin
+  // cerclé de marges : rendu à ~15 px au lieu de 22, dans un style différent des
+  // gifs « ea_ ». Elles sont re-pointées vers l'animé équivalent dès qu'un
+  // équivalent exact existe — One Assist n'affiche plus qu'un seul jeu d'emotes,
+  // toutes au même gabarit (clefs sans équivalent : oa_* conservés, recadrés).
+  oa_billet: 'ea_ticket',
+  oa_ouvrir: 'ea_ticket',
+  oa_fermer: 'ea_lock',
+  oa_pris: 'ea_headset',
+  oa_attente: 'ea_hourglass',
+  oa_heure: 'ea_clock',
+  oa_chrono: 'ea_stopwatch',
+  oa_calendrier: 'ea_calendar',
+  oa_membre: 'ea_user',
+  oa_ajouter: 'ea_user_add',
+  oa_retirer: 'ea_user_remove',
+  oa_plus: 'ea_plus',
+  oa_moins: 'ea_minus',
+  oa_valide: 'ea_check',
+  oa_refuse: 'ea_cross',
+  oa_renommer: 'ea_pencil',
+  oa_staff: 'ea_shield',
+  oa_support: 'ea_chat',
+  oa_loupe: 'ea_search',
+  oa_achat: 'ea_cart',
+  oa_paiement: 'ea_wallet',
+  oa_euro: 'ea_coin',
+  oa_lien: 'ea_link',
+  oa_question: 'ea_question',
+  oa_alerte: 'ea_warning',
+  oa_info: 'ea_info',
+  oa_note: 'ea_doc',
+  oa_pouls: 'ea_chart',
+  oa_engrenage: 'ea_gear',
+  oa_megaphone: 'ea_megaphone',
+  oa_coeur: 'ea_heart',
+  oa_etoile: 'ea_star',
+  oa_archive: 'ea_folder',
+  oa_dossier: 'ea_folder',
+  oa_document: 'ea_doc',
+  oa_bouclier: 'ea_shield',
+  oa_eclair: 'ea_bolt',
+  oa_fusee: 'ea_rocket',
+  oa_horloge24: 'ea_clock',
+  oa_badge: 'ea_id_card',
+  oa_trophee: 'ea_trophy',
+  oa_panier: 'ea_cart',
+  oa_discussion: 'ea_chat',
+  oa_envoi: 'ea_mail',
+  oa_micro: 'ea_mic',
+  oa_ampoule: 'ea_lightbulb',
+  oa_epingle: 'ea_tag',
+  oa_entree: 'ea_door_in',
+  oa_pouce: 'ea_thumbsup',
+  oa_drapeau: 'ea_flag',
 };
 
 function cleDe(nom) {
@@ -119,6 +124,13 @@ const REMPLACEMENTS = {
   '👮': 'ea_user', '🏠': 'ea_home', '👑': 'ea_crown', '💰': 'ea_wallet', '💬': 'ea_chat',
   '👥': 'ea_users', '🧹': 'ea_trash', '🧩': 'ea_toggle_on', '🔘': 'ea_toggle_on',
   '🔹': 'ea_dot_blue', '📦': 'ea_ticket', '🔢': 'ea_hashtag', '🎨': 'ea_pencil',
+  // Compléments 2026-11-09 : repérés dans les panneaux, les journaux et les menus
+  // réellement publiés (scan des messages live), et uniquement quand le gif dit la
+  // MÊME chose — 🤝 🍀  restent en unicode faute d'équivalent exact dans la boîte.
+  '❓': 'ea_question', '❔': 'ea_question', '❤️': 'ea_heart', '🏷️': 'ea_tag',
+  '📌': 'ea_tag', '🐛': 'ea_bug', '📨': 'ea_mail', '📩': 'ea_mail', '📔': 'ea_book',
+  '📕': 'ea_book', '🚨': 'ea_warning',
+  '🔇': 'ea_mute', '🔊': 'ea_volume', '🎤': 'ea_mic', '⏸️': 'ea_pause', '🏁': 'ea_flag',
 };
 // Pile de paires [symbole, clé] : variantes avec/without U+FE0F, les plus
 // longues d'abord pour ne jamais laisser un ORNEMENT de variante orphelin.
@@ -131,18 +143,171 @@ const PILE_REMPLACEMENTS = (() => {
   return piles.sort((a, b) => b[0].length - a[0].length);
 })();
 
+/**
+ * Balises cassées du type « :ea_ticket: » (chevron et id avalés par une précédente
+ * réécriture, ou collés tels quels par un admin) : sans correction, Discord
+ * affiche le texte brut au milieu de la phrase. On ne touche que les noms qui
+ * existent réellement dans la bibliothèque, donc jamais une heure (« 12:30 »)
+ * ni un markdown.
+ */
+const ORPHELIN = /(?<![<a]):([a-z][a-z0-9_]{2,39}):(?!\d)/g;
+function reparerOrphelins(texte) {
+  return texte.replace(ORPHELIN, (brut, nom) => {
+    // le nom peut être une ancienne clé (oa_membre) : on passe par la table
+    // d'alias pour retrouver l'emote réellement vivante.
+    const cle = cleDe(nom);
+    const a = appEmojis.get(cle) || appEmojis.get(nom);
+    return a ? texteEmoji(cle || nom, a.id, a.anime) : brut;
+  });
+}
+
+/** Un émoji remplacé laisse parfois un sélecteur de variante orphelin (U+FE0F). */
+function sansVarianteOrpheline(texte) {
+  return texte.replace(/(^|[^\p{Extended_Pictographic}])\uFE0F/gu, '$1');
+}
+
 /** Remplace les émojis standard connus par leur gif « ea_ » équivalent. */
 function habiller(texte) {
   if (!texte || typeof texte !== 'string' || appEmojis.size === 0) return texte;
-  if (!PILE_REMPLACEMENTS.some(([s]) => texte.includes(s))) return texte;
   let out = texte;
-  for (const [symbole, cle] of PILE_REMPLACEMENTS) {
-    if (!out.includes(symbole)) continue;
-    const a = appEmojis.get(cle);
-    if (!a) continue;
-    out = out.split(symbole).join(texteEmoji(cle, a.id, a.anime));
+  if (PILE_REMPLACEMENTS.some(([s]) => out.includes(s))) {
+    for (const [symbole, cle] of PILE_REMPLACEMENTS) {
+      if (!out.includes(symbole)) continue;
+      const a = appEmojis.get(cle);
+      if (!a) continue;
+      out = out.split(symbole).join(texteEmoji(cle, a.id, a.anime));
+    }
   }
+  if (out.includes(':')) out = reparerOrphelins(out);
+  if (out.includes('\uFE0F')) out = sansVarianteOrpheline(out);
   return out;
+}
+
+// ─── Filet unique : TOUT ce qui sort vers Discord est habillé ───
+// Les builders sont déjà patchés, mais une partie des composants est écrite en
+// objets JSON bruts (menus de l\'assistant, options des wizards) : elle passait
+// à travers la maille. Ici, on habille le PAYLOAD complet à la sortie du
+// router, quel que soit l\'ordre qui l\'a fabriqué.
+// Les formulaires (modals) sont volontairement EXCLUS : Discord n\'y rend pas
+// les emotes custom, un « <a:ea_x:123> » y resterait écrit en toutes lettres.
+/**
+ * Habille EN PLACE, sans rien reconstruire : les builders discord.js gardent
+ * leur classe et leur mise en forme, seules les chaînes sont remplacées. (Une
+ * reconstruction complète avait, au test, transformé les ActionRowBuilder en
+ * coquilles « { data: … } » que l'API n'aurait pas su relire.)
+ */
+const CLES_TEXTE_INTERDITES = new Set([
+  'custom_id', 'value', 'url', 'type', 'style', 'id', 'flags', 'allowed_mentions',
+  'min_values', 'max_values', 'minLength', 'maxLength', 'required', 'disabled',
+  'ephemeral', 'withResponse', 'files', 'attachments', 'color',
+]);
+
+/** Nom de symbole → emote de la bibliothèque (variante avec/sans U+FE0F). */
+function emotePourSymbole(nom) {
+  if (!nom || typeof nom !== 'string') return null;
+  const racine = nom.replace(/\uFE0F$/, '');
+  const cible = REMPLACEMENTS[nom] || REMPLACEMENTS[racine + '\uFE0F'] || REMPLACEMENTS[racine];
+  if (!cible) return null;
+  const a = appEmojis.get(cible);
+  return a ? { name: cible, id: a.id, animated: !!a.anime } : null;
+}
+
+/**
+ * Bouton ou option de menu : le champ « emoji » attend un OBJET
+ * ({ name, id }) — la chaîne « <a:nom:id> » y serait refusée par l'API. On
+ * convertit donc le symbole en objet, qu'il ait été écrit en chaîne brute ou
+ * déjà normalisé en objet par le builder.
+ */
+function emojiEnPlace(parent) {
+  const v = parent.emoji;
+  if (typeof v === 'string') {
+    const neuf = emotePourSymbole(v);
+    if (neuf) { try { parent.emoji = neuf; } catch { /* lecture seule */ } }
+    return;
+  }
+  if (v && typeof v === 'object' && !Array.isArray(v) && !v.id) {
+    const neuf = emotePourSymbole(v.name);
+    if (neuf) { try { parent.emoji = neuf; } catch { /* lecture seule */ } }
+  }
+}
+
+function maillerEnPlace(noeud, cle) {
+  if (noeud === null || noeud === undefined) return;
+  if (typeof noeud === 'string' || typeof noeud !== 'object') return;
+  if (noeud instanceof Set || noeud instanceof Map) return;
+  let cles;
+  try { cles = Object.keys(noeud); } catch { return; }
+  for (const k of cles) {
+    if (CLES_TEXTE_INTERDITES.has(k)) continue;
+    let v;
+    try { v = noeud[k]; } catch { continue; }
+    if (typeof v === 'string') {
+      if (!v) continue;
+      const neuf = habiller(v);
+      if (neuf !== v) { try { noeud[k] = neuf; } catch { /* en lecture seule */ } }
+    } else if (k === 'emoji') {
+      emojiEnPlace(noeud);
+    } else if (v && typeof v === 'object') {
+      maillerEnPlace(v, k);
+    }
+  }
+}
+
+/** Habille un payload complet (reply, update, edit, followUp, send). */
+function habillerPayload(payload) {
+  if (!payload || appEmojis.size === 0) return payload;
+  if (typeof payload === 'string') return habiller(payload);
+  if (typeof payload !== 'object') return payload;
+  maillerEnPlace(payload, '');
+  return payload;
+}
+
+/**
+ * Maille sur les points de sortie d'une interaction : à appeler en tête des
+ * routers. showModal reste intact (limite Discord), tout le reste est habillé.
+ */
+const objetsDiscordMaillees = new WeakSet();
+
+function envelopperMethode(cible, meth) {
+  if (!cible || (typeof cible !== 'object' && typeof cible !== 'function')) return;
+  if (objetsDiscordMaillees.has(cible)) return;
+  const originaux = {};
+  for (const nom of meth) {
+    if (typeof cible[nom] !== 'function') continue;
+    originaux[nom] = cible[nom].bind(cible);
+  }
+  if (!Object.keys(originaux).length) return;
+  try {
+    for (const [nom, original] of Object.entries(originaux)) {
+      cible[nom] = async (...args) => {
+        const p = args[0];
+        if (typeof p === 'string') args[0] = habiller(p);
+        else if (p && typeof p === 'object') args[0] = habillerPayload(p);
+        return original(...args);
+      };
+    }
+    objetsDiscordMaillees.add(cible);
+  } catch { /* objet non extensible : les builders restent habillés en amont */ }
+}
+
+function maillerSorties(it) {
+  if (!it || it.__emoutesMaille) return it;
+  try { it.__emoutesMaille = true; } catch { /* interaction atypique */ }
+  for (const meth of ['reply', 'update', 'editReply', 'followUp']) {
+    if (typeof it[meth] !== 'function') continue;
+    const original = it[meth].bind(it);
+    try {
+      it[meth] = async (...args) => {
+        const p = args[0];
+        if (typeof p === 'string') args[0] = habiller(p);
+        else if (p && typeof p === 'object') args[0] = habillerPayload(p);
+        return original(...args);
+      };
+    } catch { /* interaction atypique, les patchs de builders restent actifs */ }
+  }
+  envelopperMethode(it.channel, ['send']);
+  envelopperMethode(it.message, ['edit']);
+  return it;
 }
 
 // ─── Emojis d'application : « nom → <:nom:id> » ───
@@ -368,6 +533,8 @@ async function installerSiBesoin(guild) {
 }
 
 module.exports = {
+  habillerPayload,
+  maillerSorties,
   // catalogue
   CATEGORIES, NOMS, SECOURS, catalogue,
   emotesDe, rechercher, existe, estAnimee, cleDe, detailEmoji, estEmojiPerso, validerEmoji,

@@ -20,6 +20,15 @@ const G = 'g-preview';
 store.setGuild(G, {
   categoryId: 'cat-p', logChannelId: 'log-p', panelChannelId: 'pan-p', staffRoleIds: ['role-staff'],
   panelMode: 'menu',
+  bouton: {
+    configure: true, categoryId: 'cat-p', panelChannelId: 'pan-p', logChannelId: 'log-p',
+    staffRoleIds: ['role-staff'], panelMessageId: 'm-panneau-b',
+    items: [
+      { id: 'b1', label: 'Création de bot', emoji: '🛠️', couleur: 'bleu', categoryId: null, staffRoleIds: ['role-staff'] },
+      { id: 'b2', label: 'Signalement bug', emoji: '🐞', couleur: 'rouge', categoryId: null, staffRoleIds: [] },
+    ],
+    panel: { titre: 'Support du serveur', description: 'Un bouton par besoin, clique celui qui te correspond.', image: null, bouton: null },
+  },
   panel: { titre: null, description: null, selecteur: null, image: null },
   types: [
     { id: 't1', nom: 'Création de bot', emoji: '🛠️', description: null, categoryId: null, staffRoleIds: ['role-staff'] },
@@ -131,6 +140,38 @@ async function capturerScenes() {
     const { payload } = require('../utils/panneaux');
     const p = norm2(payload({ titre: '🔒 Ticket fermé', texte: 'Ton ticket **Ticket : #8** est fermé.\n✅ Récapitulatif : la transcription est dans le salon des logs.\n📬 Une réponse t\'attendait ?', ephemere: false }));
     scenes.push({ nom: 'DM au membre — ticket fermé', payload: p });
+  }
+  // 7. l'assistant du mode BOUTON, étape 1 (carte réelle du routeur)
+  {
+    const cap = {};
+    const it = inter(cap, { customId: 'tktb:etape:1' });
+    await h.handleButton(it).catch(() => {});
+    const p = norm2(cap.payload || cap.edited);
+    if (p) scenes.push({ nom: 'Assistant BOUTON — étape 1/6', payload: p });
+  }
+  // 8. le wizard d'un type (6 étapes) : étape « nom »
+  {
+    const cap = {};
+    const it = inter(cap, { customId: 'tkt:wiz-act:t1:nom' });
+    await h.handleButton(it).catch(() => {});
+    const p = norm2(cap.payload || cap.edited);
+    if (p) scenes.push({ nom: 'Wizard du type — étape nom', payload: p });
+  }
+  // 9. la ligne écrite dans le salon des journaux à la fermeture
+  {
+    const cap = {};
+    const it = inter(cap, { customId: 'ticket:confirmer-fermeture' });
+    await h.handleButton(it).catch(() => {});
+    const p = norm2((cap.sent && cap.sent[0]) || cap.payload);
+    if (p) scenes.push({ nom: 'Journal — trace de fermeture dans #logs', payload: p });
+  }
+  // 10. erreur : bouton d'un panneau supprimé (mode BOUTON)
+  {
+    const cap = {};
+    const it = inter(cap, { customId: 'tktb:btn:mort' });
+    await h.handleButton(it).catch(() => {});
+    const p = norm2(cap.payload || cap.edited);
+    if (p) scenes.push({ nom: "Erreur — bouton d'un panneau supprimé", payload: p });
   }
   return scenes;
 }
@@ -285,13 +326,21 @@ async function main() {
     execSync(`magick -background "#1e1f22" -fill "#949ba4" -size 460x ${FONT} -pointsize 13 -gravity West caption:"${esc(s.nom)}" -trim +repage -bordercolor "#1e1f22" -border 6x4 "${dossier}/legende.png" && magick "${dossier}/legende.png" "${planche}" -background "#313338" -append "${planche}"`);
     console.log('planche ' + si + ' : ' + s.nom);
   }
-  // ─── comparaison avec un émoji UNICODE standard (référence de taille) ───
-  execSync(`mkdir -p /tmp/preview/s9 && magick -background none -size 1000x80 ${FONT} -fill "#dbdee1" -pointsize 15 caption:"\\U0001F3AB  Ticket #8  \\u2705  Pris en charge   \\u26A0\\uFE0F Attention" -trim +repage /tmp/preview/s9/uni.png`);
-  execSync(`magick -background "#1e1f22" -fill "#949ba4" -size 460x ${FONT} -pointsize 13 -gravity West caption:"REFERENCE — emojies Unicode standards (taille a egaliser)" -trim +repage -bordercolor "#1e1f22" -border 6x4 /tmp/preview/s9/legende.png && magick /tmp/preview/s9/legende.png -crop 460x28+0+0 +repage /tmp/preview/s9/legende.png 2>/dev/null || true`);
-  const tout = planches.concat(['/tmp/preview/s9/uni.png']);
-  if (fs.existsSync('/tmp/preview/s9/uni.png')) {
-    execSync(`magick montage ${tout.map(p => `"${p}"`).join(' ')} -tile 1x -geometry +8+8 -background "#1e1f22" /tmp/preview/APERCU-EMOTES.png`);
-  }
+  // ─── RÈGLE DE TAILLE : un émoji standard occupe 22 px en ligne, 16 px en
+  // bouton. On dessine ces deux cadres vides ET notre emote dedans, à la même
+  // échelle : si le dessin touche les bords, la taille est la bonne.
+  const règle = (nom, cote, gif, ext) => {
+    execSync(`magick -size ${cote}x${cote} xc:none -bordercolor "#f0b232" -border 1 -background "#313338" -flatten "/tmp/preview/${nom}.png"`);
+    execSync(`magick assets/emotes/${gif}.gif -coalesce -layers merge -resize ${cote}x${cote} -gravity center -extent ${cote + 2}x${cote} -background "#313338" -flatten "/tmp/preview/${nom}-e.png"`);
+    execSync(`magick "/tmp/preview/${nom}.png" "/tmp/preview/${nom}-e.png" -background "#313338" -gravity Center -geometry +14+0 +append -trim +repage -bordercolor "#313338" -border 10x6 "/tmp/preview/${nom}-ligne.png"`);
+  };
+  règle('cadre22', 22, 'ea_ticket');
+  règle('cadre16', 16, 'ea_ticket');
+  execSync(`magick -background "#1e1f22" -fill "#949ba4" -size 440x -font DejaVu-Sans -pointsize 13 -gravity West caption:"REGLE DE TAILLE — le cadre orange est un emoji standard : 22 px en ligne, 16 px en bouton. A droite, notre emote placee a cette echelle." -trim +repage -bordercolor "#1e1f22" -border 6x4 /tmp/preview/legende9.png`);
+  execSync(`magick "/tmp/preview/cadre22-ligne.png" "/tmp/preview/cadre16-ligne.png" -background "#313338" -gravity West -geometry +0+6 -append -bordercolor "#313338" -border 12x8 /tmp/preview/regle.png`);
+  execSync(`mkdir -p /tmp/preview/s9 && magick /tmp/preview/legende9.png /tmp/preview/regle.png -background "#313338" -gravity West -append -crop 460x200+0+0 +repage /tmp/preview/s9/uni.png`);
+  const tout = planches.concat([fs.existsSync('/tmp/preview/s9/uni.png') ? '/tmp/preview/s9/uni.png' : null].filter(Boolean));
+  execSync(`magick montage ${tout.map(x => `"${x}"`).join(' ')} -tile 1x -geometry +8+8 -background "#1e1f22" /tmp/preview/APERCU-EMOTES.png`);
   console.log('\nRÉSULTAT : /tmp/preview/APERCU-EMOTES.png');
 }
 main().catch(e => { console.error('PREVIEW ERREUR :', e.message); process.exit(1); });

@@ -1547,6 +1547,7 @@ async function fermerTicket(interaction, t, raisonBrute) {
 // BOUTONS
 // ════════════════════════════════════════════════════════
 async function handleButton(interaction) {
+  emojis.maillerSorties(interaction); // tout ce qui sort d'ici est habillé (hors formulaires)
   // Les boutons de l'assistant (Suivant / Retour / Publier) passent par son routeur
   if (await routeurAssistantBouton(interaction)) return;
   const guild = interaction.guild;
@@ -2955,6 +2956,7 @@ async function routeurAssistantBouton(interaction) {
 }
 
 async function handleSelectMenu(interaction) {
+  emojis.maillerSorties(interaction); // tout ce qui sort d'ici est habillé (hors formulaires)
   if (await routeurAssistantBouton(interaction)) return;
   const guild = interaction.guild;
   const id = interaction.customId;
@@ -3277,6 +3279,7 @@ async function handleSelectMenu(interaction) {
 // FORMULAIRES (MODALS)
 // ════════════════════════════════════════════════════════
 async function handleModal(interaction) {
+  emojis.maillerSorties(interaction); // tout ce qui sort d'ici est habillé (hors formulaires)
   if (await routeurModalBouton(interaction)) return;
   const guild = interaction.guild;
   const id = interaction.customId;

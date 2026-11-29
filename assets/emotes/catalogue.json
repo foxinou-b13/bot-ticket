@@ -1,5 +1,5 @@
 {
- "version": "v2026-11-09-emotes-one-assist-v2",
+ "version": "v2026-11-09-emotes-one-assist-v3-recadres",
  "categories": [
   "royal",
   "staff",
@@ -21,7 +21,11 @@
    "fichier": "oa_royal_couronne.png",
    "animation": null,
    "forme": "couronne",
-   "octets": 19940
+   "octets": 21875,
+   "cadre": "128x128",
+   "dessin": "120x115",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_couronne_argent",
@@ -31,7 +35,11 @@
    "fichier": "oa_royal_couronne_argent.png",
    "animation": null,
    "forme": "couronne",
-   "octets": 19485
+   "octets": 21528,
+   "cadre": "128x128",
+   "dessin": "120x115",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_couronne_bronze",
@@ -41,7 +49,11 @@
    "fichier": "oa_royal_couronne_bronze.png",
    "animation": null,
    "forme": "couronne",
-   "octets": 19119
+   "octets": 21215,
+   "cadre": "128x128",
+   "dessin": "120x115",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_couronne_noire",
@@ -51,7 +63,11 @@
    "fichier": "oa_royal_couronne_noire.png",
    "animation": null,
    "forme": "couronne",
-   "octets": 18832
+   "octets": 20972,
+   "cadre": "128x128",
+   "dessin": "120x115",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_couronne_ronde",
@@ -61,7 +77,11 @@
    "fichier": "oa_royal_couronne_ronde.png",
    "animation": null,
    "forme": "couronne_ronde",
-   "octets": 15450
+   "octets": 18885,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_diademe",
@@ -71,7 +91,11 @@
    "fichier": "oa_royal_diademe.png",
    "animation": null,
    "forme": "diademe",
-   "octets": 14574
+   "octets": 21414,
+   "cadre": "128x128",
+   "dessin": "113x119",
+   "remplissage": 0.93,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_laurier",
@@ -81,7 +105,11 @@
    "fichier": "oa_royal_laurier.gif",
    "animation": "reflet",
    "forme": "couronne_laurier",
-   "octets": 85564
+   "octets": 113228,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_trone",
@@ -91,7 +119,11 @@
    "fichier": "oa_royal_trone.png",
    "animation": null,
    "forme": "trone",
-   "octets": 11624
+   "octets": 14041,
+   "cadre": "128x128",
+   "dessin": "104x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_trone_rouge",
@@ -101,7 +133,11 @@
    "fichier": "oa_royal_trone_rouge.png",
    "animation": null,
    "forme": "trone",
-   "octets": 11346
+   "octets": 13597,
+   "cadre": "128x128",
+   "dessin": "104x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_sceptre",
@@ -111,7 +147,11 @@
    "fichier": "oa_royal_sceptre.png",
    "animation": null,
    "forme": "sceptre",
-   "octets": 14393
+   "octets": 17371,
+   "cadre": "128x128",
+   "dessin": "79x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_calice",
@@ -121,7 +161,11 @@
    "fichier": "oa_royal_calice.png",
    "animation": null,
    "forme": "calice",
-   "octets": 15480
+   "octets": 20974,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_calice_argent",
@@ -131,7 +175,11 @@
    "fichier": "oa_royal_calice_argent.png",
    "animation": null,
    "forme": "calice",
-   "octets": 14529
+   "octets": 19603,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_medaille_or",
@@ -141,7 +189,11 @@
    "fichier": "oa_royal_medaille_or.gif",
    "animation": "reflet",
    "forme": "medaille",
-   "octets": 78316
+   "octets": 114263,
+   "cadre": "128x128",
+   "dessin": "72x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_medaille_argent",
@@ -151,7 +203,11 @@
    "fichier": "oa_royal_medaille_argent.gif",
    "animation": "reflet",
    "forme": "medaille",
-   "octets": 88387
+   "octets": 111387,
+   "cadre": "128x128",
+   "dessin": "72x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_medaille_bronze",
@@ -161,7 +217,11 @@
    "fichier": "oa_royal_medaille_bronze.gif",
    "animation": "reflet",
    "forme": "medaille",
-   "octets": 78391
+   "octets": 113646,
+   "cadre": "128x128",
+   "dessin": "72x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_trophee",
@@ -171,7 +231,11 @@
    "fichier": "oa_royal_trophee.gif",
    "animation": "reflet",
    "forme": "trophée",
-   "octets": 76625
+   "octets": 109006,
+   "cadre": "128x128",
+   "dessin": "120x107",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_coupe",
@@ -181,7 +245,11 @@
    "fichier": "oa_royal_coupe.gif",
    "animation": "reflet",
    "forme": "coupe_premium",
-   "octets": 71077
+   "octets": 111853,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_etoile_badge",
@@ -191,7 +259,11 @@
    "fichier": "oa_royal_etoile_badge.gif",
    "animation": "sparkle",
    "forme": "etoile_badge",
-   "octets": 62684
+   "octets": 82601,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_blason",
@@ -201,7 +273,11 @@
    "fichier": "oa_royal_blason.png",
    "animation": null,
    "forme": "bouclier_rond",
-   "octets": 15040
+   "octets": 17081,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_ecusson",
@@ -211,7 +287,11 @@
    "fichier": "oa_royal_ecusson.png",
    "animation": null,
    "forme": "bouclier",
-   "octets": 15468
+   "octets": 19404,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_ecu_rouge",
@@ -221,7 +301,11 @@
    "fichier": "oa_royal_ecu_rouge.png",
    "animation": null,
    "forme": "bouclier",
-   "octets": 15251
+   "octets": 19086,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_ecu_bleu",
@@ -231,7 +315,11 @@
    "fichier": "oa_royal_ecu_bleu.png",
    "animation": null,
    "forme": "bouclier",
-   "octets": 15374
+   "octets": 19246,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_niveau",
@@ -241,7 +329,11 @@
    "fichier": "oa_royal_niveau.gif",
    "animation": "montee",
    "forme": "niveau",
-   "octets": 58958
+   "octets": 79755,
+   "cadre": "128x128",
+   "dessin": "113x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_fanion",
@@ -251,7 +343,11 @@
    "fichier": "oa_royal_fanion.png",
    "animation": null,
    "forme": "fanion",
-   "octets": 14154
+   "octets": 17809,
+   "cadre": "128x128",
+   "dessin": "100x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_jeton",
@@ -261,7 +357,11 @@
    "fichier": "oa_royal_jeton.gif",
    "animation": "spin",
    "forme": "jeton",
-   "octets": 79630
+   "octets": 126326,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_diplome",
@@ -271,7 +371,11 @@
    "fichier": "oa_royal_diplome.png",
    "animation": null,
    "forme": "parchemin",
-   "octets": 10086
+   "octets": 12370,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_certificat",
@@ -281,7 +385,11 @@
    "fichier": "oa_royal_certificat.png",
    "animation": null,
    "forme": "document",
-   "octets": 6326
+   "octets": 8175,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_diamant",
@@ -291,7 +399,11 @@
    "fichier": "oa_royal_diamant.gif",
    "animation": "sparkle",
    "forme": "diamant_brillant",
-   "octets": 75405
+   "octets": 85620,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_diamant_bleu",
@@ -301,7 +413,11 @@
    "fichier": "oa_royal_diamant_bleu.gif",
    "animation": "sparkle",
    "forme": "diamant_brillant",
-   "octets": 67990
+   "octets": 86155,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_royal_cle_acces",
@@ -311,7 +427,11 @@
    "fichier": "oa_royal_cle_acces.gif",
    "animation": "rotation_douce",
    "forme": "cle",
-   "octets": 64358
+   "octets": 87687,
+   "cadre": "128x128",
+   "dessin": "120x118",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_bouclier",
@@ -321,7 +441,11 @@
    "fichier": "oa_staff_bouclier.png",
    "animation": null,
    "forme": "bouclier",
-   "octets": 14126
+   "octets": 17851,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_bouclier_vert",
@@ -331,7 +455,11 @@
    "fichier": "oa_staff_bouclier_vert.png",
    "animation": null,
    "forme": "bouclier",
-   "octets": 14191
+   "octets": 17749,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_badge",
@@ -341,7 +469,11 @@
    "fichier": "oa_staff_badge.png",
    "animation": null,
    "forme": "bouclier_rond",
-   "octets": 15642
+   "octets": 17675,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_badge_bronze",
@@ -351,7 +483,11 @@
    "fichier": "oa_staff_badge_bronze.png",
    "animation": null,
    "forme": "bouclier_rond",
-   "octets": 15040
+   "octets": 17081,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_cle",
@@ -361,7 +497,11 @@
    "fichier": "oa_staff_cle.gif",
    "animation": "rotation_douce",
    "forme": "cle",
-   "octets": 64358
+   "octets": 87687,
+   "cadre": "128x128",
+   "dessin": "120x118",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_cadenas",
@@ -371,7 +511,11 @@
    "fichier": "oa_staff_cadenas.png",
    "animation": null,
    "forme": "cadenas",
-   "octets": 13601
+   "octets": 16198,
+   "cadre": "128x128",
+   "dessin": "97x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_surveillance",
@@ -381,7 +525,11 @@
    "fichier": "oa_staff_surveillance.gif",
    "animation": "radar",
    "forme": "radar",
-   "octets": 96908
+   "octets": 126764,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_sifflet",
@@ -391,7 +539,11 @@
    "fichier": "oa_staff_sifflet.gif",
    "animation": "balancement",
    "forme": "cloche",
-   "octets": 69212
+   "octets": 82820,
+   "cadre": "128x128",
+   "dessin": "120x110",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_pointeur",
@@ -401,7 +553,11 @@
    "fichier": "oa_staff_pointeur.gif",
    "animation": "recherche",
    "forme": "loupe",
-   "octets": 62573
+   "octets": 87054,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_soutien",
@@ -411,7 +567,11 @@
    "fichier": "oa_staff_soutien.gif",
    "animation": "battement",
    "forme": "coeur",
-   "octets": 72753
+   "octets": 87023,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_valide",
@@ -421,7 +581,11 @@
    "fichier": "oa_staff_valide.png",
    "animation": null,
    "forme": "cercle_check",
-   "octets": 21525
+   "octets": 23305,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_refuse",
@@ -431,7 +595,11 @@
    "fichier": "oa_staff_refuse.png",
    "animation": null,
    "forme": "cercle_croix",
-   "octets": 22401
+   "octets": 24570,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_attention",
@@ -441,7 +609,11 @@
    "fichier": "oa_staff_attention.gif",
    "animation": "secousse",
    "forme": "triangle_attention",
-   "octets": 65252
+   "octets": 85028,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_equipe",
@@ -451,7 +623,11 @@
    "fichier": "oa_staff_equipe.png",
    "animation": null,
    "forme": "groupe",
-   "octets": 14471
+   "octets": 19026,
+   "cadre": "128x128",
+   "dessin": "120x108",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_equipe_or",
@@ -461,7 +637,11 @@
    "fichier": "oa_staff_equipe_or.png",
    "animation": null,
    "forme": "groupe",
-   "octets": 14471
+   "octets": 18917,
+   "cadre": "128x128",
+   "dessin": "120x108",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_grade",
@@ -471,7 +651,11 @@
    "fichier": "oa_staff_grade.gif",
    "animation": "montee",
    "forme": "niveau",
-   "octets": 58958
+   "octets": 79755,
+   "cadre": "128x128",
+   "dessin": "113x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_rapport",
@@ -481,7 +665,11 @@
    "fichier": "oa_staff_rapport.png",
    "animation": null,
    "forme": "document",
-   "octets": 6326
+   "octets": 8175,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_etoile",
@@ -491,7 +679,11 @@
    "fichier": "oa_staff_etoile.gif",
    "animation": "sparkle",
    "forme": "etoile",
-   "octets": 60480
+   "octets": 80728,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_megaphone",
@@ -501,7 +693,11 @@
    "fichier": "oa_staff_megaphone.gif",
    "animation": "pulse",
    "forme": "megaphone",
-   "octets": 66843
+   "octets": 95637,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_annonces",
@@ -511,7 +707,11 @@
    "fichier": "oa_staff_annonces.png",
    "animation": null,
    "forme": "hashtag",
-   "octets": 16395
+   "octets": 23118,
+   "cadre": "128x128",
+   "dessin": "112x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_planning",
@@ -521,7 +721,11 @@
    "fichier": "oa_staff_planning.png",
    "animation": null,
    "forme": "calendrier",
-   "octets": 15255
+   "octets": 17440,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_checklist",
@@ -531,7 +735,11 @@
    "fichier": "oa_staff_checklist.png",
    "animation": null,
    "forme": "formulaire",
-   "octets": 11505
+   "octets": 13442,
+   "cadre": "128x128",
+   "dessin": "99x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_corbeille",
@@ -541,7 +749,11 @@
    "fichier": "oa_staff_corbeille.png",
    "animation": null,
    "forme": "corbeille",
-   "octets": 12264
+   "octets": 15695,
+   "cadre": "128x128",
+   "dessin": "108x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_signet",
@@ -551,7 +763,11 @@
    "fichier": "oa_staff_signet.png",
    "animation": null,
    "forme": "signet",
-   "octets": 9563
+   "octets": 10964,
+   "cadre": "128x128",
+   "dessin": "70x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_sanction",
@@ -561,7 +777,11 @@
    "fichier": "oa_staff_sanction.png",
    "animation": null,
    "forme": "marteau",
-   "octets": 17311
+   "octets": 19025,
+   "cadre": "128x128",
+   "dessin": "94x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_reglement",
@@ -571,7 +791,11 @@
    "fichier": "oa_staff_reglement.png",
    "animation": null,
    "forme": "parchemin",
-   "octets": 10003
+   "octets": 11991,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_horloge",
@@ -581,7 +805,11 @@
    "fichier": "oa_staff_horloge.gif",
    "animation": "tic",
    "forme": "horloge",
-   "octets": 35727
+   "octets": 54838,
+   "cadre": "128x128",
+   "dessin": "103x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_alerte",
@@ -591,7 +819,11 @@
    "fichier": "oa_staff_alerte.gif",
    "animation": "faisceau",
    "forme": "gyrophare",
-   "octets": 52444
+   "octets": 51233,
+   "cadre": "128x128",
+   "dessin": "120x89",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_vocal",
@@ -601,7 +833,11 @@
    "fichier": "oa_staff_vocal.png",
    "animation": null,
    "forme": "casque_vocal",
-   "octets": 17144
+   "octets": 22441,
+   "cadre": "128x128",
+   "dessin": "120x96",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_staff_sondage",
@@ -611,7 +847,11 @@
    "fichier": "oa_staff_sondage.png",
    "animation": null,
    "forme": "sondage",
-   "octets": 10000
+   "octets": 15676,
+   "cadre": "128x128",
+   "dessin": "120x105",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_ouvert",
@@ -621,7 +861,11 @@
    "fichier": "oa_ticket_ouvert.png",
    "animation": null,
    "forme": "billet_ticket",
-   "octets": 8694
+   "octets": 10871,
+   "cadre": "128x128",
+   "dessin": "120x79",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_vide",
@@ -631,7 +875,11 @@
    "fichier": "oa_ticket_vide.png",
    "animation": null,
    "forme": "billet_ticket",
-   "octets": 8678
+   "octets": 10775,
+   "cadre": "128x128",
+   "dessin": "120x79",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_pris_en_charge",
@@ -641,7 +889,11 @@
    "fichier": "oa_ticket_pris_en_charge.png",
    "animation": null,
    "forme": "casque_vocal",
-   "octets": 17395
+   "octets": 22824,
+   "cadre": "128x128",
+   "dessin": "120x96",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_valide",
@@ -651,7 +903,11 @@
    "fichier": "oa_ticket_valide.png",
    "animation": null,
    "forme": "ticket_coche",
-   "octets": 8699
+   "octets": 10327,
+   "cadre": "128x128",
+   "dessin": "120x77",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_ferme",
@@ -661,7 +917,11 @@
    "fichier": "oa_ticket_ferme.png",
    "animation": null,
    "forme": "cadenas",
-   "octets": 12639
+   "octets": 14907,
+   "cadre": "128x128",
+   "dessin": "97x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_en_attente",
@@ -671,7 +931,11 @@
    "fichier": "oa_ticket_en_attente.gif",
    "animation": "sable",
    "forme": "sablier",
-   "octets": 51731
+   "octets": 82976,
+   "cadre": "128x128",
+   "dessin": "86x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_urgent",
@@ -681,7 +945,11 @@
    "fichier": "oa_ticket_urgent.gif",
    "animation": "secousse",
    "forme": "marque_page",
-   "octets": 60604
+   "octets": 80871,
+   "cadre": "128x128",
+   "dessin": "90x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_archive",
@@ -691,7 +959,11 @@
    "fichier": "oa_ticket_archive.png",
    "animation": null,
    "forme": "boite_archive",
-   "octets": 6171
+   "octets": 7378,
+   "cadre": "128x128",
+   "dessin": "120x114",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_dossier",
@@ -701,7 +973,11 @@
    "fichier": "oa_ticket_dossier.png",
    "animation": null,
    "forme": "dossier",
-   "octets": 7954
+   "octets": 9934,
+   "cadre": "128x128",
+   "dessin": "120x118",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_message",
@@ -711,7 +987,11 @@
    "fichier": "oa_ticket_message.png",
    "animation": null,
    "forme": "bulle",
-   "octets": 18020
+   "octets": 20531,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_reponse",
@@ -721,7 +1001,11 @@
    "fichier": "oa_ticket_reponse.png",
    "animation": null,
    "forme": "fleche_droite",
-   "octets": 10373
+   "octets": 14350,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_mail",
@@ -731,7 +1015,11 @@
    "fichier": "oa_ticket_mail.png",
    "animation": null,
    "forme": "enveloppe",
-   "octets": 6612
+   "octets": 7950,
+   "cadre": "128x128",
+   "dessin": "120x82",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_note",
@@ -741,7 +1029,11 @@
    "fichier": "oa_ticket_note.png",
    "animation": null,
    "forme": "document",
-   "octets": 6642
+   "octets": 8233,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_rapport",
@@ -751,7 +1043,11 @@
    "fichier": "oa_ticket_rapport.png",
    "animation": null,
    "forme": "fichier",
-   "octets": 6231
+   "octets": 7368,
+   "cadre": "128x128",
+   "dessin": "84x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_recherche",
@@ -761,7 +1057,11 @@
    "fichier": "oa_ticket_recherche.gif",
    "animation": "recherche",
    "forme": "loupe",
-   "octets": 69217
+   "octets": 86367,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_chrono",
@@ -771,7 +1071,11 @@
    "fichier": "oa_ticket_chrono.gif",
    "animation": "sable",
    "forme": "sablier",
-   "octets": 57022
+   "octets": 80497,
+   "cadre": "128x128",
+   "dessin": "86x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_priorite",
@@ -781,7 +1085,11 @@
    "fichier": "oa_ticket_priorite.png",
    "animation": null,
    "forme": "niveau",
-   "octets": 13965
+   "octets": 17923,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_retour",
@@ -791,7 +1099,11 @@
    "fichier": "oa_ticket_retour.png",
    "animation": null,
    "forme": "fleche_bas",
-   "octets": 10608
+   "octets": 13804,
+   "cadre": "128x128",
+   "dessin": "107x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_escalade",
@@ -801,7 +1113,11 @@
    "fichier": "oa_ticket_escalade.png",
    "animation": null,
    "forme": "fleche_haut",
-   "octets": 10786
+   "octets": 14072,
+   "cadre": "128x128",
+   "dessin": "105x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_calendrier",
@@ -811,7 +1127,11 @@
    "fichier": "oa_ticket_calendrier.png",
    "animation": null,
    "forme": "calendrier",
-   "octets": 15247
+   "octets": 17519,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_corbeille",
@@ -821,7 +1141,11 @@
    "fichier": "oa_ticket_corbeille.png",
    "animation": null,
    "forme": "corbeille",
-   "octets": 12264
+   "octets": 15695,
+   "cadre": "128x128",
+   "dessin": "108x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_signet",
@@ -831,7 +1155,11 @@
    "fichier": "oa_ticket_signet.png",
    "animation": null,
    "forme": "signet",
-   "octets": 9373
+   "octets": 10859,
+   "cadre": "128x128",
+   "dessin": "70x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_formulaire",
@@ -841,7 +1169,11 @@
    "fichier": "oa_ticket_formulaire.png",
    "animation": null,
    "forme": "formulaire",
-   "octets": 11691
+   "octets": 13713,
+   "cadre": "128x128",
+   "dessin": "99x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_horloge",
@@ -851,7 +1183,11 @@
    "fichier": "oa_ticket_horloge.gif",
    "animation": "tic",
    "forme": "horloge",
-   "octets": 35727
+   "octets": 54838,
+   "cadre": "128x128",
+   "dessin": "103x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_client",
@@ -861,7 +1197,11 @@
    "fichier": "oa_ticket_client.png",
    "animation": null,
    "forme": "personne",
-   "octets": 12159
+   "octets": 20724,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_rappel",
@@ -871,7 +1211,11 @@
    "fichier": "oa_ticket_rappel.gif",
    "animation": "balancement",
    "forme": "cloche",
-   "octets": 67137
+   "octets": 84015,
+   "cadre": "128x128",
+   "dessin": "120x110",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_lu",
@@ -881,7 +1225,11 @@
    "fichier": "oa_ticket_lu.png",
    "animation": null,
    "forme": "cercle_check",
-   "octets": 21774
+   "octets": 23635,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_fil",
@@ -891,7 +1239,11 @@
    "fichier": "oa_ticket_fil.png",
    "animation": null,
    "forme": "fil",
-   "octets": 19244
+   "octets": 22782,
+   "cadre": "128x128",
+   "dessin": "120x89",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_transfert",
@@ -901,7 +1253,11 @@
    "fichier": "oa_ticket_transfert.png",
    "animation": null,
    "forme": "double_fleche",
-   "octets": 12041
+   "octets": 16096,
+   "cadre": "128x128",
+   "dessin": "120x87",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_ticket_etiquette",
@@ -911,7 +1267,11 @@
    "fichier": "oa_ticket_etiquette.png",
    "animation": null,
    "forme": "tag",
-   "octets": 8243
+   "octets": 10914,
+   "cadre": "128x128",
+   "dessin": "120x84",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_piece",
@@ -921,7 +1281,11 @@
    "fichier": "oa_eco_piece.gif",
    "animation": "spin",
    "forme": "piece",
-   "octets": 71153
+   "octets": 104151,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_piece_argent",
@@ -931,7 +1295,11 @@
    "fichier": "oa_eco_piece_argent.gif",
    "animation": "spin",
    "forme": "piece",
-   "octets": 80052
+   "octets": 103399,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_dollar",
@@ -941,7 +1309,11 @@
    "fichier": "oa_eco_dollar.gif",
    "animation": "spin",
    "forme": "piece",
-   "octets": 72421
+   "octets": 103992,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_billets",
@@ -951,7 +1323,11 @@
    "fichier": "oa_eco_billets.png",
    "animation": null,
    "forme": "billets",
-   "octets": 6340
+   "octets": 8820,
+   "cadre": "128x128",
+   "dessin": "120x107",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_billet_grand",
@@ -961,7 +1337,11 @@
    "fichier": "oa_eco_billet_grand.png",
    "animation": null,
    "forme": "billets",
-   "octets": 6284
+   "octets": 8779,
+   "cadre": "128x128",
+   "dessin": "120x107",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_sac",
@@ -971,7 +1351,11 @@
    "fichier": "oa_eco_sac.png",
    "animation": null,
    "forme": "sac_argent",
-   "octets": 18239
+   "octets": 20870,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_lingot",
@@ -981,7 +1365,11 @@
    "fichier": "oa_eco_lingot.gif",
    "animation": "glow",
    "forme": "lingot_or",
-   "octets": 53421
+   "octets": 69332,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_carte",
@@ -991,7 +1379,11 @@
    "fichier": "oa_eco_carte.png",
    "animation": null,
    "forme": "carte_bancaire",
-   "octets": 7899
+   "octets": 9689,
+   "cadre": "128x128",
+   "dessin": "120x77",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_portefeuille",
@@ -1001,7 +1393,11 @@
    "fichier": "oa_eco_portefeuille.png",
    "animation": null,
    "forme": "porte_monnaie",
-   "octets": 9801
+   "octets": 11423,
+   "cadre": "128x128",
+   "dessin": "115x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_tirelire",
@@ -1011,7 +1407,11 @@
    "fichier": "oa_eco_tirelire.gif",
    "animation": "bounce",
    "forme": "tirelire",
-   "octets": 72145
+   "octets": 92391,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_banque",
@@ -1021,7 +1421,11 @@
    "fichier": "oa_eco_banque.png",
    "animation": null,
    "forme": "terminal",
-   "octets": 15242
+   "octets": 21155,
+   "cadre": "128x128",
+   "dessin": "120x114",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_boutique",
@@ -1031,7 +1435,11 @@
    "fichier": "oa_eco_boutique.png",
    "animation": null,
    "forme": "panier",
-   "octets": 18264
+   "octets": 20368,
+   "cadre": "128x128",
+   "dessin": "101x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_prix",
@@ -1041,7 +1449,11 @@
    "fichier": "oa_eco_prix.png",
    "animation": null,
    "forme": "etiquette_prix",
-   "octets": 12102
+   "octets": 16252,
+   "cadre": "128x128",
+   "dessin": "120x117",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_prix_barre",
@@ -1051,7 +1463,11 @@
    "fichier": "oa_eco_prix_barre.png",
    "animation": null,
    "forme": "etiquette_prix",
-   "octets": 11846
+   "octets": 15911,
+   "cadre": "128x128",
+   "dessin": "120x117",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_reduction",
@@ -1061,7 +1477,11 @@
    "fichier": "oa_eco_reduction.png",
    "animation": null,
    "forme": "pourcentage",
-   "octets": 23720
+   "octets": 31193,
+   "cadre": "128x128",
+   "dessin": "113x119",
+   "remplissage": 0.93,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_hausse",
@@ -1071,7 +1491,11 @@
    "fichier": "oa_eco_hausse.gif",
    "animation": "montee",
    "forme": "graphique_hausse",
-   "octets": 45904
+   "octets": 62947,
+   "cadre": "128x128",
+   "dessin": "120x105",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_baisse",
@@ -1081,7 +1505,11 @@
    "fichier": "oa_eco_baisse.png",
    "animation": null,
    "forme": "graphique_baisse",
-   "octets": 16724
+   "octets": 23479,
+   "cadre": "128x128",
+   "dessin": "116x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_balance",
@@ -1091,7 +1519,11 @@
    "fichier": "oa_eco_balance.png",
    "animation": null,
    "forme": "balance",
-   "octets": 15201
+   "octets": 19005,
+   "cadre": "128x128",
+   "dessin": "120x104",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_jeton",
@@ -1101,7 +1533,11 @@
    "fichier": "oa_eco_jeton.gif",
    "animation": "spin",
    "forme": "jeton",
-   "octets": 79630
+   "octets": 126326,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_diamant",
@@ -1111,7 +1547,11 @@
    "fichier": "oa_eco_diamant.gif",
    "animation": "sparkle",
    "forme": "diamant_argent",
-   "octets": 66673
+   "octets": 75006,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_coupon",
@@ -1121,7 +1561,11 @@
    "fichier": "oa_eco_coupon.png",
    "animation": null,
    "forme": "ticket_coche",
-   "octets": 8584
+   "octets": 10304,
+   "cadre": "128x128",
+   "dessin": "120x77",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_bon_achat",
@@ -1131,7 +1575,11 @@
    "fichier": "oa_eco_bon_achat.png",
    "animation": null,
    "forme": "ticket_coche",
-   "octets": 8759
+   "octets": 10528,
+   "cadre": "128x128",
+   "dessin": "120x77",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_cadeau",
@@ -1141,7 +1589,11 @@
    "fichier": "oa_eco_cadeau.gif",
    "animation": "bounce",
    "forme": "cadeau",
-   "octets": 74295
+   "octets": 88937,
+   "cadre": "128x128",
+   "dessin": "120x117",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_don",
@@ -1151,7 +1603,11 @@
    "fichier": "oa_eco_don.gif",
    "animation": "battement",
    "forme": "cadeau",
-   "octets": 77705
+   "octets": 89547,
+   "cadre": "128x128",
+   "dessin": "120x119",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_vip",
@@ -1161,7 +1617,11 @@
    "fichier": "oa_eco_vip.gif",
    "animation": "sparkle",
    "forme": "etoile_badge",
-   "octets": 62684
+   "octets": 82601,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_abonnement",
@@ -1171,7 +1631,11 @@
    "fichier": "oa_eco_abonnement.png",
    "animation": null,
    "forme": "carte_bancaire",
-   "octets": 7869
+   "octets": 9621,
+   "cadre": "128x128",
+   "dessin": "120x77",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_salaire",
@@ -1181,7 +1645,11 @@
    "fichier": "oa_eco_salaire.png",
    "animation": null,
    "forme": "billets",
-   "octets": 6320
+   "octets": 8869,
+   "cadre": "128x128",
+   "dessin": "120x107",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_depense",
@@ -1191,7 +1659,11 @@
    "fichier": "oa_eco_depense.png",
    "animation": null,
    "forme": "fleche_bas",
-   "octets": 10093
+   "octets": 13010,
+   "cadre": "128x128",
+   "dessin": "107x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_gain",
@@ -1201,7 +1673,11 @@
    "fichier": "oa_eco_gain.gif",
    "animation": "montee",
    "forme": "fleche_haut",
-   "octets": 52558
+   "octets": 69797,
+   "cadre": "128x128",
+   "dessin": "107x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_eco_remboursement",
@@ -1211,7 +1687,11 @@
    "fichier": "oa_eco_remboursement.png",
    "animation": null,
    "forme": "double_fleche",
-   "octets": 11850
+   "octets": 15899,
+   "cadre": "128x128",
+   "dessin": "120x87",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_manette",
@@ -1221,7 +1701,11 @@
    "fichier": "oa_game_manette.png",
    "animation": null,
    "forme": "manette_v2",
-   "octets": 14803
+   "octets": 14709,
+   "cadre": "128x128",
+   "dessin": "120x91",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_manette_rose",
@@ -1231,7 +1715,11 @@
    "fichier": "oa_game_manette_rose.png",
    "animation": null,
    "forme": "manette_v2",
-   "octets": 14821
+   "octets": 14764,
+   "cadre": "128x128",
+   "dessin": "120x91",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_console",
@@ -1241,7 +1729,11 @@
    "fichier": "oa_game_console.png",
    "animation": null,
    "forme": "console_portable",
-   "octets": 15650
+   "octets": 18534,
+   "cadre": "128x128",
+   "dessin": "120x95",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_epee",
@@ -1251,7 +1743,11 @@
    "fichier": "oa_game_epee.png",
    "animation": null,
    "forme": "epee_v2",
-   "octets": 11379
+   "octets": 14731,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_epee_or",
@@ -1261,7 +1757,11 @@
    "fichier": "oa_game_epee_or.png",
    "animation": null,
    "forme": "epee_v2",
-   "octets": 11297
+   "octets": 14667,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_bouclier",
@@ -1271,7 +1771,11 @@
    "fichier": "oa_game_bouclier.png",
    "animation": null,
    "forme": "bouclier",
-   "octets": 13682
+   "octets": 17110,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_joystick",
@@ -1281,7 +1785,11 @@
    "fichier": "oa_game_joystick.png",
    "animation": null,
    "forme": "joystick_v2",
-   "octets": 14377
+   "octets": 19623,
+   "cadre": "128x128",
+   "dessin": "97x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_borne",
@@ -1291,7 +1799,11 @@
    "fichier": "oa_game_borne.png",
    "animation": null,
    "forme": "borne_arcade",
-   "octets": 16129
+   "octets": 18652,
+   "cadre": "128x128",
+   "dessin": "99x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_de",
@@ -1301,7 +1813,11 @@
    "fichier": "oa_game_de.png",
    "animation": null,
    "forme": "de",
-   "octets": 10630
+   "octets": 15867,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_de_or",
@@ -1311,7 +1827,11 @@
    "fichier": "oa_game_de_or.png",
    "animation": null,
    "forme": "de",
-   "octets": 10574
+   "octets": 15316,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_puzzle",
@@ -1321,7 +1841,11 @@
    "fichier": "oa_game_puzzle.png",
    "animation": null,
    "forme": "puzzle",
-   "octets": 11991
+   "octets": 16618,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_trophee",
@@ -1331,7 +1855,11 @@
    "fichier": "oa_game_trophee.gif",
    "animation": "reflet",
    "forme": "trophée",
-   "octets": 76625
+   "octets": 109006,
+   "cadre": "128x128",
+   "dessin": "120x107",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_coupe",
@@ -1341,7 +1869,11 @@
    "fichier": "oa_game_coupe.gif",
    "animation": "reflet",
    "forme": "coupe_premium",
-   "octets": 71077
+   "octets": 111853,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_medaille",
@@ -1351,7 +1883,11 @@
    "fichier": "oa_game_medaille.gif",
    "animation": "reflet",
    "forme": "medaille",
-   "octets": 88387
+   "octets": 111387,
+   "cadre": "128x128",
+   "dessin": "72x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_badge_top",
@@ -1361,7 +1897,11 @@
    "fichier": "oa_game_badge_top.png",
    "animation": null,
    "forme": "bouclier_rond",
-   "octets": 15451
+   "octets": 17532,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_bombe",
@@ -1371,7 +1911,11 @@
    "fichier": "oa_game_bombe.gif",
    "animation": "secousse",
    "forme": "bombe",
-   "octets": 78278
+   "octets": 86153,
+   "cadre": "128x128",
+   "dessin": "116x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_boost",
@@ -1381,7 +1925,11 @@
    "fichier": "oa_game_boost.gif",
    "animation": "decollage",
    "forme": "fusee_v2",
-   "octets": 55536
+   "octets": 74505,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_niveau",
@@ -1391,7 +1939,11 @@
    "fichier": "oa_game_niveau.gif",
    "animation": "montee",
    "forme": "niveau",
-   "octets": 59108
+   "octets": 80267,
+   "cadre": "128x128",
+   "dessin": "113x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_combat",
@@ -1401,7 +1953,11 @@
    "fichier": "oa_game_combat.png",
    "animation": null,
    "forme": "epee_bouclier",
-   "octets": 13605
+   "octets": 18277,
+   "cadre": "128x128",
+   "dessin": "102x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_eclair",
@@ -1411,7 +1967,11 @@
    "fichier": "oa_game_eclair.gif",
    "animation": "flash",
    "forme": "eclair",
-   "octets": 34512
+   "octets": 49483,
+   "cadre": "128x128",
+   "dessin": "80x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_flamme",
@@ -1421,7 +1981,11 @@
    "fichier": "oa_game_flamme.gif",
    "animation": "vacillement",
    "forme": "flamme",
-   "octets": 70070
+   "octets": 94212,
+   "cadre": "128x128",
+   "dessin": "105x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_crane",
@@ -1431,7 +1995,11 @@
    "fichier": "oa_game_crane.png",
    "animation": null,
    "forme": "crane",
-   "octets": 13524
+   "octets": 16135,
+   "cadre": "128x128",
+   "dessin": "103x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_marteau",
@@ -1441,7 +2009,11 @@
    "fichier": "oa_game_marteau.png",
    "animation": null,
    "forme": "marteau",
-   "octets": 18088
+   "octets": 20045,
+   "cadre": "128x128",
+   "dessin": "94x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_arc",
@@ -1451,7 +2023,11 @@
    "fichier": "oa_game_arc.png",
    "animation": null,
    "forme": "arc",
-   "octets": 14676
+   "octets": 23795,
+   "cadre": "128x128",
+   "dessin": "108x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_cible",
@@ -1461,7 +2037,11 @@
    "fichier": "oa_game_cible.png",
    "animation": null,
    "forme": "cible",
-   "octets": 28036
+   "octets": 30108,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_potion",
@@ -1471,7 +2051,11 @@
    "fichier": "oa_game_potion.gif",
    "animation": "glow",
    "forme": "potion",
-   "octets": 61024
+   "octets": 87231,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_vie",
@@ -1481,7 +2065,11 @@
    "fichier": "oa_game_vie.gif",
    "animation": "battement",
    "forme": "coeur",
-   "octets": 75412
+   "octets": 82938,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_etoile",
@@ -1491,7 +2079,11 @@
    "fichier": "oa_game_etoile.gif",
    "animation": "sparkle",
    "forme": "etoile",
-   "octets": 60480
+   "octets": 80728,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_victoire",
@@ -1501,7 +2093,11 @@
    "fichier": "oa_game_victoire.gif",
    "animation": "sparkle",
    "forme": "etoile_filante",
-   "octets": 51764
+   "octets": 72867,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_game_defaite",
@@ -1511,7 +2107,11 @@
    "fichier": "oa_game_defaite.gif",
    "animation": "battement",
    "forme": "coeur_brisе",
-   "octets": 80099
+   "octets": 84625,
+   "cadre": "128x128",
+   "dessin": "120x116",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_bulle",
@@ -1521,7 +2121,11 @@
    "fichier": "oa_comu_bulle.png",
    "animation": null,
    "forme": "bulle",
-   "octets": 18020
+   "octets": 20531,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_question",
@@ -1531,7 +2135,11 @@
    "fichier": "oa_comu_question.png",
    "animation": null,
    "forme": "bulle_question",
-   "octets": 20769
+   "octets": 23695,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_idee",
@@ -1541,7 +2149,11 @@
    "fichier": "oa_comu_idee.gif",
    "animation": "glow",
    "forme": "bulle_idee",
-   "octets": 86159
+   "octets": 124009,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_coeur",
@@ -1551,7 +2163,11 @@
    "fichier": "oa_comu_coeur.gif",
    "animation": "battement",
    "forme": "coeur",
-   "octets": 76581
+   "octets": 85090,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_coeur_rose",
@@ -1561,7 +2177,11 @@
    "fichier": "oa_comu_coeur_rose.png",
    "animation": null,
    "forme": "coeur",
-   "octets": 15364
+   "octets": 18054,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_coeur_bleu",
@@ -1571,7 +2191,11 @@
    "fichier": "oa_comu_coeur_bleu.png",
    "animation": null,
    "forme": "coeur",
-   "octets": 15011
+   "octets": 17471,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_coeur_vert",
@@ -1581,7 +2205,11 @@
    "fichier": "oa_comu_coeur_vert.png",
    "animation": null,
    "forme": "coeur",
-   "octets": 15082
+   "octets": 17432,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_etoile",
@@ -1591,7 +2219,11 @@
    "fichier": "oa_comu_etoile.gif",
    "animation": "sparkle",
    "forme": "etoile",
-   "octets": 60480
+   "octets": 80728,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_etoile_bleue",
@@ -1601,7 +2233,11 @@
    "fichier": "oa_comu_etoile_bleue.gif",
    "animation": "sparkle",
    "forme": "etoile",
-   "octets": 59538
+   "octets": 80037,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_mains",
@@ -1611,7 +2247,11 @@
    "fichier": "oa_comu_mains.png",
    "animation": null,
    "forme": "mains",
-   "octets": 8902
+   "octets": 16990,
+   "cadre": "128x128",
+   "dessin": "120x118",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_merci",
@@ -1621,7 +2261,11 @@
    "fichier": "oa_comu_merci.gif",
    "animation": "battement",
    "forme": "mains",
-   "octets": 85822
+   "octets": 107253,
+   "cadre": "128x128",
+   "dessin": "120x114",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_pouce",
@@ -1631,7 +2275,11 @@
    "fichier": "oa_comu_pouce.png",
    "animation": null,
    "forme": "pouce",
-   "octets": 12323
+   "octets": 16880,
+   "cadre": "128x128",
+   "dessin": "87x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_membre",
@@ -1641,7 +2289,11 @@
    "fichier": "oa_comu_membre.png",
    "animation": null,
    "forme": "personne",
-   "octets": 12061
+   "octets": 20549,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_groupe",
@@ -1651,7 +2303,11 @@
    "fichier": "oa_comu_groupe.png",
    "animation": null,
    "forme": "groupe",
-   "octets": 14471
+   "octets": 18917,
+   "cadre": "128x128",
+   "dessin": "120x108",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_reunion",
@@ -1661,7 +2317,11 @@
    "fichier": "oa_comu_reunion.png",
    "animation": null,
    "forme": "groupe",
-   "octets": 14442
+   "octets": 18951,
+   "cadre": "128x128",
+   "dessin": "120x108",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_annonce",
@@ -1671,7 +2331,11 @@
    "fichier": "oa_comu_annonce.gif",
    "animation": "pulse",
    "forme": "megaphone",
-   "octets": 68028
+   "octets": 94476,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_cloche",
@@ -1681,7 +2345,11 @@
    "fichier": "oa_comu_cloche.gif",
    "animation": "balancement",
    "forme": "cloche",
-   "octets": 69212
+   "octets": 82820,
+   "cadre": "128x128",
+   "dessin": "120x110",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_cadeau",
@@ -1691,7 +2359,11 @@
    "fichier": "oa_comu_cadeau.gif",
    "animation": "bounce",
    "forme": "cadeau",
-   "octets": 74295
+   "octets": 88937,
+   "cadre": "128x128",
+   "dessin": "120x117",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_celebration",
@@ -1701,7 +2373,11 @@
    "fichier": "oa_comu_celebration.gif",
    "animation": "confetti",
    "forme": "cotillon",
-   "octets": 41955
+   "octets": 61323,
+   "cadre": "128x128",
+   "dessin": "106x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_fete",
@@ -1711,7 +2387,11 @@
    "fichier": "oa_comu_fete.png",
    "animation": null,
    "forme": "chapeau_fete",
-   "octets": 12945
+   "octets": 19964,
+   "cadre": "128x128",
+   "dessin": "106x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_smiley",
@@ -1721,7 +2401,11 @@
    "fichier": "oa_comu_smiley.png",
    "animation": null,
    "forme": "smiley",
-   "octets": 16771
+   "octets": 19685,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_fanion",
@@ -1731,7 +2415,11 @@
    "fichier": "oa_comu_fanion.png",
    "animation": null,
    "forme": "fanion",
-   "octets": 14154
+   "octets": 17809,
+   "cadre": "128x128",
+   "dessin": "100x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_badge",
@@ -1741,7 +2429,11 @@
    "fichier": "oa_comu_badge.gif",
    "animation": "sparkle",
    "forme": "etoile_badge",
-   "octets": 62684
+   "octets": 82601,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_sondage",
@@ -1751,7 +2443,11 @@
    "fichier": "oa_comu_sondage.png",
    "animation": null,
    "forme": "sondage",
-   "octets": 10000
+   "octets": 15676,
+   "cadre": "128x128",
+   "dessin": "120x105",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_invitation",
@@ -1761,7 +2457,11 @@
    "fichier": "oa_comu_invitation.png",
    "animation": null,
    "forme": "lien",
-   "octets": 20877
+   "octets": 31174,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_evenement",
@@ -1771,7 +2471,11 @@
    "fichier": "oa_comu_evenement.png",
    "animation": null,
    "forme": "calendrier",
-   "octets": 14912
+   "octets": 17027,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_role",
@@ -1781,7 +2485,11 @@
    "fichier": "oa_comu_role.png",
    "animation": null,
    "forme": "tag",
-   "octets": 8211
+   "octets": 10835,
+   "cadre": "128x128",
+   "dessin": "120x84",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_vocal",
@@ -1791,7 +2499,11 @@
    "fichier": "oa_comu_vocal.png",
    "animation": null,
    "forme": "casque_vocal",
-   "octets": 17144
+   "octets": 22441,
+   "cadre": "128x128",
+   "dessin": "120x96",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_salon",
@@ -1801,7 +2513,11 @@
    "fichier": "oa_comu_salon.png",
    "animation": null,
    "forme": "hashtag",
-   "octets": 16395
+   "octets": 23118,
+   "cadre": "128x128",
+   "dessin": "112x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_comu_etincelle",
@@ -1811,7 +2527,11 @@
    "fichier": "oa_comu_etincelle.gif",
    "animation": "sparkle",
    "forme": "etincelle",
-   "octets": 52520
+   "octets": 69290,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_bouclier",
@@ -1821,7 +2541,11 @@
    "fichier": "oa_secu_bouclier.png",
    "animation": null,
    "forme": "bouclier",
-   "octets": 14058
+   "octets": 17688,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_antivirus",
@@ -1831,7 +2555,11 @@
    "fichier": "oa_secu_antivirus.png",
    "animation": null,
    "forme": "antivirus",
-   "octets": 19693
+   "octets": 23815,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_cadenas",
@@ -1841,7 +2569,11 @@
    "fichier": "oa_secu_cadenas.png",
    "animation": null,
    "forme": "cadenas",
-   "octets": 13601
+   "octets": 16198,
+   "cadre": "128x128",
+   "dessin": "97x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_cadenas_ouvert",
@@ -1851,7 +2583,11 @@
    "fichier": "oa_secu_cadenas_ouvert.png",
    "animation": null,
    "forme": "cadenas_ouvert",
-   "octets": 16757
+   "octets": 19525,
+   "cadre": "128x128",
+   "dessin": "103x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_verrou",
@@ -1861,7 +2597,11 @@
    "fichier": "oa_secu_verrou.png",
    "animation": null,
    "forme": "cadenas",
-   "octets": 12639
+   "octets": 14907,
+   "cadre": "128x128",
+   "dessin": "97x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_cle",
@@ -1871,7 +2611,11 @@
    "fichier": "oa_secu_cle.gif",
    "animation": "rotation_douce",
    "forme": "cle",
-   "octets": 64358
+   "octets": 87687,
+   "cadre": "128x128",
+   "dessin": "120x118",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_surveillance",
@@ -1881,7 +2625,11 @@
    "fichier": "oa_secu_surveillance.png",
    "animation": null,
    "forme": "camera",
-   "octets": 13386
+   "octets": 19476,
+   "cadre": "128x128",
+   "dessin": "120x116",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_mur",
@@ -1891,7 +2639,11 @@
    "fichier": "oa_secu_mur.png",
    "animation": null,
    "forme": "mur",
-   "octets": 13579
+   "octets": 16555,
+   "cadre": "128x128",
+   "dessin": "120x109",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_radar",
@@ -1901,7 +2653,11 @@
    "fichier": "oa_secu_radar.gif",
    "animation": "radar",
    "forme": "radar",
-   "octets": 90926
+   "octets": 134399,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_radar_rouge",
@@ -1911,7 +2667,11 @@
    "fichier": "oa_secu_radar_rouge.gif",
    "animation": "radar",
    "forme": "radar",
-   "octets": 91637
+   "octets": 130619,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_alerte",
@@ -1921,7 +2681,11 @@
    "fichier": "oa_secu_alerte.gif",
    "animation": "faisceau",
    "forme": "gyrophare",
-   "octets": 52444
+   "octets": 51233,
+   "cadre": "128x128",
+   "dessin": "120x89",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_signal",
@@ -1931,7 +2695,11 @@
    "fichier": "oa_secu_signal.gif",
    "animation": "secousse",
    "forme": "triangle_attention",
-   "octets": 65252
+   "octets": 85028,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_interdit",
@@ -1941,7 +2709,11 @@
    "fichier": "oa_secu_interdit.png",
    "animation": null,
    "forme": "cercle_croix",
-   "octets": 22401
+   "octets": 24570,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_verifie",
@@ -1951,7 +2723,11 @@
    "fichier": "oa_secu_verifie.png",
    "animation": null,
    "forme": "cercle_check",
-   "octets": 21525
+   "octets": 23305,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_ban",
@@ -1961,7 +2737,11 @@
    "fichier": "oa_secu_ban.png",
    "animation": null,
    "forme": "marteau",
-   "octets": 17311
+   "octets": 19025,
+   "cadre": "128x128",
+   "dessin": "94x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_journal",
@@ -1971,7 +2751,11 @@
    "fichier": "oa_secu_journal.png",
    "animation": null,
    "forme": "document",
-   "octets": 6326
+   "octets": 8175,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_protection",
@@ -1981,7 +2765,11 @@
    "fichier": "oa_secu_protection.png",
    "animation": null,
    "forme": "bouclier_rond",
-   "octets": 15642
+   "octets": 17675,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_patrouille",
@@ -1991,7 +2779,11 @@
    "fichier": "oa_secu_patrouille.png",
    "animation": null,
    "forme": "personne",
-   "octets": 12061
+   "octets": 20549,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_ciblage",
@@ -2001,7 +2793,11 @@
    "fichier": "oa_secu_ciblage.png",
    "animation": null,
    "forme": "cible",
-   "octets": 28036
+   "octets": 30108,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_identite",
@@ -2011,7 +2807,11 @@
    "fichier": "oa_secu_identite.png",
    "animation": null,
    "forme": "carte_identite",
-   "octets": 11761
+   "octets": 14539,
+   "cadre": "128x128",
+   "dessin": "120x92",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_virus",
@@ -2021,7 +2821,11 @@
    "fichier": "oa_secu_virus.png",
    "animation": null,
    "forme": "virus",
-   "octets": 24643
+   "octets": 25712,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_confiance",
@@ -2031,7 +2835,11 @@
    "fichier": "oa_secu_confiance.gif",
    "animation": "sparkle",
    "forme": "etoile_badge",
-   "octets": 63352
+   "octets": 81853,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_controle",
@@ -2041,7 +2849,11 @@
    "fichier": "oa_secu_controle.png",
    "animation": null,
    "forme": "formulaire",
-   "octets": 11581
+   "octets": 13732,
+   "cadre": "128x128",
+   "dessin": "99x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_muet",
@@ -2051,7 +2863,11 @@
    "fichier": "oa_secu_muet.png",
    "animation": null,
    "forme": "micro_barre",
-   "octets": 15524
+   "octets": 18949,
+   "cadre": "128x128",
+   "dessin": "83x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_raid",
@@ -2061,7 +2877,11 @@
    "fichier": "oa_secu_raid.png",
    "animation": null,
    "forme": "groupe",
-   "octets": 13657
+   "octets": 17857,
+   "cadre": "128x128",
+   "dessin": "120x108",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_ip",
@@ -2071,7 +2891,11 @@
    "fichier": "oa_secu_ip.png",
    "animation": null,
    "forme": "globe",
-   "octets": 20702
+   "octets": 25522,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_filtre",
@@ -2081,7 +2905,11 @@
    "fichier": "oa_secu_filtre.png",
    "animation": null,
    "forme": "entonnoir",
-   "octets": 12344
+   "octets": 18942,
+   "cadre": "128x128",
+   "dessin": "120x116",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_quarantaine",
@@ -2091,7 +2919,11 @@
    "fichier": "oa_secu_quarantaine.png",
    "animation": null,
    "forme": "boite_archive",
-   "octets": 6475
+   "octets": 7598,
+   "cadre": "128x128",
+   "dessin": "120x114",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_blacklist",
@@ -2101,7 +2933,11 @@
    "fichier": "oa_secu_blacklist.png",
    "animation": null,
    "forme": "marque_page",
-   "octets": 9048
+   "octets": 11112,
+   "cadre": "128x128",
+   "dessin": "83x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_secu_whitelist",
@@ -2111,7 +2947,11 @@
    "fichier": "oa_secu_whitelist.png",
    "animation": null,
    "forme": "signet",
-   "octets": 9299
+   "octets": 10702,
+   "cadre": "128x128",
+   "dessin": "70x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_parametre",
@@ -2121,7 +2961,11 @@
    "fichier": "oa_sys_parametre.gif",
    "animation": "rotation_douce",
    "forme": "engrenage",
-   "octets": 81926
+   "octets": 115187,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_parametre_or",
@@ -2131,7 +2975,11 @@
    "fichier": "oa_sys_parametre_or.gif",
    "animation": "rotation_douce",
    "forme": "engrenage",
-   "octets": 84619
+   "octets": 112569,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_logs",
@@ -2141,7 +2989,11 @@
    "fichier": "oa_sys_logs.png",
    "animation": null,
    "forme": "document",
-   "octets": 6537
+   "octets": 8031,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_reglage",
@@ -2151,7 +3003,11 @@
    "fichier": "oa_sys_reglage.png",
    "animation": null,
    "forme": "clavier",
-   "octets": 14126
+   "octets": 16556,
+   "cadre": "128x128",
+   "dessin": "120x83",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_maintenance",
@@ -2161,7 +3017,11 @@
    "fichier": "oa_sys_maintenance.gif",
    "animation": "rotation_douce",
    "forme": "cle_plate",
-   "octets": 48513
+   "octets": 58600,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_batterie",
@@ -2171,7 +3031,11 @@
    "fichier": "oa_sys_batterie.gif",
    "animation": "remplissage",
    "forme": "batterie",
-   "octets": 52559
+   "octets": 80469,
+   "cadre": "128x128",
+   "dessin": "120x80",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_serveur",
@@ -2181,7 +3045,11 @@
    "fichier": "oa_sys_serveur.png",
    "animation": null,
    "forme": "serveur",
-   "octets": 7428
+   "octets": 10936,
+   "cadre": "128x128",
+   "dessin": "120x115",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_deploiement",
@@ -2191,7 +3059,11 @@
    "fichier": "oa_sys_deploiement.gif",
    "animation": "decollage",
    "forme": "fusee_v2",
-   "octets": 54871
+   "octets": 75733,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_sauvegarde",
@@ -2201,7 +3073,11 @@
    "fichier": "oa_sys_sauvegarde.png",
    "animation": null,
    "forme": "disquette",
-   "octets": 9230
+   "octets": 10535,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_database",
@@ -2211,7 +3087,11 @@
    "fichier": "oa_sys_database.png",
    "animation": null,
    "forme": "cylindre_bdd",
-   "octets": 13929
+   "octets": 17050,
+   "cadre": "128x128",
+   "dessin": "102x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_wifi",
@@ -2221,7 +3101,11 @@
    "fichier": "oa_sys_wifi.gif",
    "animation": "ondes",
    "forme": "wifi",
-   "octets": 11557
+   "octets": 21386,
+   "cadre": "128x128",
+   "dessin": "120x96",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_api",
@@ -2231,7 +3115,11 @@
    "fichier": "oa_sys_api.gif",
    "animation": "pulse",
    "forme": "double_fleche",
-   "octets": 37249
+   "octets": 48217,
+   "cadre": "128x128",
+   "dessin": "120x83",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_ok",
@@ -2241,7 +3129,11 @@
    "fichier": "oa_sys_ok.png",
    "animation": null,
    "forme": "cercle_check",
-   "octets": 21525
+   "octets": 23305,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_erreur",
@@ -2251,7 +3143,11 @@
    "fichier": "oa_sys_erreur.gif",
    "animation": "secousse",
    "forme": "cercle_croix",
-   "octets": 97331
+   "octets": 114487,
+   "cadre": "128x128",
+   "dessin": "120x115",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_check",
@@ -2261,7 +3157,11 @@
    "fichier": "oa_sys_check.png",
    "animation": null,
    "forme": "bouclier_rond",
-   "octets": 16904
+   "octets": 19398,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_horloge",
@@ -2271,7 +3171,11 @@
    "fichier": "oa_sys_horloge.gif",
    "animation": "tic",
    "forme": "horloge",
-   "octets": 35727
+   "octets": 54838,
+   "cadre": "128x128",
+   "dessin": "103x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_timeout",
@@ -2281,7 +3185,11 @@
    "fichier": "oa_sys_timeout.gif",
    "animation": "sable",
    "forme": "sablier",
-   "octets": 51731
+   "octets": 82976,
+   "cadre": "128x128",
+   "dessin": "86x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_terminal",
@@ -2291,7 +3199,11 @@
    "fichier": "oa_sys_terminal.png",
    "animation": null,
    "forme": "terminal",
-   "octets": 15242
+   "octets": 21155,
+   "cadre": "128x128",
+   "dessin": "120x114",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_progression",
@@ -2301,7 +3213,11 @@
    "fichier": "oa_sys_progression.gif",
    "animation": "remplissage",
    "forme": "progression",
-   "octets": 42728
+   "octets": 67996,
+   "cadre": "128x128",
+   "dessin": "120x48",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_maj",
@@ -2311,7 +3227,11 @@
    "fichier": "oa_sys_maj.gif",
    "animation": "rotation_douce",
    "forme": "update",
-   "octets": 69791
+   "octets": 97231,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_code",
@@ -2321,7 +3241,11 @@
    "fichier": "oa_sys_code.png",
    "animation": null,
    "forme": "code",
-   "octets": 22761
+   "octets": 29397,
+   "cadre": "128x128",
+   "dessin": "120x107",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_alerte",
@@ -2331,7 +3255,11 @@
    "fichier": "oa_sys_alerte.gif",
    "animation": "secousse",
    "forme": "triangle_attention",
-   "octets": 65252
+   "octets": 85028,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_corbeille",
@@ -2341,7 +3269,11 @@
    "fichier": "oa_sys_corbeille.png",
    "animation": null,
    "forme": "corbeille",
-   "octets": 12264
+   "octets": 15695,
+   "cadre": "128x128",
+   "dessin": "108x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_online",
@@ -2351,7 +3283,11 @@
    "fichier": "oa_sys_online.gif",
    "animation": "pulse",
    "forme": "point_online",
-   "octets": 59135
+   "octets": 90787,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_offline",
@@ -2361,7 +3297,11 @@
    "fichier": "oa_sys_offline.gif",
    "animation": "pulse",
    "forme": "point_offline",
-   "octets": 61602
+   "octets": 103965,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_pause",
@@ -2371,7 +3311,11 @@
    "fichier": "oa_sys_pause.png",
    "animation": null,
    "forme": "pause",
-   "octets": 7811
+   "octets": 12994,
+   "cadre": "128x128",
+   "dessin": "88x119",
+   "remplissage": 0.93,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_fichier",
@@ -2381,7 +3325,11 @@
    "fichier": "oa_sys_fichier.png",
    "animation": null,
    "forme": "fichier",
-   "octets": 5828
+   "octets": 7477,
+   "cadre": "128x128",
+   "dessin": "84x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_demarrage",
@@ -2391,7 +3339,11 @@
    "fichier": "oa_sys_demarrage.png",
    "animation": null,
    "forme": "play",
-   "octets": 12737
+   "octets": 17950,
+   "cadre": "128x128",
+   "dessin": "98x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_stop",
@@ -2401,7 +3353,11 @@
    "fichier": "oa_sys_stop.png",
    "animation": null,
    "forme": "stop",
-   "octets": 5560
+   "octets": 8810,
+   "cadre": "128x128",
+   "dessin": "118x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_sys_ampoule",
@@ -2411,7 +3367,11 @@
    "fichier": "oa_sys_ampoule.gif",
    "animation": "glow",
    "forme": "ampoule",
-   "octets": 61468
+   "octets": 83642,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_diamant",
@@ -2421,7 +3381,11 @@
    "fichier": "oa_prem_diamant.gif",
    "animation": "sparkle",
    "forme": "diamant_premium",
-   "octets": 73869
+   "octets": 82218,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_diamant_rose",
@@ -2431,7 +3395,11 @@
    "fichier": "oa_prem_diamant_rose.gif",
    "animation": "sparkle",
    "forme": "diamant_premium",
-   "octets": 70122
+   "octets": 84867,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_couronne",
@@ -2441,7 +3409,11 @@
    "fichier": "oa_prem_couronne.png",
    "animation": null,
    "forme": "couronne_premium",
-   "octets": 13889
+   "octets": 19484,
+   "cadre": "128x128",
+   "dessin": "120x105",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_couronne_noire",
@@ -2451,7 +3423,11 @@
    "fichier": "oa_prem_couronne_noire.png",
    "animation": null,
    "forme": "couronne_premium",
-   "octets": 13387
+   "octets": 18955,
+   "cadre": "128x128",
+   "dessin": "120x105",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_badge_or",
@@ -2461,7 +3437,11 @@
    "fichier": "oa_prem_badge_or.gif",
    "animation": "reflet",
    "forme": "medaille",
-   "octets": 78316
+   "octets": 114263,
+   "cadre": "128x128",
+   "dessin": "72x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_badge_platine",
@@ -2471,7 +3451,11 @@
    "fichier": "oa_prem_badge_platine.gif",
    "animation": "reflet",
    "forme": "bouclier_rond",
-   "octets": 99392
+   "octets": 110155,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_badge_violet",
@@ -2481,7 +3465,11 @@
    "fichier": "oa_prem_badge_violet.png",
    "animation": null,
    "forme": "bouclier",
-   "octets": 15501
+   "octets": 19628,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_trophee",
@@ -2491,7 +3479,11 @@
    "fichier": "oa_prem_trophee.gif",
    "animation": "reflet",
    "forme": "trophée",
-   "octets": 76625
+   "octets": 109006,
+   "cadre": "128x128",
+   "dessin": "120x107",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_coupe",
@@ -2501,7 +3493,11 @@
    "fichier": "oa_prem_coupe.gif",
    "animation": "reflet",
    "forme": "coupe_premium",
-   "octets": 71077
+   "octets": 111853,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_medaille_argent",
@@ -2511,7 +3507,11 @@
    "fichier": "oa_prem_medaille_argent.gif",
    "animation": "reflet",
    "forme": "medaille",
-   "octets": 88387
+   "octets": 111387,
+   "cadre": "128x128",
+   "dessin": "72x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_etoile",
@@ -2521,7 +3521,11 @@
    "fichier": "oa_prem_etoile.gif",
    "animation": "sparkle",
    "forme": "etoile",
-   "octets": 60480
+   "octets": 80728,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_etoile_rose",
@@ -2531,7 +3535,11 @@
    "fichier": "oa_prem_etoile_rose.gif",
    "animation": "sparkle",
    "forme": "etoile",
-   "octets": 62427
+   "octets": 80396,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_etoile_filante",
@@ -2541,7 +3549,11 @@
    "fichier": "oa_prem_etoile_filante.gif",
    "animation": "sparkle",
    "forme": "etoile_filante",
-   "octets": 51764
+   "octets": 72867,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_parchemin",
@@ -2551,7 +3563,11 @@
    "fichier": "oa_prem_parchemin.png",
    "animation": null,
    "forme": "parchemin",
-   "octets": 10003
+   "octets": 11991,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_parchemin_blanc",
@@ -2561,7 +3577,11 @@
    "fichier": "oa_prem_parchemin_blanc.png",
    "animation": null,
    "forme": "parchemin",
-   "octets": 10086
+   "octets": 12370,
+   "cadre": "128x128",
+   "dessin": "109x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_potion",
@@ -2571,7 +3591,11 @@
    "fichier": "oa_prem_potion.gif",
    "animation": "glow",
    "forme": "potion",
-   "octets": 61024
+   "octets": 87231,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_potion_rose",
@@ -2581,7 +3605,11 @@
    "fichier": "oa_prem_potion_rose.gif",
    "animation": "glow",
    "forme": "potion",
-   "octets": 64544
+   "octets": 88146,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_boost",
@@ -2591,7 +3619,11 @@
    "fichier": "oa_prem_boost.gif",
    "animation": "decollage",
    "forme": "fusee_v2",
-   "octets": 54526
+   "octets": 75645,
+   "cadre": "128x128",
+   "dessin": "95x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_cadeau",
@@ -2601,7 +3633,11 @@
    "fichier": "oa_prem_cadeau.gif",
    "animation": "bounce",
    "forme": "cadeau",
-   "octets": 74295
+   "octets": 88937,
+   "cadre": "128x128",
+   "dessin": "120x117",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_ticket_vip",
@@ -2611,7 +3647,11 @@
    "fichier": "oa_prem_ticket_vip.png",
    "animation": null,
    "forme": "billet_ticket",
-   "octets": 8679
+   "octets": 10686,
+   "cadre": "128x128",
+   "dessin": "120x79",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_cle",
@@ -2621,7 +3661,11 @@
    "fichier": "oa_prem_cle.gif",
    "animation": "rotation_douce",
    "forme": "cle",
-   "octets": 64358
+   "octets": 87687,
+   "cadre": "128x128",
+   "dessin": "120x118",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_acces_anticipe",
@@ -2631,7 +3675,11 @@
    "fichier": "oa_prem_acces_anticipe.png",
    "animation": null,
    "forme": "signet",
-   "octets": 9457
+   "octets": 11050,
+   "cadre": "128x128",
+   "dessin": "70x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_limite",
@@ -2641,7 +3689,11 @@
    "fichier": "oa_prem_limite.gif",
    "animation": "sable",
    "forme": "sablier",
-   "octets": 51360
+   "octets": 82910,
+   "cadre": "128x128",
+   "dessin": "86x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_illimite",
@@ -2651,7 +3703,11 @@
    "fichier": "oa_prem_illimite.gif",
    "animation": "pulse",
    "forme": "double_fleche",
-   "octets": 37458
+   "octets": 47716,
+   "cadre": "128x128",
+   "dessin": "120x83",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_licorne",
@@ -2661,7 +3717,11 @@
    "fichier": "oa_prem_licorne.gif",
    "animation": "sparkle",
    "forme": "licorne",
-   "octets": 64521
+   "octets": 83624,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_ange",
@@ -2671,7 +3731,11 @@
    "fichier": "oa_prem_ange.gif",
    "animation": "glow",
    "forme": "ange",
-   "octets": 99032
+   "octets": 120247,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_jeton",
@@ -2681,7 +3745,11 @@
    "fichier": "oa_prem_jeton.gif",
    "animation": "spin",
    "forme": "jeton",
-   "octets": 79630
+   "octets": 126326,
+   "cadre": "128x128",
+   "dessin": "117x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_avantage",
@@ -2691,7 +3759,11 @@
    "fichier": "oa_prem_avantage.gif",
    "animation": "sparkle",
    "forme": "etoile_badge",
-   "octets": 62659
+   "octets": 83221,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_abonnement",
@@ -2701,7 +3773,11 @@
    "fichier": "oa_prem_abonnement.png",
    "animation": null,
    "forme": "carte_bancaire",
-   "octets": 7869
+   "octets": 9621,
+   "cadre": "128x128",
+   "dessin": "120x77",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "oa_prem_renouvellement",
@@ -2711,7 +3787,11 @@
    "fichier": "oa_prem_renouvellement.gif",
    "animation": "rotation_douce",
    "forme": "update",
-   "octets": 70616
+   "octets": 96420,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_arrow_left",
@@ -2721,7 +3801,11 @@
    "fichier": "ea_arrow_left.gif",
    "animation": "boucle",
    "forme": "arrow_left",
-   "octets": 65019
+   "octets": 78785,
+   "cadre": "128x128",
+   "dessin": "120x92",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_arrow_right",
@@ -2731,7 +3815,11 @@
    "fichier": "ea_arrow_right.gif",
    "animation": "boucle",
    "forme": "arrow_right",
-   "octets": 58928
+   "octets": 78225,
+   "cadre": "128x128",
+   "dessin": "120x92",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_ban",
@@ -2741,7 +3829,11 @@
    "fichier": "ea_ban.gif",
    "animation": "boucle",
    "forme": "ban",
-   "octets": 105826
+   "octets": 137703,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_bank",
@@ -2751,7 +3843,11 @@
    "fichier": "ea_bank.gif",
    "animation": "boucle",
    "forme": "bank",
-   "octets": 106555
+   "octets": 120010,
+   "cadre": "128x128",
+   "dessin": "120x116",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_bell",
@@ -2761,7 +3857,11 @@
    "fichier": "ea_bell.gif",
    "animation": "boucle",
    "forme": "bell",
-   "octets": 63020
+   "octets": 89613,
+   "cadre": "128x128",
+   "dessin": "120x115",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_bolt",
@@ -2771,7 +3871,11 @@
    "fichier": "ea_bolt.gif",
    "animation": "boucle",
    "forme": "bolt",
-   "octets": 79046
+   "octets": 83540,
+   "cadre": "128x128",
+   "dessin": "87x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_book",
@@ -2781,7 +3885,11 @@
    "fichier": "ea_book.gif",
    "animation": "boucle",
    "forme": "book",
-   "octets": 81222
+   "octets": 106491,
+   "cadre": "128x128",
+   "dessin": "120x108",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_briefcase",
@@ -2791,7 +3899,11 @@
    "fichier": "ea_briefcase.gif",
    "animation": "boucle",
    "forme": "briefcase",
-   "octets": 92599
+   "octets": 120412,
+   "cadre": "128x128",
+   "dessin": "120x104",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_bug",
@@ -2801,7 +3913,11 @@
    "fichier": "ea_bug.gif",
    "animation": "boucle",
    "forme": "bug",
-   "octets": 130110
+   "octets": 139427,
+   "cadre": "128x128",
+   "dessin": "110x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_calendar",
@@ -2811,7 +3927,11 @@
    "fichier": "ea_calendar.gif",
    "animation": "boucle",
    "forme": "calendar",
-   "octets": 120576
+   "octets": 139538,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_cart",
@@ -2821,7 +3941,11 @@
    "fichier": "ea_cart.gif",
    "animation": "boucle",
    "forme": "cart",
-   "octets": 75531
+   "octets": 87916,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_chart",
@@ -2831,7 +3955,11 @@
    "fichier": "ea_chart.gif",
    "animation": "boucle",
    "forme": "chart",
-   "octets": 72121
+   "octets": 131976,
+   "cadre": "128x128",
+   "dessin": "119x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_chat",
@@ -2841,7 +3969,11 @@
    "fichier": "ea_chat.gif",
    "animation": "boucle",
    "forme": "chat",
-   "octets": 81614
+   "octets": 100813,
+   "cadre": "128x128",
+   "dessin": "120x105",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_check",
@@ -2851,7 +3983,11 @@
    "fichier": "ea_check.gif",
    "animation": "boucle",
    "forme": "check",
-   "octets": 97839
+   "octets": 102979,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_clipboard",
@@ -2861,7 +3997,11 @@
    "fichier": "ea_clipboard.gif",
    "animation": "boucle",
    "forme": "clipboard",
-   "octets": 112084
+   "octets": 159772,
+   "cadre": "128x128",
+   "dessin": "96x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_clock",
@@ -2871,7 +4011,11 @@
    "fichier": "ea_clock.gif",
    "animation": "boucle",
    "forme": "clock",
-   "octets": 114331
+   "octets": 165744,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_coin",
@@ -2881,7 +4025,11 @@
    "fichier": "ea_coin.gif",
    "animation": "boucle",
    "forme": "coin",
-   "octets": 115140
+   "octets": 145209,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_cross",
@@ -2891,7 +4039,11 @@
    "fichier": "ea_cross.gif",
    "animation": "boucle",
    "forme": "cross",
-   "octets": 79024
+   "octets": 94137,
+   "cadre": "128x128",
+   "dessin": "120x108",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_crown",
@@ -2901,7 +4053,11 @@
    "fichier": "ea_crown.gif",
    "animation": "boucle",
    "forme": "crown",
-   "octets": 109641
+   "octets": 125957,
+   "cadre": "128x128",
+   "dessin": "110x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_doc",
@@ -2911,7 +4067,11 @@
    "fichier": "ea_doc.gif",
    "animation": "boucle",
    "forme": "doc",
-   "octets": 82657
+   "octets": 131247,
+   "cadre": "128x128",
+   "dessin": "90x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_door_in",
@@ -2921,7 +4081,11 @@
    "fichier": "ea_door_in.gif",
    "animation": "boucle",
    "forme": "door_in",
-   "octets": 43534
+   "octets": 52060,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_door_out",
@@ -2931,7 +4095,11 @@
    "fichier": "ea_door_out.gif",
    "animation": "boucle",
    "forme": "door_out",
-   "octets": 37190
+   "octets": 50391,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_dot_blue",
@@ -2941,7 +4109,11 @@
    "fichier": "ea_dot_blue.gif",
    "animation": "boucle",
    "forme": "dot_blue",
-   "octets": 108694
+   "octets": 117359,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_dot_gray",
@@ -2951,7 +4123,11 @@
    "fichier": "ea_dot_gray.gif",
    "animation": "boucle",
    "forme": "dot_gray",
-   "octets": 102836
+   "octets": 110908,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_dot_green",
@@ -2961,7 +4137,11 @@
    "fichier": "ea_dot_green.gif",
    "animation": "boucle",
    "forme": "dot_green",
-   "octets": 110853
+   "octets": 119449,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_dot_red",
@@ -2971,7 +4151,11 @@
    "fichier": "ea_dot_red.gif",
    "animation": "boucle",
    "forme": "dot_red",
-   "octets": 106793
+   "octets": 114611,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_dot_yellow",
@@ -2981,7 +4165,11 @@
    "fichier": "ea_dot_yellow.gif",
    "animation": "boucle",
    "forme": "dot_yellow",
-   "octets": 109135
+   "octets": 117638,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_download",
@@ -2991,7 +4179,11 @@
    "fichier": "ea_download.gif",
    "animation": "boucle",
    "forme": "download",
-   "octets": 59477
+   "octets": 77649,
+   "cadre": "128x128",
+   "dessin": "113x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_first",
@@ -3001,7 +4193,11 @@
    "fichier": "ea_first.gif",
    "animation": "boucle",
    "forme": "first",
-   "octets": 69338
+   "octets": 117690,
+   "cadre": "128x128",
+   "dessin": "120x109",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_flag",
@@ -3011,7 +4207,11 @@
    "fichier": "ea_flag.gif",
    "animation": "boucle",
    "forme": "flag",
-   "octets": 57820
+   "octets": 84629,
+   "cadre": "128x128",
+   "dessin": "92x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_flame",
@@ -3021,7 +4221,11 @@
    "fichier": "ea_flame.gif",
    "animation": "boucle",
    "forme": "flame",
-   "octets": 84559
+   "octets": 124819,
+   "cadre": "128x128",
+   "dessin": "85x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_folder",
@@ -3031,7 +4235,11 @@
    "fichier": "ea_folder.gif",
    "animation": "boucle",
    "forme": "folder",
-   "octets": 64895
+   "octets": 80369,
+   "cadre": "128x128",
+   "dessin": "120x112",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_gear",
@@ -3041,7 +4249,11 @@
    "fichier": "ea_gear.gif",
    "animation": "boucle",
    "forme": "gear",
-   "octets": 147596
+   "octets": 188400,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_gift",
@@ -3051,7 +4263,11 @@
    "fichier": "ea_gift.gif",
    "animation": "boucle",
    "forme": "gift",
-   "octets": 80706
+   "octets": 96925,
+   "cadre": "128x128",
+   "dessin": "108x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_globe",
@@ -3061,7 +4277,11 @@
    "fichier": "ea_globe.gif",
    "animation": "boucle",
    "forme": "globe",
-   "octets": 130007
+   "octets": 156137,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_hammer",
@@ -3071,7 +4291,11 @@
    "fichier": "ea_hammer.gif",
    "animation": "boucle",
    "forme": "hammer",
-   "octets": 83730
+   "octets": 91662,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_hashtag",
@@ -3081,7 +4305,11 @@
    "fichier": "ea_hashtag.gif",
    "animation": "boucle",
    "forme": "hashtag",
-   "octets": 90559
+   "octets": 103891,
+   "cadre": "128x128",
+   "dessin": "120x111",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_headset",
@@ -3091,7 +4319,11 @@
    "fichier": "ea_headset.gif",
    "animation": "boucle",
    "forme": "headset",
-   "octets": 86239
+   "octets": 118636,
+   "cadre": "128x128",
+   "dessin": "120x119",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_heart",
@@ -3101,7 +4333,11 @@
    "fichier": "ea_heart.gif",
    "animation": "boucle",
    "forme": "heart",
-   "octets": 55839
+   "octets": 76742,
+   "cadre": "128x128",
+   "dessin": "112x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_home",
@@ -3111,7 +4347,11 @@
    "fichier": "ea_home.gif",
    "animation": "boucle",
    "forme": "home",
-   "octets": 113958
+   "octets": 133092,
+   "cadre": "128x128",
+   "dessin": "120x119",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_hourglass",
@@ -3121,7 +4361,11 @@
    "fichier": "ea_hourglass.gif",
    "animation": "boucle",
    "forme": "hourglass",
-   "octets": 70408
+   "octets": 72555,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_id_card",
@@ -3131,7 +4375,11 @@
    "fichier": "ea_id_card.gif",
    "animation": "boucle",
    "forme": "id_card",
-   "octets": 82726
+   "octets": 124714,
+   "cadre": "128x128",
+   "dessin": "120x90",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_info",
@@ -3141,7 +4389,11 @@
    "fichier": "ea_info.gif",
    "animation": "boucle",
    "forme": "info",
-   "octets": 126791
+   "octets": 155018,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_last",
@@ -3151,7 +4403,11 @@
    "fichier": "ea_last.gif",
    "animation": "boucle",
    "forme": "last",
-   "octets": 74411
+   "octets": 117355,
+   "cadre": "128x128",
+   "dessin": "120x109",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_levelup",
@@ -3161,7 +4417,11 @@
    "fichier": "ea_levelup.gif",
    "animation": "boucle",
    "forme": "levelup",
-   "octets": 91811
+   "octets": 96918,
+   "cadre": "128x128",
+   "dessin": "93x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_lightbulb",
@@ -3171,7 +4431,11 @@
    "fichier": "ea_lightbulb.gif",
    "animation": "boucle",
    "forme": "lightbulb",
-   "octets": 100145
+   "octets": 99744,
+   "cadre": "128x128",
+   "dessin": "120x119",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_link",
@@ -3181,7 +4445,11 @@
    "fichier": "ea_link.gif",
    "animation": "boucle",
    "forme": "link",
-   "octets": 65056
+   "octets": 98879,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_lock",
@@ -3191,7 +4459,11 @@
    "fichier": "ea_lock.gif",
    "animation": "boucle",
    "forme": "lock",
-   "octets": 56752
+   "octets": 89839,
+   "cadre": "128x128",
+   "dessin": "96x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_loop",
@@ -3201,7 +4473,11 @@
    "fichier": "ea_loop.gif",
    "animation": "boucle",
    "forme": "loop",
-   "octets": 62528
+   "octets": 86616,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_mail",
@@ -3211,7 +4487,11 @@
    "fichier": "ea_mail.gif",
    "animation": "boucle",
    "forme": "mail",
-   "octets": 98716
+   "octets": 116964,
+   "cadre": "128x128",
+   "dessin": "120x102",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_medal",
@@ -3221,7 +4501,11 @@
    "fichier": "ea_medal.gif",
    "animation": "boucle",
    "forme": "medal",
-   "octets": 112549
+   "octets": 134311,
+   "cadre": "128x128",
+   "dessin": "114x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_megaphone",
@@ -3231,7 +4515,11 @@
    "fichier": "ea_megaphone.gif",
    "animation": "boucle",
    "forme": "megaphone",
-   "octets": 105773
+   "octets": 137674,
+   "cadre": "128x128",
+   "dessin": "120x104",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_mic",
@@ -3241,7 +4529,11 @@
    "fichier": "ea_mic.gif",
    "animation": "boucle",
    "forme": "mic",
-   "octets": 116201
+   "octets": 136491,
+   "cadre": "128x128",
+   "dessin": "111x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_minus",
@@ -3251,7 +4543,11 @@
    "fichier": "ea_minus.gif",
    "animation": "boucle",
    "forme": "minus",
-   "octets": 2151
+   "octets": 29805,
+   "cadre": "128x128",
+   "dessin": "120x50",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_music",
@@ -3261,7 +4557,11 @@
    "fichier": "ea_music.gif",
    "animation": "boucle",
    "forme": "music",
-   "octets": 79222
+   "octets": 119319,
+   "cadre": "128x128",
+   "dessin": "108x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_mute",
@@ -3271,7 +4571,11 @@
    "fichier": "ea_mute.gif",
    "animation": "boucle",
    "forme": "mute",
-   "octets": 68685
+   "octets": 88257,
+   "cadre": "128x128",
+   "dessin": "120x87",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_pause",
@@ -3281,7 +4585,11 @@
    "fichier": "ea_pause.gif",
    "animation": "boucle",
    "forme": "pause",
-   "octets": 53699
+   "octets": 119449,
+   "cadre": "128x128",
+   "dessin": "97x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_pencil",
@@ -3291,7 +4599,11 @@
    "fichier": "ea_pencil.gif",
    "animation": "boucle",
    "forme": "pencil",
-   "octets": 55188
+   "octets": 71547,
+   "cadre": "128x128",
+   "dessin": "120x90",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_play",
@@ -3301,7 +4613,11 @@
    "fichier": "ea_play.gif",
    "animation": "boucle",
    "forme": "play",
-   "octets": 72051
+   "octets": 114667,
+   "cadre": "128x128",
+   "dessin": "105x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_plus",
@@ -3311,7 +4627,11 @@
    "fichier": "ea_plus.gif",
    "animation": "boucle",
    "forme": "plus",
-   "octets": 77295
+   "octets": 90409,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_podium",
@@ -3321,7 +4641,11 @@
    "fichier": "ea_podium.gif",
    "animation": "boucle",
    "forme": "podium",
-   "octets": 51503
+   "octets": 70509,
+   "cadre": "128x128",
+   "dessin": "120x113",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_question",
@@ -3331,7 +4655,11 @@
    "fichier": "ea_question.gif",
    "animation": "boucle",
    "forme": "question",
-   "octets": 133221
+   "octets": 185475,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_rank",
@@ -3341,7 +4669,11 @@
    "fichier": "ea_rank.gif",
    "animation": "boucle",
    "forme": "rank",
-   "octets": 79113
+   "octets": 106718,
+   "cadre": "128x128",
+   "dessin": "112x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_refresh",
@@ -3351,7 +4683,11 @@
    "fichier": "ea_refresh.gif",
    "animation": "boucle",
    "forme": "refresh",
-   "octets": 65839
+   "octets": 84660,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_robot",
@@ -3361,7 +4697,11 @@
    "fichier": "ea_robot.gif",
    "animation": "boucle",
    "forme": "robot",
-   "octets": 76568
+   "octets": 103739,
+   "cadre": "128x128",
+   "dessin": "120x108",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_rocket",
@@ -3371,7 +4711,11 @@
    "fichier": "ea_rocket.gif",
    "animation": "boucle",
    "forme": "rocket",
-   "octets": 101113
+   "octets": 107448,
+   "cadre": "128x128",
+   "dessin": "91x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_save",
@@ -3381,7 +4725,11 @@
    "fichier": "ea_save.gif",
    "animation": "boucle",
    "forme": "save",
-   "octets": 115082
+   "octets": 146654,
+   "cadre": "128x128",
+   "dessin": "108x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_search",
@@ -3391,7 +4739,11 @@
    "fichier": "ea_search.gif",
    "animation": "boucle",
    "forme": "search",
-   "octets": 108428
+   "octets": 107746,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_shield",
@@ -3401,7 +4753,11 @@
    "fichier": "ea_shield.gif",
    "animation": "boucle",
    "forme": "shield",
-   "octets": 97621
+   "octets": 119959,
+   "cadre": "128x128",
+   "dessin": "94x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_shield_ok",
@@ -3411,7 +4767,11 @@
    "fichier": "ea_shield_ok.gif",
    "animation": "boucle",
    "forme": "shield_ok",
-   "octets": 62189
+   "octets": 82191,
+   "cadre": "128x128",
+   "dessin": "93x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_signal",
@@ -3421,7 +4781,11 @@
    "fichier": "ea_signal.gif",
    "animation": "boucle",
    "forme": "signal",
-   "octets": 43939
+   "octets": 108026,
+   "cadre": "128x128",
+   "dessin": "120x102",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_skip",
@@ -3431,7 +4795,11 @@
    "fichier": "ea_skip.gif",
    "animation": "boucle",
    "forme": "skip",
-   "octets": 81321
+   "octets": 134061,
+   "cadre": "128x128",
+   "dessin": "120x114",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_spinner",
@@ -3441,7 +4809,11 @@
    "fichier": "ea_spinner.gif",
    "animation": "boucle",
    "forme": "spinner",
-   "octets": 57384
+   "octets": 95724,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_star",
@@ -3451,7 +4823,11 @@
    "fichier": "ea_star.gif",
    "animation": "boucle",
    "forme": "star",
-   "octets": 120638
+   "octets": 121912,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_stop",
@@ -3461,7 +4837,11 @@
    "fichier": "ea_stop.gif",
    "animation": "boucle",
    "forme": "stop",
-   "octets": 54178
+   "octets": 102428,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_stopwatch",
@@ -3471,7 +4851,11 @@
    "fichier": "ea_stopwatch.gif",
    "animation": "boucle",
    "forme": "stopwatch",
-   "octets": 99953
+   "octets": 139744,
+   "cadre": "128x128",
+   "dessin": "100x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_tag",
@@ -3481,7 +4865,11 @@
    "fichier": "ea_tag.gif",
    "animation": "boucle",
    "forme": "tag",
-   "octets": 120349
+   "octets": 127594,
+   "cadre": "128x128",
+   "dessin": "120x118",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_thumbsup",
@@ -3491,7 +4879,11 @@
    "fichier": "ea_thumbsup.gif",
    "animation": "boucle",
    "forme": "thumbsup",
-   "octets": 78512
+   "octets": 87163,
+   "cadre": "128x128",
+   "dessin": "120x107",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_ticket",
@@ -3501,7 +4893,11 @@
    "fichier": "ea_ticket.gif",
    "animation": "boucle",
    "forme": "ticket",
-   "octets": 67489
+   "octets": 86265,
+   "cadre": "128x128",
+   "dessin": "120x85",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_toggle_off",
@@ -3511,7 +4907,11 @@
    "fichier": "ea_toggle_off.gif",
    "animation": "boucle",
    "forme": "toggle_off",
-   "octets": 20972
+   "octets": 61747,
+   "cadre": "128x128",
+   "dessin": "120x51",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_toggle_on",
@@ -3521,7 +4921,11 @@
    "fichier": "ea_toggle_on.gif",
    "animation": "boucle",
    "forme": "toggle_on",
-   "octets": 19488
+   "octets": 63514,
+   "cadre": "128x128",
+   "dessin": "120x51",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_trash",
@@ -3531,7 +4935,11 @@
    "fichier": "ea_trash.gif",
    "animation": "boucle",
    "forme": "trash",
-   "octets": 83803
+   "octets": 96772,
+   "cadre": "128x128",
+   "dessin": "99x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_trophy",
@@ -3541,7 +4949,11 @@
    "fichier": "ea_trophy.gif",
    "animation": "boucle",
    "forme": "trophy",
-   "octets": 124217
+   "octets": 121806,
+   "cadre": "128x128",
+   "dessin": "120x118",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_unlock",
@@ -3551,7 +4963,11 @@
    "fichier": "ea_unlock.gif",
    "animation": "boucle",
    "forme": "unlock",
-   "octets": 70593
+   "octets": 110756,
+   "cadre": "128x128",
+   "dessin": "94x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_upload",
@@ -3561,7 +4977,11 @@
    "fichier": "ea_upload.gif",
    "animation": "boucle",
    "forme": "upload",
-   "octets": 56668
+   "octets": 70196,
+   "cadre": "128x128",
+   "dessin": "105x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_user",
@@ -3571,7 +4991,11 @@
    "fichier": "ea_user.gif",
    "animation": "boucle",
    "forme": "user",
-   "octets": 76047
+   "octets": 106034,
+   "cadre": "128x128",
+   "dessin": "103x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_user_add",
@@ -3581,7 +5005,11 @@
    "fichier": "ea_user_add.gif",
    "animation": "boucle",
    "forme": "user_add",
-   "octets": 56057
+   "octets": 66762,
+   "cadre": "128x128",
+   "dessin": "120x102",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_user_remove",
@@ -3591,7 +5019,11 @@
    "fichier": "ea_user_remove.gif",
    "animation": "boucle",
    "forme": "user_remove",
-   "octets": 50756
+   "octets": 60964,
+   "cadre": "128x128",
+   "dessin": "120x106",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_users",
@@ -3601,7 +5033,11 @@
    "fichier": "ea_users.gif",
    "animation": "boucle",
    "forme": "users",
-   "octets": 89220
+   "octets": 108582,
+   "cadre": "128x128",
+   "dessin": "120x109",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_verified",
@@ -3611,7 +5047,11 @@
    "fichier": "ea_verified.gif",
    "animation": "boucle",
    "forme": "verified",
-   "octets": 155239
+   "octets": 170915,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_volume",
@@ -3621,7 +5061,11 @@
    "fichier": "ea_volume.gif",
    "animation": "boucle",
    "forme": "volume",
-   "octets": 75439
+   "octets": 115327,
+   "cadre": "128x128",
+   "dessin": "120x99",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_wallet",
@@ -3631,7 +5075,11 @@
    "fichier": "ea_wallet.gif",
    "animation": "boucle",
    "forme": "wallet",
-   "octets": 80649
+   "octets": 95006,
+   "cadre": "128x128",
+   "dessin": "120x120",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   },
   {
    "cle": "ea_warning",
@@ -3641,7 +5089,11 @@
    "fichier": "ea_warning.gif",
    "animation": "boucle",
    "forme": "warning",
-   "octets": 103532
+   "octets": 109717,
+   "cadre": "128x128",
+   "dessin": "120x104",
+   "remplissage": 0.938,
+   "recadre": "2026-11-09"
   }
  ]
 }
