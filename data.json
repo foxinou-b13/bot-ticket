@@ -243,6 +243,14 @@
               "1546923961739120741",
               "1546924153330860114"
             ]
+          },
+          {
+            "id": "bmx2c2we6sit",
+            "label": "Question",
+            "emoji": "❓",
+            "couleur": "vert",
+            "categoryId": null,
+            "staffRoleIds": []
           }
         ]
       }
