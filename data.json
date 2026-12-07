@@ -179,24 +179,7 @@
       "panelSent": true,
       "panelMessageId": "1569218506665238651",
       "counter": 13,
-      "open": {
-        "1579614757218943149": {
-          "numero": 13,
-          "userId": "1430499796300464211",
-          "sujet": "Ok cb",
-          "typeId": "bouton:bmx2c2we6sit",
-          "typeNom": "Questions",
-          "typeEmoji": "❓",
-          "staffRoleIds": [
-            "1546922086302220410",
-            "1547319742950547476"
-          ],
-          "claimedBy": "1497375017980137534",
-          "createdAt": 1796679906391,
-          "guildId": "1539668540787925052",
-          "messageId": "1579614760175927307"
-        }
-      },
+      "open": {},
       "panelMode": "menu",
       "panel": {
         "titre": "Recruitment Support",
