@@ -243,7 +243,7 @@
           {
             "id": "bmw10k3v94a7",
             "label": "Autre demande",
-            "emoji": "<a:ea_info_g128:1576705636195115149>",
+            "emoji": null,
             "couleur": "gris",
             "categoryId": "1539705201437708429",
             "staffRoleIds": [
