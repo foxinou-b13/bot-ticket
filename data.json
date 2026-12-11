@@ -178,8 +178,26 @@
       "panelChannelId": "1569212745138573332",
       "panelSent": true,
       "panelMessageId": "1569218506665238651",
-      "counter": 13,
-      "open": {},
+      "counter": 14,
+      "open": {
+        "1581056265663160401": {
+          "numero": 14,
+          "userId": "1580205763761283116",
+          "sujet": "Je suis jamais supporteur ducoup je suis venus pour etre",
+          "typeId": "tmw8scagni7o7",
+          "typeNom": "Recruitment Support",
+          "typeEmoji": "📔",
+          "staffRoleIds": [
+            "1546923961739120741",
+            "1546923314369536090",
+            "1546924153330860114"
+          ],
+          "claimedBy": null,
+          "createdAt": 1797023588658,
+          "guildId": "1539668540787925052",
+          "messageId": "1581056270440472797"
+        }
+      },
       "panelMode": "menu",
       "panel": {
         "titre": "Recruitment Support",
