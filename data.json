@@ -178,8 +178,25 @@
       "panelChannelId": "1569212745138573332",
       "panelSent": true,
       "panelMessageId": "1569218506665238651",
-      "counter": 14,
-      "open": {},
+      "counter": 15,
+      "open": {
+        "1582119926901244095": {
+          "numero": 15,
+          "userId": "1336752601802473482",
+          "sujet": "Bonjour l'équipe de support je sais pas mais j'ai un problème avec le dashboard il a du mal a charger je sais pas si ta un incident ou un problème mais je veux configurer mon serveur mon le dashboard a du mal a se charger je sais pas si vous pouvez régler se problème ou bug Merc a vous",
+          "typeId": "bouton:bmx2c2we6sit",
+          "typeNom": "Questions",
+          "typeEmoji": "❓",
+          "staffRoleIds": [
+            "1546922086302220410",
+            "1547319742950547476"
+          ],
+          "claimedBy": null,
+          "createdAt": 1797277185068,
+          "guildId": "1539668540787925052",
+          "messageId": "1582119928499150889"
+        }
+      },
       "panelMode": "menu",
       "panel": {
         "titre": "Recruitment Support",
