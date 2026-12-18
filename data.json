@@ -179,25 +179,7 @@
       "panelSent": true,
       "panelMessageId": "1569218506665238651",
       "counter": 16,
-      "open": {
-        "1583222002217394319": {
-          "numero": 16,
-          "userId": "1265697480641745030",
-          "sujet": "Quero um alto kill",
-          "typeId": "bouton:bmw10fbjrsdf",
-          "typeNom": "Création de bot",
-          "typeEmoji": "🤖",
-          "staffRoleIds": [
-            "1546922086302220410",
-            "1547319742950547476",
-            "1577027391438463217"
-          ],
-          "claimedBy": "1497375017980137534",
-          "createdAt": 1797539940411,
-          "guildId": "1539668540787925052",
-          "messageId": "1583222003983323227"
-        }
-      },
+      "open": {},
       "panelMode": "menu",
       "panel": {
         "titre": "Recruitment Support",
