@@ -178,8 +178,25 @@
       "panelChannelId": "1569212745138573332",
       "panelSent": true,
       "panelMessageId": "1569218506665238651",
-      "counter": 16,
-      "open": {},
+      "counter": 17,
+      "open": {
+        "1583821579740119161": {
+          "numero": 17,
+          "userId": "1365810071291826186",
+          "sujet": "Bonjour,\n\nJe rencontre un problème avec le dashboard du bot. Le chargement des pages est particulièrement lent et prend parfois beaucoup de temps avant d'afficher le contenu.\n\nJe ne sais pas s'il s'agit d'un bug, d'un problème de serveur ou d'un souci de connexion.\n\nSerait-il possible de vérifier si le problème vient du dashboard ou s'il y a actuellement un dysfonctionnement ?",
+          "typeId": "bouton:bmx2c2we6sit",
+          "typeNom": "Questions",
+          "typeEmoji": "❓",
+          "staffRoleIds": [
+            "1546922086302220410",
+            "1547319742950547476"
+          ],
+          "claimedBy": null,
+          "createdAt": 1797682890708,
+          "guildId": "1539668540787925052",
+          "messageId": "1583821581774229505"
+        }
+      },
       "panelMode": "menu",
       "panel": {
         "titre": "Recruitment Support",
