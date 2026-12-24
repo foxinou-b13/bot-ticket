@@ -215,20 +215,7 @@
           "bouton": null,
           "boutonEmoji": null
         },
-        "items": [
-          {
-            "id": "bmw10fbjrsdf",
-            "label": "Création de bot",
-            "emoji": "🤖",
-            "couleur": "vert",
-            "categoryId": "1539705201437708429",
-            "staffRoleIds": [
-              "1546922086302220410",
-              "1547319742950547476",
-              "1577027391438463217"
-            ]
-          }
-        ]
+        "items": []
       }
     },
     "1572972986657673246": {
